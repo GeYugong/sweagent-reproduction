@@ -88,6 +88,21 @@
 
 该实例在第 25 次调用后触发 SWE-agent 的 `CostLimitExceededError: API call limit reached`，没有在上限前生成 `all_preds.jsonl`。原批处理实现因此退出；恢复机制读取保留运行日志中的 25 次调用记录，在启动替代容器之前将该实例登记为 `MODEL_RESPONSE_NO_PREDICTION_NO_RETRY`。恢复后驱动跳过该实例并进入后续样本，未产生重复模型调用。该终态与 evaluator 已完成的样本分开保留，最终报告将把它归入未生成 prediction 的模型响应后失败分解。
 
+## R2--R4 / 系统性运行时安装失败重分类与恢复
+
+- 审计日期：2026-07-20
+- 受影响单元：523（R2：109；R3：207；R4：207）
+- 审计索引：`data/manifests/runtime_setup_failure_reclassification.json`
+- 原始日志归档：`outputs/logs/runtime_setup_failure_archive/`
+
+总控日志中的 `completed_stage=R4` 只表示 R2--R4 的调度循环已走完，并不证明 828 个实验单元均已完成。产物复核显示，R3 和 R4 各生成 414 个原始/恢复尝试目录，但两轮均为零 trajectory、零 prediction；R2 也只有 85 个单元生成 trajectory。失败日志一致显示，`prepare_local_runtime.sh` 在代理进程启动前执行 editable install 时，因访问 PyPI 获取 `setuptools` 超时而退出。模型客户端没有启动，不存在模型响应或 API usage。
+
+批处理器此前仅依据“无模型响应、无 prediction”授权 `_attempt_2`，又在第二次同类失败后将这些单元记为 `ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY`。该分类不准确：两个目录都不是模型 episode 尝试，而是代理启动前的运行时准备失败。若把这些目录作为 R3/R4 终态，将使重复轮次只反映一次系统性网络故障，不能支持预注册的配置比较。
+
+重分类程序逐项要求原始与 `_attempt_2` 的 setup 日志同时包含 `sweagent` editable build、PyPI `setuptools` 获取失败和连接超时标记，并再次确认两次运行均无 `total_api_calls`、trajectory 或 prediction。满足全部条件的 523 个单元从零响应重试和不可重试清单中移除；其 1,046 份 setup 日志在覆盖前复制到独立归档，SHA-256 写入审计索引。其余已有模型响应、evaluator 失败或不满足精确签名的终态未改变。
+
+运行时准备改为在虚拟环境已经指向同一 patched worktree 时复用现有 editable installation，避免每个单元重复访问 PyPI。实例运行器同时为代理启动前的 setup failure 使用独立退出码，批处理器遇到该退出码时停止并交给批次级恢复，不再消耗实例级零响应重试额度。修复验证确认 runtime revision 为 `658eb2842e8a8b00069b301338bc342b70538f7a`，patched runtime 可直接复用。
+
 ## R2--R4 / 可恢复总控与累计预算检查
 
 - 生效日期：2026-07-19

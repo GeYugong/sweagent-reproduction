@@ -54,7 +54,10 @@ latest_run_log="${log_dir}/${run_id}.log"
 
 mkdir -p "${log_dir}" "${trace_dir}"
 trap 'if [[ -f "${run_log}" ]]; then cp -f "${run_log}" "${latest_run_log}"; fi' EXIT
-"${repo_root}/scripts/prepare_local_runtime.sh" "${runtime_root}" >"${setup_log}" 2>&1
+if ! "${repo_root}/scripts/prepare_local_runtime.sh" "${runtime_root}" >"${setup_log}" 2>&1; then
+  echo "Runtime setup failed before the agent process started; see ${setup_log}." >&2
+  exit 3
+fi
 
 repo_root_abs="$(realpath "${repo_root}")"
 config_source_record="upstream_default"

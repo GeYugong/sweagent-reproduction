@@ -98,6 +98,97 @@
       "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
       "date": "2026-07-19",
       "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_edit_without_linting",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-19",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_edit_without_linting",
+      "instance_id": "pyvista__pyvista-4315",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-19",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_no_edit",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-19",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_no_edit",
+      "instance_id": "pvlib__pvlib-python-1707",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_no_edit",
+      "instance_id": "pylint-dev__astroid-1333",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The agent produced 5 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_no_edit",
+      "instance_id": "sqlfluff__sqlfluff-2419",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_iterative_search",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_iterative_search",
+      "instance_id": "pylint-dev__astroid-1333",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_iterative_search",
+      "instance_id": "pyvista__pyvista-4315",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_iterative_search",
+      "instance_id": "sqlfluff__sqlfluff-1517",
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The agent produced 25 persisted model responses but did not generate all_preds.jsonl before termination. The frozen protocol forbids retries after any model response."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pvlib__pvlib-python-1154",
+      "classification": "ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The original and the single authorized retry both ended without a model response or prediction."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pylint-dev__astroid-1866",
+      "classification": "ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The original and the single authorized retry both ended without a model response or prediction."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pylint-dev__astroid-1978",
+      "classification": "ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY",
+      "date": "2026-07-20",
+      "reason": "The original and the single authorized retry both ended without a model response or prediction."
     }
   ]
 }
