@@ -26,7 +26,16 @@ index 2492e4f..72a1d66 100644
      }
  
      SHORTCUTS = {
-@@ -258,6 +275,12 @@ class OpenAIModel(BaseModel):
+@@ -252,11 +269,17 @@ class OpenAIModel(BaseModel):
+     @retry(
+-        wait=wait_random_exponential(min=1, max=15),
++        wait=wait_random_exponential(min=1, max=60),
+         reraise=True,
+-        stop=stop_after_attempt(3),
++        stop=stop_after_attempt(6),
+         retry=retry_if_not_exception_type((CostLimitExceededError, RuntimeError)),
+     )
+     def query(self, history: list[dict[str, str]]) -> str:
          """
          Query the OpenAI API with the given `history` and return the response.
          """
@@ -43,6 +52,46 @@ diff --git a/sweagent/environment/swe_env.py b/sweagent/environment/swe_env.py
 index 95278f8..684f6bd 100644
 --- a/sweagent/environment/swe_env.py
 +++ b/sweagent/environment/swe_env.py
+@@ -40,3 +40,3 @@ from typing import Optional, Tuple
+-LONG_TIMEOUT = 500
++LONG_TIMEOUT = 1800
+ PATH_TO_REQS = "/root/requirements.txt"
+ PATH_TO_ENV_YML = "/root/environment.yml"
+@@ -167,8 +167,18 @@ class SWEEnv(gym.Env):
+         # fixme: This if statement is brittle and should probably be replaced with better logic
+         if not self.args.no_mirror and self.record["problem_statement_source"] == "swe-bench":
+             self.logger.info(f"{self._repo_name} not found in container, cloning...")
++            clone_url = f"https://{token_prefix}github.com/swe-bench/{self._repo_name}.git"
++            clone_command = (
++                "clone_ok=0; "
++                "for attempt in 1 2 3 4 5; do "
++                f"rm -rf {self._repo_name}; "
++                f"git -c http.version=HTTP/1.1 clone {clone_url} && clone_ok=1 && break; "
++                'sleep $((attempt * 10)); '
++                "done; "
++                'test "$clone_ok" -eq 1'
++            )
+             self.communicate_with_handling(
+-                input=f"git clone https://{token_prefix}github.com/swe-bench/{self._repo_name}.git",
++                input=clone_command,
+                 error_msg="Failed to clone repository from mirror",
+                 timeout_duration=LONG_TIMEOUT,
+             )
+@@ -258,8 +267,13 @@ class SWEEnv(gym.Env):
+         system = self.communicate("uname -s").strip().lower()
+         arch = self.communicate("uname -m").strip().lower()
+         if system == 'linux' and arch == 'x86_64':
++            install_build_tools = (
++                "command -v gcc >/dev/null 2>&1 || "
++                "(apt-get -o Acquire::Retries=10 update && "
++                "DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=10 install build-essential -y)"
++            )
+             self.communicate_with_handling(
+-                f"apt update; apt install build-essential -y",
++                install_build_tools,
+                 error_msg="Failed to install build-essential",
+                 timeout_duration=LONG_TIMEOUT,
+                 )
 @@ -518,7 +518,15 @@ class SWEEnv(gym.Env):
              self.container.stdin.write("echo $?\n")
              time.sleep(0.1)
@@ -135,7 +184,7 @@ index 789087f..b5a7f4c 100644
 +        error.pids = pids
 +        raise error
      return buffer.decode()
-@@ -238,6 +238,33 @@ def get_background_pids(container_obj):
+@@ -238,6 +238,35 @@ def get_background_pids(container_obj):
      return bash_pids, other_pids
  
  
@@ -154,6 +203,8 @@ index 789087f..b5a7f4c 100644
 +        ("HTTP_PROXY", proxy),
 +        ("HTTPS_PROXY", proxy),
 +        ("NO_PROXY", no_proxy),
++        ("PIP_DEFAULT_TIMEOUT", "180"),
++        ("PIP_RETRIES", "10"),
 +        ("CONDA_REMOTE_CONNECT_TIMEOUT_SECS", "60"),
 +        ("CONDA_REMOTE_READ_TIMEOUT_SECS", "180"),
 +        ("CONDA_REMOTE_MAX_RETRIES", "10"),

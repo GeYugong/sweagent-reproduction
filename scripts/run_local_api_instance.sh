@@ -141,6 +141,14 @@ set -o pipefail
   --skip_existing false \
   2>&1 | tee "${run_log}"
 
+if ! grep -q "total_api_calls=" "${run_log}" \
+  && grep -Eq \
+    "Failed to clone repository|Failed to install build-essential|Failed to install pip packages|Install command failed to execute successfully|Timeout reached while reading from subprocess|Upstream access forbidden" \
+    "${run_log}"; then
+  echo "Pre-model infrastructure failure detected; the episode attempt is invalid." >&2
+  exit 4
+fi
+
 trajectory_root="$(find trajectories -type d -name "*__${run_id}" -print -quit)"
 trajectory_file="${trajectory_root}/${instance_id}.traj"
 predictions_file="${trajectory_root}/all_preds.jsonl"

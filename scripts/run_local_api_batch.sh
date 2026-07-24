@@ -213,9 +213,9 @@ PY
       if [[ "${agent_status}" -ne 0 ]]; then
         echo "agent_run_failed=${instance_id} run_id=${run_id} status=${agent_status}"
       fi
-      if [[ "${agent_status}" -eq 3 ]]; then
-        echo "runtime_setup_failure_before_agent=${instance_id} run_id=${run_id}" >&2
-        exit 3
+      if [[ "${agent_status}" -eq 3 || "${agent_status}" -eq 4 ]]; then
+        echo "pre_model_infrastructure_failure=${instance_id} run_id=${run_id} status=${agent_status}" >&2
+        exit "${agent_status}"
       fi
     else
       echo "reuse_trajectory=${instance_id}"

@@ -103,6 +103,22 @@
 
 运行时准备改为在虚拟环境已经指向同一 patched worktree 时复用现有 editable installation，避免每个单元重复访问 PyPI。实例运行器同时为代理启动前的 setup failure 使用独立退出码，批处理器遇到该退出码时停止并交给批次级恢复，不再消耗实例级零响应重试额度。修复验证确认 runtime revision 为 `658eb2842e8a8b00069b301338bc342b70538f7a`，patched runtime 可直接复用。
 
+## R4 / 模型前网络基础设施失败审计与恢复
+
+- 审计日期：2026-07-25
+- 受影响单元：33
+- 无效基础设施尝试：66
+- 审计索引：`data/manifests/pre_model_infrastructure_failure_reclassification.json`
+- 原始日志归档：`outputs/logs/pre_model_infrastructure_failure_archive/`
+
+R4 运行期间出现集中式 `ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY`。逐项复核原始与 `_attempt_2` 日志后确认，这些运行均在首个模型响应前终止：45 次为 SWE-bench GitHub mirror 克隆过程中的 GnuTLS 握手中断、RPC 断流或 early EOF；19 次为 `apt`、`pip` 或 Conda 环境安装网络超时；2 次为模型中转在返回任何 completion 前报告 `502 Upstream access forbidden`。受影响运行没有 `total_api_calls`、trajectory、prediction 或 evaluator scorecard，因此不是有效 episode 尝试，也不能作为配置未解决结果进入统计分母。
+
+重分类程序同时要求一个单元的两次保留日志均匹配上述模型前基础设施签名，并再次排除任何含模型响应或代理产物的运行。满足条件的 33 个单元从零响应重试清单与不可重试清单中移除；66 份不可变运行日志复制到独立归档，每份 SHA-256 写入审计索引。已有模型响应但没有 prediction 的条目保持 `MODEL_RESPONSE_NO_PREDICTION_NO_RETRY`，没有被释放或重采样。
+
+运行时网络路径随后进行最小修复：SWE-bench mirror 克隆在同一模型前准备过程中最多执行五次 HTTP/1.1 退避重试；长环境命令超时由 500 秒提高到 1,800 秒；容器设置 `PIP_DEFAULT_TIMEOUT=180` 与十次 pip retry，`apt` 使用十次 Acquire retry；模型中转零响应请求的 SDK 重试由三次提高到六次，最大退避增至 60 秒。上述重试均发生在 completion 返回和 episode 计数之前，不改变每个有效 episode 的 25 次模型响应硬上限。
+
+新的 patched runtime 路径为 `tmp/runtime/SWE-agent-local-e04744effe3a`，上游 snapshot 保持 `658eb2842e8a8b00069b301338bc342b70538f7a`。实例运行器现在会识别克隆、依赖安装和零响应中转故障并返回独立的模型前基础设施退出码；批处理器遇到该退出码时转交批次级恢复，而不再把它消耗为实例级 episode 重试。审计程序的二次执行结果为零个待重分类单元，归档校验为 66/66 文件存在且 SHA-256 一致。
+
 ## R2--R4 / 可恢复总控与累计预算检查
 
 - 生效日期：2026-07-19

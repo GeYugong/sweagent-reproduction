@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-07-25",
+  "status": "REQUEUED_AFTER_PRE_MODEL_INFRASTRUCTURE_REPAIR",
+  "cell_count": 33,
+  "attempt_cause_counts": {
+    "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL": 19,
+    "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL": 45,
+    "MODEL_RELAY_502_BEFORE_RESPONSE": 2
+  },
+  "archive_directory": "outputs/logs/pre_model_infrastructure_failure_archive",
+  "entries": [
+    {
+      "batch_id": "bounded_r4_default_aci",
+      "instance_id": "sqlfluff__sqlfluff-1517",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1517",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1517_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1517_20260723T232807Z.log": "9e90f5efb2a5224fc9e3fa79393d70c42be62a911e7efed52682cf1c1852e490",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1517_attempt_2_20260723T233710Z.log": "4e9fabf4e1acd8643fb2c51c602d43cebe908a7702b52622a9a208cc7c9cd864"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_default_aci",
+      "instance_id": "sqlfluff__sqlfluff-1625",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1625",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1625_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1625_20260723T234614Z.log": "c56cf260b7bd06f609dcee80781a0ffc1e58647dfb6c17739f5df60b161cef05",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1625_attempt_2_20260723T235517Z.log": "195e1f8cb16774dc3981d03ea4be65fccc7e52d7e89e90d03c7a32ff7b95cd72"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_default_aci",
+      "instance_id": "sqlfluff__sqlfluff-1733",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1733",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1733_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1733_20260724T000421Z.log": "fb3e0644b53e5bf9ab2ce2acc13410b984d800c4e00202c04126b2aaa5ebe60b",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1733_attempt_2_20260724T001325Z.log": "3eefef788868a3880eaedf1a751f62bc0fac8df4ea3357694a6a60f00af0257a"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_default_aci",
+      "instance_id": "sqlfluff__sqlfluff-1763",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1763",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1763_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1763_20260724T002228Z.log": "f9dc5f6e3eca297375dd4575eef58bf12285178b4c82dd5cf62094a1ce4c772f",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-1763_attempt_2_20260724T003132Z.log": "4d60c12cfa7bbbbd2713f5ae36da8172d889cb7d7c0d273ea95b960cc499dee5"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_default_aci",
+      "instance_id": "sqlfluff__sqlfluff-2419",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-2419",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-2419_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-2419_20260724T004036Z.log": "eca3c014009cc2edf9f43e242a81f500bd85a4c8329d2207132ecde226cc31dc",
+        "bounded_r4_default_aci_sqlfluff_sqlfluff-2419_attempt_2_20260724T004939Z.log": "1ee58ca2e426570720bc7217a3399c4f377c2acbe2dc3ce25d9041fdf13e5fbc"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "marshmallow-code__marshmallow-1343",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1343",
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1343_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1343_20260724T005843Z.log": "12307163e37c31be2d6e7a9149e141d3010e654c9663d4ae67b0906eb5095aa6",
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1343_attempt_2_20260724T010750Z.log": "5a5547b176cb9ee23165dd76d36a0bf575332f72b12f647d2b8ac6b0bcbed96d"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1359",
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1359_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1359_20260724T011656Z.log": "36e4078d411434ada478a00f2f194c9615e0c09f73629398852baf866d7f62b5",
+        "bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1359_attempt_2_20260724T012603Z.log": "4f116918021fe8eda71dd91883f9b4730fbf11af769048219582af70fa6fa206"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pvlib__pvlib-python-1072",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1072",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1072_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1072_20260724T013510Z.log": "6ca453ca47a4a7b4d09926be1b72383bc1667039d9678587c9342553b235a51d",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1072_attempt_2_20260724T014417Z.log": "24cf9dc6ef59dbaf6494f563a55fc1383ff0150f4cad3f7f6ba58e31c9a637ee"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pvlib__pvlib-python-1154",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1154",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1154_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1154_20260724T015324Z.log": "b7dc90d241b8d1397179d0ad3aa441988a818aabbf19ed8d94869f16e0665817",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1154_attempt_2_20260724T020231Z.log": "57907364ee3b504fd39214c2ca91df2179a77de411d9037866ac0dc793ec3acc"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pvlib__pvlib-python-1606",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1606",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1606_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1606_20260724T021138Z.log": "5af45b75bed8a0fa16e1722d1a9d01be3eb84ca7a1f8037b8d27f12a5444f9fb",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1606_attempt_2_20260724T022045Z.log": "c089ad66191ac6287feaa456450d548e987c687ad625ca06f5947501e7defa50"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pvlib__pvlib-python-1707",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1707",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1707_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1707_20260724T022952Z.log": "3d7e86e0700454a9bd1dfeaf4ce24bebd3884c3fcd8265c7896424abea142400",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1707_attempt_2_20260724T023859Z.log": "a5e2abe392a19a2307fd65a5d7142da0c8c5ff38b5b33222f8422820437ea0d0"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pvlib__pvlib-python-1854",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1854",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1854_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1854_20260724T024805Z.log": "b016259dc4c779d34a447e9ae3df935b37e81605a77c7781b5edb7979e809c8d",
+        "bounded_r4_edit_without_linting_pvlib_pvlib-python-1854_attempt_2_20260724T025712Z.log": "3078466ea2e97873466ff0e1fdec4b50e47393cdb2d80dd96bed095bbde1d2ec"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pydicom__pydicom-1139",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1139",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1139_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1139_20260724T030619Z.log": "6e28b2a4721c276c7bb8fda4b64dfc2293fb4ee4c5615e4879632e8aa6f2f67f",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1139_attempt_2_20260724T031526Z.log": "165fe7f0d8171ed0fd8addd54411507f5222164bcf92a8d268978f3eed3f18df"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pydicom__pydicom-1256",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1256",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1256_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1256_20260724T032433Z.log": "fde9fae5ab76efe50a093f57e62806333f0837a63982fc5cfe6082d5fa08b06b",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1256_attempt_2_20260724T033340Z.log": "3590f08ac62a90118ee1c67fd3c342e4604a9c97a27da67f683e66e8600f2935"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pydicom__pydicom-1413",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1413",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1413_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1413_20260724T034246Z.log": "e0327d97456512f191c6e3925d88898a8172a27bf06fe9fd0847f3c1e36913d9",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1413_attempt_2_20260724T035143Z.log": "31613ce9ab4477bbab207c72da1a7e2057631027e7c10e54c43ec2e09488c49d"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pydicom__pydicom-1694",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1694",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1694_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1694_20260724T035244Z.log": "f93fa5f8d24189fc84f43604b330d88871324851e9595e37beb88e821f0ab486",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-1694_attempt_2_20260724T040028Z.log": "ffd014be43a25eca7ad4871ba4669245d42c0e19db044cc42c640b740fe67b8c"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pydicom__pydicom-901",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pydicom_pydicom-901",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-901_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pydicom_pydicom-901_20260724T041139Z.log": "2613e075a3f2b5471340b7eb09ef8b7a2acf6ffc6a02b5a2a2905f3b7ff66ce0",
+        "bounded_r4_edit_without_linting_pydicom_pydicom-901_attempt_2_20260724T042030Z.log": "7ac514cd9e46a5cec9885845b6cdc14e47b43fbf53f627f78d14f19ccf6d1860"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pylint-dev__astroid-1196",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1196",
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1196_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1196_20260724T042923Z.log": "3e1c68977a5de798d71dbaea60986efb8156ba5635e847d58a12d60ecb0a7593",
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1196_attempt_2_20260724T043817Z.log": "a0f36fe38650e5e0c1cce472aa323db853d5dd5ecf2f8e3bf11212829f5a4ffc"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pylint-dev__astroid-1268",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1268",
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1268_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1268_20260724T044141Z.log": "3a769093b5cf46b8f0b5f24f4ed20f46f4bed7b6ddbda48cd04dab9879216ff5",
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1268_attempt_2_20260724T045128Z.log": "a3ac20a7b1245385009eb747990b72aace5939badd8c44ad445507844793b659"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pylint-dev__astroid-1866",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1866",
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1866_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1866_20260724T051434Z.log": "628d4e7368df081cbaa05376d367e05f4a10320807fcc78e55dd67ebf877639e",
+        "bounded_r4_edit_without_linting_pylint-dev_astroid-1866_attempt_2_20260724T052434Z.log": "532961b121006b733ac3e8b10e70769d994ffad1511259df375d66db9ba3c1b0"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pyvista__pyvista-4315",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_pyvista_pyvista-4315",
+        "bounded_r4_edit_without_linting_pyvista_pyvista-4315_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_pyvista_pyvista-4315_20260724T054536Z.log": "7713c96789959a5d48f3ba5a327a3e01e76935cf827b095ec358afe9ad467306",
+        "bounded_r4_edit_without_linting_pyvista_pyvista-4315_attempt_2_20260724T060854Z.log": "fff3f8a3e499d757f6eadaeeb6c08731bcc1b2c741ffbc5cc01f6b7c461d7b1c"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "sqlfluff__sqlfluff-1733",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1733",
+        "bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1733_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1733_20260724T072624Z.log": "a30b80374453105e534934e4adaaa4c3c753c08bcd308048f4f92b80853946f8",
+        "bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1733_attempt_2_20260724T073622Z.log": "22f87fc1c7eada1a04b4d94aa9bd56c11305880693012bc432bdadacb15f18c2"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pvlib__pvlib-python-1154",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pvlib_pvlib-python-1154",
+        "bounded_r4_no_edit_pvlib_pvlib-python-1154_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pvlib_pvlib-python-1154_20260724T094537Z.log": "597989d43117530938029a889ed6fcfd007f2c636b2698f3d50f7c6da64652f7",
+        "bounded_r4_no_edit_pvlib_pvlib-python-1154_attempt_2_20260724T101032Z.log": "91a46854c29d46de25ce9a42ed77a46f1446a063402c8a86bda01fec49618d20"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pvlib__pvlib-python-1606",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pvlib_pvlib-python-1606",
+        "bounded_r4_no_edit_pvlib_pvlib-python-1606_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pvlib_pvlib-python-1606_20260724T104326Z.log": "48dab39de651cc5af303138493c39870dc1bcb556c4436be8093fd9ea8af35ef",
+        "bounded_r4_no_edit_pvlib_pvlib-python-1606_attempt_2_20260724T105218Z.log": "9b175f105f78572de6e925ed444c1a2109e76b1835ff33dcb2557a2b1df2a636"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pylint-dev__astroid-1196",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pylint-dev_astroid-1196",
+        "bounded_r4_no_edit_pylint-dev_astroid-1196_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pylint-dev_astroid-1196_20260724T133948Z.log": "511fd957d5f434fb7938ca1702326beb7c0ecac72ef3320098526bc500579899",
+        "bounded_r4_no_edit_pylint-dev_astroid-1196_attempt_2_20260724T134944Z.log": "793ef889b17a239c7d69d4d36c8c53f3d50668ecf0d6ef3b657811a85924ca87"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pylint-dev__astroid-1268",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pylint-dev_astroid-1268",
+        "bounded_r4_no_edit_pylint-dev_astroid-1268_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pylint-dev_astroid-1268_20260724T135154Z.log": "99e451b5b9ae6b6f1ae68b0d367aa9a808fee1a43a05bae7052455944df9a9fe",
+        "bounded_r4_no_edit_pylint-dev_astroid-1268_attempt_2_20260724T135340Z.log": "10e733e8dfe92d72fab2fbb384ba55559bca731910aee6f0fdd61df7d9490d65"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pylint-dev__astroid-1333",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pylint-dev_astroid-1333",
+        "bounded_r4_no_edit_pylint-dev_astroid-1333_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pylint-dev_astroid-1333_20260724T140343Z.log": "ab5be1355f62bde2424cf111bd1756ecb6505da343bd5c754134957fb7221a3a",
+        "bounded_r4_no_edit_pylint-dev_astroid-1333_attempt_2_20260724T140544Z.log": "a20e2ab4a3d38477354d4ee3fedd36a8786c80d1b1089636720e5eebe31ff928"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pylint-dev__astroid-1866",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pylint-dev_astroid-1866",
+        "bounded_r4_no_edit_pylint-dev_astroid-1866_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pylint-dev_astroid-1866_20260724T140758Z.log": "2681c286f2a6bfe37a0e27a945e30839e8a1ce593d55594a6227beaee8b56804",
+        "bounded_r4_no_edit_pylint-dev_astroid-1866_attempt_2_20260724T141810Z.log": "d3424e7e8610574d9edc38208c882f7fe74a3b893a28266f76daa5390c255fc2"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pylint-dev__astroid-1978",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pylint-dev_astroid-1978",
+        "bounded_r4_no_edit_pylint-dev_astroid-1978_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pylint-dev_astroid-1978_20260724T142803Z.log": "22cda0c02a54b25ef902d24c185c259ed9948466073dd5ec8671bc20c6353671",
+        "bounded_r4_no_edit_pylint-dev_astroid-1978_attempt_2_20260724T143007Z.log": "7f62a6cd71c26ddac0ee4480b10011d6e7a1a34c2685153dbea110553aa54e1e"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pyvista__pyvista-4315",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_pyvista_pyvista-4315",
+        "bounded_r4_no_edit_pyvista_pyvista-4315_attempt_2"
+      ],
+      "root_causes": [
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_pyvista_pyvista-4315_20260724T143206Z.log": "a70532c3dbce1bfc4e9ec59dd9c760bf9135af1100e48a2f8a01e5f7e2a31460",
+        "bounded_r4_no_edit_pyvista_pyvista-4315_attempt_2_20260724T144107Z.log": "f3a0b8731c9a223e652f867663e85ab93473027b3ee08c957cfef5db6f112b10"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "sqlfluff__sqlfluff-1517",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1517",
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1517_attempt_2"
+      ],
+      "root_causes": [
+        "MODEL_RELAY_502_BEFORE_RESPONSE",
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1517_20260724T145008Z.log": "dabcc9d250efffe4c97388d82177c331616a45a687cdb1d2d651afe0d6bbc31b",
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1517_attempt_2_20260724T151202Z.log": "ab55ae0b76dff1d894df639bb4c67ae13264443ca165ced6971f3dc6e3744a06"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "sqlfluff__sqlfluff-1625",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1625",
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1625_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "MODEL_RELAY_502_BEFORE_RESPONSE"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1625_20260724T151508Z.log": "c40d12513178c5fea95bd9318e787d14ef518f5527a4d73704fefae9d98839ee",
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1625_attempt_2_20260724T151906Z.log": "163e1b2a817acfcca414173d486fe5c04f24f52a0988fcefa1042cdf10997688"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "sqlfluff__sqlfluff-1733",
+      "invalid_attempt_run_ids": [
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1733",
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1733_attempt_2"
+      ],
+      "root_causes": [
+        "GIT_TLS_CLONE_FAILURE_BEFORE_MODEL",
+        "DEPENDENCY_SETUP_NETWORK_FAILURE_BEFORE_MODEL"
+      ],
+      "run_log_sha256": {
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1733_20260724T154451Z.log": "7bd04278f4f7c54c361af78294c8477a31b95156ebd91d5a14c7307704955fab",
+        "bounded_r4_no_edit_sqlfluff_sqlfluff-1733_attempt_2_20260724T154919Z.log": "ddfcf68402508b5fa66fbc5ce10d406e797436f4c48c1a23569f92556d5d11c1"
+      },
+      "reclassification": "PRE_MODEL_INFRASTRUCTURE_FAILURE_NOT_AN_EPISODE_ATTEMPT",
+      "reason": "Both retained attempts ended before any model response because of documented repository, dependency-network, or relay infrastructure failure."
+    }
+  ]
+}
