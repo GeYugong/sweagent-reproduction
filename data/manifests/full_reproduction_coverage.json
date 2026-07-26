@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "as_of": "2026-07-17",
-  "generated_at_utc": "2026-07-17T02:54:44.239945+00:00",
+  "as_of": "2026-07-26",
+  "generated_at_utc": "2026-07-26T07:53:54.167615+00:00",
   "scope": "SWE-agent paper public-artifact completion audit",
   "status": "COMPLETE_PUBLIC_ARTIFACT_REPRODUCTION",
   "inputs": {
     "matrix": {
       "path": "conf/full_paper_matrix.yaml",
-      "bytes": 27995,
-      "sha256": "8263def10e35d5561800207491739e5fca4fae0085cb2f4cda8d81b27e630ad2"
+      "bytes": 28574,
+      "sha256": "9151df512ab4620708fd6259e7c4e5bc871e5673aa90a1d208ceab1e0ee61d6b"
     },
     "inventory": {
       "path": "conf/paper_output_inventory.yaml",
@@ -1938,7 +1938,7 @@
     "computed_public_artifact_reproduction_complete": true,
     "declared_public_artifact_reproduction_complete": true,
     "exact_model_rerun_complete": false,
-    "modern_replication_complete": false,
+    "modern_replication_complete": true,
     "strict_full_paper_reproduction_complete": false
   },
   "outputs": {
@@ -1949,8 +1949,8 @@
     },
     "completion_audit": {
       "path": "docs/public_artifact_completion_audit.md",
-      "bytes": 3119,
-      "sha256": "0e52c8d7159ae4a6c17d33106f20aa42cbe03a36157e327883827fd917b7f9b0"
+      "bytes": 3181,
+      "sha256": "4cf6728080d621462549e04e752a4a9e65053f9755614a62f049d076064e5d3d"
     }
   }
 }

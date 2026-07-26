@@ -22,8 +22,25 @@ elif ! git -C "${runtime_root}" apply --reverse --check "${patch_file}"; then
   exit 1
 fi
 
-"${HOME}/.local/bin/uv" pip install \
-  --python "${venv_root}/bin/python" \
-  --editable "${runtime_root}"
+if "${venv_root}/bin/python" - "${runtime_root}" <<'PY'
+import pathlib
+import sys
+
+runtime_root = pathlib.Path(sys.argv[1]).resolve()
+try:
+    import sweagent
+except ImportError:
+    raise SystemExit(1)
+installed_root = pathlib.Path(sweagent.__file__).resolve().parent.parent
+raise SystemExit(0 if installed_root == runtime_root else 1)
+PY
+then
+  echo "runtime_install=reused"
+else
+  "${HOME}/.local/bin/uv" pip install \
+    --python "${venv_root}/bin/python" \
+    --editable "${runtime_root}"
+  echo "runtime_install=installed"
+fi
 
 printf 'snapshot=%s\nruntime=%s\n' "${snapshot}" "${runtime_root}"

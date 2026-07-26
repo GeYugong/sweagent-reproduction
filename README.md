@@ -2,7 +2,7 @@
 
 本仓库用于完整复现与扩展研究《SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering》。研究目标是从作者工件复算、论文精确模型重跑和现代模型复验三条独立证据链，重新生成论文全部经验结果、消融和轨迹分析。
 
-当前状态（2026-07-17）：公开工件复现已完成，论文输出清单覆盖 54/54；论文原模型严格重跑为 0/18，受退役模型、未发布精确配置、预算和正式运行资源门槛阻塞。因此整篇论文严格复现尚未完成，现代模型结果也不计作原模型替代。
+当前状态（2026-07-26）：公开工件复现已完成，论文输出清单覆盖 54/54；预算约束的现代 ACI 复现也已完成，九配置 × 23 个 dev 实例 × 四重复共 828/828 个单元进入 canonical 终态，并完成 McNemar、Holm、instance-cluster bootstrap、失败分解、资源审计与原始工件哈希。论文原模型严格重跑仍为 0/18，因此整篇论文 strict/exact reproduction 仍未完成，现代模型结果不作为原模型替代。
 
 ## 研究范围
 
@@ -51,7 +51,7 @@
 - 每次运行均记录代码哈希、配置、模型标识、时间、token、成本和退出状态；
 - 开发集在正式实验前冻结。
 
-综合结果见 [docs/reproduction_report.md](docs/reproduction_report.md)，完整方案见 [docs/full_paper_reproduction_plan.md](docs/full_paper_reproduction_plan.md)，公开工件完成审计见 [docs/public_artifact_completion_audit.md](docs/public_artifact_completion_audit.md)，零成本再生成审计见 [docs/zero_cost_regeneration_audit.md](docs/zero_cost_regeneration_audit.md)，现代 dev20 基线统计见 [docs/modern_dev20_baseline_analysis.md](docs/modern_dev20_baseline_analysis.md)，官方工件追溯与已复算结果见 [docs/artifact_provenance.md](docs/artifact_provenance.md)，A01–A10 实例级分析见 [docs/official_instance_analyses.md](docs/official_instance_analyses.md)，A13/A14 定性案例与运行时 prompt/ACI 审计见 [docs/official_qualitative_interface_audit.md](docs/official_qualitative_interface_audit.md)，历史评测聚合器验证见 [docs/evaluator_replay.md](docs/evaluator_replay.md)，论文期协议与缺失资产边界见 [docs/protocol_recovery_audit.md](docs/protocol_recovery_audit.md)，机器清单见 [conf/full_paper_matrix.yaml](conf/full_paper_matrix.yaml)，逐次记录见 [logs/experiment_log.md](logs/experiment_log.md)。
+综合结果见 [docs/reproduction_report.md](docs/reproduction_report.md)，现代 ACI 最终统计见 [docs/bounded_modern_reproduction_report.md](docs/bounded_modern_reproduction_report.md)，完整方案见 [docs/full_paper_reproduction_plan.md](docs/full_paper_reproduction_plan.md)，公开工件完成审计见 [docs/public_artifact_completion_audit.md](docs/public_artifact_completion_audit.md)，零成本再生成审计见 [docs/zero_cost_regeneration_audit.md](docs/zero_cost_regeneration_audit.md)，现代 dev20 基线统计见 [docs/modern_dev20_baseline_analysis.md](docs/modern_dev20_baseline_analysis.md)，官方工件追溯与已复算结果见 [docs/artifact_provenance.md](docs/artifact_provenance.md)，A01–A10 实例级分析见 [docs/official_instance_analyses.md](docs/official_instance_analyses.md)，A13/A14 定性案例与运行时 prompt/ACI 审计见 [docs/official_qualitative_interface_audit.md](docs/official_qualitative_interface_audit.md)，历史评测聚合器验证见 [docs/evaluator_replay.md](docs/evaluator_replay.md)，论文期协议与缺失资产边界见 [docs/protocol_recovery_audit.md](docs/protocol_recovery_audit.md)，机器清单见 [conf/full_paper_matrix.yaml](conf/full_paper_matrix.yaml)，逐次记录见 [logs/experiment_log.md](logs/experiment_log.md)。
 
 论文源码中的 ACI 消融、超参数、pass@k 与失败模式聚合值可用以下命令重建：
 
@@ -98,4 +98,4 @@ wsl -d Ubuntu --cd /mnt/d/0code/Research/05 `
 - API 密钥只通过环境变量或未跟踪的密钥文件提供。
 - 公共 benchmark 与私有代码严格分离。
 - 不修改共享 conda 环境、全局配置或其他项目目录。
-- 服务器操作仅限 `/public/home/mty/GeYugong/05_sweagent_repro_ser/`。
+- 正式现代实验全部在本地 WSL2/Docker 完成，未使用服务器；临时服务器目录已在完成后删除。

@@ -206,10 +206,16 @@ PY
   while true; do
     trace_root="${repo_root}/outputs/traces/${run_id}"
     if ! find "${trace_root}" -maxdepth 1 -name '*.traj' -print -quit 2>/dev/null | grep -q .; then
-      if ! SWE_AGENT_MAX_API_CALLS="${max_api_calls}" \
+      agent_status=0
+      SWE_AGENT_MAX_API_CALLS="${max_api_calls}" \
         "${repo_root}/scripts/run_local_api_instance.sh" \
-        "${instance_id}" "${model_name}" "${run_id}"; then
-        echo "agent_run_failed=${instance_id} run_id=${run_id}"
+        "${instance_id}" "${model_name}" "${run_id}" || agent_status=$?
+      if [[ "${agent_status}" -ne 0 ]]; then
+        echo "agent_run_failed=${instance_id} run_id=${run_id} status=${agent_status}"
+      fi
+      if [[ "${agent_status}" -eq 3 || "${agent_status}" -eq 4 ]]; then
+        echo "pre_model_infrastructure_failure=${instance_id} run_id=${run_id} status=${agent_status}" >&2
+        exit "${agent_status}"
       fi
     else
       echo "reuse_trajectory=${instance_id}"

@@ -18,6 +18,510 @@
       "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
       "date": "2026-07-18",
       "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pvlib__pvlib-python-1154",
+      "original_run_id": "bounded_r2_no_search_pvlib_pvlib-python-1154",
+      "retry_run_id": "bounded_r2_no_search_pvlib_pvlib-python-1154_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-20",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pylint-dev__astroid-1866",
+      "original_run_id": "bounded_r2_no_search_pylint-dev_astroid-1866",
+      "retry_run_id": "bounded_r2_no_search_pylint-dev_astroid-1866_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-20",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pylint-dev__astroid-1978",
+      "original_run_id": "bounded_r2_no_search_pylint-dev_astroid-1978",
+      "retry_run_id": "bounded_r2_no_search_pylint-dev_astroid-1978_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-20",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pvlib__pvlib-python-1606",
+      "original_run_id": "bounded_r2_no_search_pvlib_pvlib-python-1606",
+      "retry_run_id": "bounded_r2_no_search_pvlib_pvlib-python-1606_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-20",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pvlib__pvlib-python-1707",
+      "original_run_id": "bounded_r2_no_search_pvlib_pvlib-python-1707",
+      "retry_run_id": "bounded_r2_no_search_pvlib_pvlib-python-1707_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pydicom__pydicom-1139",
+      "original_run_id": "bounded_r2_no_search_pydicom_pydicom-1139",
+      "retry_run_id": "bounded_r2_no_search_pydicom_pydicom-1139_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pydicom__pydicom-1413",
+      "original_run_id": "bounded_r2_no_search_pydicom_pydicom-1413",
+      "retry_run_id": "bounded_r2_no_search_pydicom_pydicom-1413_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_no_search",
+      "instance_id": "pylint-dev__astroid-1196",
+      "original_run_id": "bounded_r2_no_search_pylint-dev_astroid-1196",
+      "retry_run_id": "bounded_r2_no_search_pylint-dev_astroid-1196_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_window_30",
+      "instance_id": "sqlfluff__sqlfluff-1733",
+      "original_run_id": "bounded_r2_window_30_sqlfluff_sqlfluff-1733",
+      "retry_run_id": "bounded_r2_window_30_sqlfluff_sqlfluff-1733_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_window_30",
+      "instance_id": "sqlfluff__sqlfluff-1763",
+      "original_run_id": "bounded_r2_window_30_sqlfluff_sqlfluff-1763",
+      "retry_run_id": "bounded_r2_window_30_sqlfluff_sqlfluff-1763_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_window_30",
+      "instance_id": "sqlfluff__sqlfluff-2419",
+      "original_run_id": "bounded_r2_window_30_sqlfluff_sqlfluff-2419",
+      "retry_run_id": "bounded_r2_window_30_sqlfluff_sqlfluff-2419_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "marshmallow-code__marshmallow-1343",
+      "original_run_id": "bounded_r2_full_file_marshmallow-code_marshmallow-1343",
+      "retry_run_id": "bounded_r2_full_file_marshmallow-code_marshmallow-1343_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "original_run_id": "bounded_r2_full_file_marshmallow-code_marshmallow-1359",
+      "retry_run_id": "bounded_r2_full_file_marshmallow-code_marshmallow-1359_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pvlib__pvlib-python-1072",
+      "original_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1072",
+      "retry_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1072_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pvlib__pvlib-python-1154",
+      "original_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1154",
+      "retry_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1154_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pvlib__pvlib-python-1606",
+      "original_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1606",
+      "retry_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1606_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pvlib__pvlib-python-1707",
+      "original_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1707",
+      "retry_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1707_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pvlib__pvlib-python-1854",
+      "original_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1854",
+      "retry_run_id": "bounded_r2_full_file_pvlib_pvlib-python-1854_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pydicom__pydicom-1139",
+      "original_run_id": "bounded_r2_full_file_pydicom_pydicom-1139",
+      "retry_run_id": "bounded_r2_full_file_pydicom_pydicom-1139_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pydicom__pydicom-1256",
+      "original_run_id": "bounded_r2_full_file_pydicom_pydicom-1256",
+      "retry_run_id": "bounded_r2_full_file_pydicom_pydicom-1256_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pylint-dev__astroid-1196",
+      "original_run_id": "bounded_r2_full_file_pylint-dev_astroid-1196",
+      "retry_run_id": "bounded_r2_full_file_pylint-dev_astroid-1196_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r2_full_file_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r2_full_file_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "sqlfluff__sqlfluff-1517",
+      "original_run_id": "bounded_r2_full_file_sqlfluff_sqlfluff-1517",
+      "retry_run_id": "bounded_r2_full_file_sqlfluff_sqlfluff-1517_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "sqlfluff__sqlfluff-1733",
+      "original_run_id": "bounded_r2_full_file_sqlfluff_sqlfluff-1733",
+      "retry_run_id": "bounded_r2_full_file_sqlfluff_sqlfluff-1733_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_file",
+      "instance_id": "sqlfluff__sqlfluff-1763",
+      "original_run_id": "bounded_r2_full_file_sqlfluff_sqlfluff-1763",
+      "retry_run_id": "bounded_r2_full_file_sqlfluff_sqlfluff-1763_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "original_run_id": "bounded_r2_full_history_marshmallow-code_marshmallow-1359",
+      "retry_run_id": "bounded_r2_full_history_marshmallow-code_marshmallow-1359_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pvlib__pvlib-python-1154",
+      "original_run_id": "bounded_r2_full_history_pvlib_pvlib-python-1154",
+      "retry_run_id": "bounded_r2_full_history_pvlib_pvlib-python-1154_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pvlib__pvlib-python-1606",
+      "original_run_id": "bounded_r2_full_history_pvlib_pvlib-python-1606",
+      "retry_run_id": "bounded_r2_full_history_pvlib_pvlib-python-1606_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pydicom__pydicom-1694",
+      "original_run_id": "bounded_r2_full_history_pydicom_pydicom-1694",
+      "retry_run_id": "bounded_r2_full_history_pydicom_pydicom-1694_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pydicom__pydicom-901",
+      "original_run_id": "bounded_r2_full_history_pydicom_pydicom-901",
+      "retry_run_id": "bounded_r2_full_history_pydicom_pydicom-901_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pylint-dev__astroid-1196",
+      "original_run_id": "bounded_r2_full_history_pylint-dev_astroid-1196",
+      "retry_run_id": "bounded_r2_full_history_pylint-dev_astroid-1196_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pylint-dev__astroid-1268",
+      "original_run_id": "bounded_r2_full_history_pylint-dev_astroid-1268",
+      "retry_run_id": "bounded_r2_full_history_pylint-dev_astroid-1268_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pylint-dev__astroid-1333",
+      "original_run_id": "bounded_r2_full_history_pylint-dev_astroid-1333",
+      "retry_run_id": "bounded_r2_full_history_pylint-dev_astroid-1333_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pylint-dev__astroid-1866",
+      "original_run_id": "bounded_r2_full_history_pylint-dev_astroid-1866",
+      "retry_run_id": "bounded_r2_full_history_pylint-dev_astroid-1866_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pylint-dev__astroid-1978",
+      "original_run_id": "bounded_r2_full_history_pylint-dev_astroid-1978",
+      "retry_run_id": "bounded_r2_full_history_pylint-dev_astroid-1978_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r2_full_history_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r2_full_history_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "sqlfluff__sqlfluff-1517",
+      "original_run_id": "bounded_r2_full_history_sqlfluff_sqlfluff-1517",
+      "retry_run_id": "bounded_r2_full_history_sqlfluff_sqlfluff-1517_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-21",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r2_full_history",
+      "instance_id": "sqlfluff__sqlfluff-1733",
+      "original_run_id": "bounded_r2_full_history_sqlfluff_sqlfluff-1733",
+      "retry_run_id": "bounded_r2_full_history_sqlfluff_sqlfluff-1733_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-22",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r3_iterative_search",
+      "instance_id": "pydicom__pydicom-1694",
+      "original_run_id": "bounded_r3_iterative_search_pydicom_pydicom-1694",
+      "retry_run_id": "bounded_r3_iterative_search_pydicom_pydicom-1694_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-22",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r3_iterative_search",
+      "instance_id": "pylint-dev__astroid-1333",
+      "original_run_id": "bounded_r3_iterative_search_pylint-dev_astroid-1333",
+      "retry_run_id": "bounded_r3_iterative_search_pylint-dev_astroid-1333_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-23",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r3_iterative_search",
+      "instance_id": "pylint-dev__astroid-1866",
+      "original_run_id": "bounded_r3_iterative_search_pylint-dev_astroid-1866",
+      "retry_run_id": "bounded_r3_iterative_search_pylint-dev_astroid-1866_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-23",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r3_iterative_search",
+      "instance_id": "pylint-dev__astroid-1978",
+      "original_run_id": "bounded_r3_iterative_search_pylint-dev_astroid-1978",
+      "retry_run_id": "bounded_r3_iterative_search_pylint-dev_astroid-1978_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-23",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r3_window_30",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "original_run_id": "bounded_r3_window_30_marshmallow-code_marshmallow-1359",
+      "retry_run_id": "bounded_r3_window_30_marshmallow-code_marshmallow-1359_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-23",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r3_full_file",
+      "instance_id": "marshmallow-code__marshmallow-1359",
+      "original_run_id": "bounded_r3_full_file_marshmallow-code_marshmallow-1359",
+      "retry_run_id": "bounded_r3_full_file_marshmallow-code_marshmallow-1359_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-23",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r3_full_file",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r3_full_file_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r3_full_file_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-23",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_default_aci",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_default_aci_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_default_aci_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-24",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "sqlfluff__sqlfluff-1517",
+      "original_run_id": "bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1517",
+      "retry_run_id": "bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1517_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-24",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_edit_without_linting",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_edit_without_linting_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_edit_without_linting_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-25",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_no_edit",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_no_edit_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_no_edit_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-25",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_iterative_search",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_iterative_search_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_iterative_search_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-25",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_no_search",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_no_search_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_no_search_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-25",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_window_30",
+      "instance_id": "pvlib__pvlib-python-1072",
+      "original_run_id": "bounded_r4_window_30_pvlib_pvlib-python-1072",
+      "retry_run_id": "bounded_r4_window_30_pvlib_pvlib-python-1072_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-25",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_window_30",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_window_30_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_window_30_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-26",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_full_file",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_full_file_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_full_file_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-26",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_full_history",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_full_history_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_full_history_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-26",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
+    },
+    {
+      "batch_id": "bounded_r4_no_demonstration",
+      "instance_id": "pyvista__pyvista-4315",
+      "original_run_id": "bounded_r4_no_demonstration_pyvista_pyvista-4315",
+      "retry_run_id": "bounded_r4_no_demonstration_pyvista_pyvista-4315_attempt_2",
+      "classification": "ZERO_MODEL_RESPONSE_INFRASTRUCTURE_FAILURE",
+      "date": "2026-07-26",
+      "reason": "The original attempt ended without a model response, trajectory, prediction, or evaluator result. One retained-attempt retry is authorized automatically by the frozen protocol."
     }
   ]
 }

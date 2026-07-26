@@ -88,6 +88,37 @@
 
 该实例在第 25 次调用后触发 SWE-agent 的 `CostLimitExceededError: API call limit reached`，没有在上限前生成 `all_preds.jsonl`。原批处理实现因此退出；恢复机制读取保留运行日志中的 25 次调用记录，在启动替代容器之前将该实例登记为 `MODEL_RESPONSE_NO_PREDICTION_NO_RETRY`。恢复后驱动跳过该实例并进入后续样本，未产生重复模型调用。该终态与 evaluator 已完成的样本分开保留，最终报告将把它归入未生成 prediction 的模型响应后失败分解。
 
+## R2--R4 / 系统性运行时安装失败重分类与恢复
+
+- 审计日期：2026-07-20
+- 受影响单元：523（R2：109；R3：207；R4：207）
+- 审计索引：`data/manifests/runtime_setup_failure_reclassification.json`
+- 原始日志归档：`outputs/logs/runtime_setup_failure_archive/`
+
+总控日志中的 `completed_stage=R4` 只表示 R2--R4 的调度循环已走完，并不证明 828 个实验单元均已完成。产物复核显示，R3 和 R4 各生成 414 个原始/恢复尝试目录，但两轮均为零 trajectory、零 prediction；R2 也只有 85 个单元生成 trajectory。失败日志一致显示，`prepare_local_runtime.sh` 在代理进程启动前执行 editable install 时，因访问 PyPI 获取 `setuptools` 超时而退出。模型客户端没有启动，不存在模型响应或 API usage。
+
+批处理器此前仅依据“无模型响应、无 prediction”授权 `_attempt_2`，又在第二次同类失败后将这些单元记为 `ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY`。该分类不准确：两个目录都不是模型 episode 尝试，而是代理启动前的运行时准备失败。若把这些目录作为 R3/R4 终态，将使重复轮次只反映一次系统性网络故障，不能支持预注册的配置比较。
+
+重分类程序逐项要求原始与 `_attempt_2` 的 setup 日志同时包含 `sweagent` editable build、PyPI `setuptools` 获取失败和连接超时标记，并再次确认两次运行均无 `total_api_calls`、trajectory 或 prediction。满足全部条件的 523 个单元从零响应重试和不可重试清单中移除；其 1,046 份 setup 日志在覆盖前复制到独立归档，SHA-256 写入审计索引。其余已有模型响应、evaluator 失败或不满足精确签名的终态未改变。
+
+运行时准备改为在虚拟环境已经指向同一 patched worktree 时复用现有 editable installation，避免每个单元重复访问 PyPI。实例运行器同时为代理启动前的 setup failure 使用独立退出码，批处理器遇到该退出码时停止并交给批次级恢复，不再消耗实例级零响应重试额度。修复验证确认 runtime revision 为 `658eb2842e8a8b00069b301338bc342b70538f7a`，patched runtime 可直接复用。
+
+## R4 / 模型前网络基础设施失败审计与恢复
+
+- 审计日期：2026-07-25
+- 受影响单元：33
+- 无效基础设施尝试：66
+- 审计索引：`data/manifests/pre_model_infrastructure_failure_reclassification.json`
+- 原始日志归档：`outputs/logs/pre_model_infrastructure_failure_archive/`
+
+R4 运行期间出现集中式 `ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY`。逐项复核原始与 `_attempt_2` 日志后确认，这些运行均在首个模型响应前终止：45 次为 SWE-bench GitHub mirror 克隆过程中的 GnuTLS 握手中断、RPC 断流或 early EOF；19 次为 `apt`、`pip` 或 Conda 环境安装网络超时；2 次为模型中转在返回任何 completion 前报告 `502 Upstream access forbidden`。受影响运行没有 `total_api_calls`、trajectory、prediction 或 evaluator scorecard，因此不是有效 episode 尝试，也不能作为配置未解决结果进入统计分母。
+
+重分类程序同时要求一个单元的两次保留日志均匹配上述模型前基础设施签名，并再次排除任何含模型响应或代理产物的运行。满足条件的 33 个单元从零响应重试清单与不可重试清单中移除；66 份不可变运行日志复制到独立归档，每份 SHA-256 写入审计索引。已有模型响应但没有 prediction 的条目保持 `MODEL_RESPONSE_NO_PREDICTION_NO_RETRY`，没有被释放或重采样。
+
+运行时网络路径随后进行最小修复：SWE-bench mirror 克隆在同一模型前准备过程中最多执行五次 HTTP/1.1 退避重试；长环境命令超时由 500 秒提高到 1,800 秒；容器设置 `PIP_DEFAULT_TIMEOUT=180` 与十次 pip retry，`apt` 使用十次 Acquire retry；模型中转零响应请求的 SDK 重试由三次提高到六次，最大退避增至 60 秒。上述重试均发生在 completion 返回和 episode 计数之前，不改变每个有效 episode 的 25 次模型响应硬上限。
+
+新的 patched runtime 路径为 `tmp/runtime/SWE-agent-local-e04744effe3a`，上游 snapshot 保持 `658eb2842e8a8b00069b301338bc342b70538f7a`。实例运行器现在会识别克隆、依赖安装和零响应中转故障并返回独立的模型前基础设施退出码；批处理器遇到该退出码时转交批次级恢复，而不再把它消耗为实例级 episode 重试。审计程序的二次执行结果为零个待重分类单元，归档校验为 66/66 文件存在且 SHA-256 一致。
+
 ## R2--R4 / 可恢复总控与累计预算检查
 
 - 生效日期：2026-07-19
@@ -98,3 +129,25 @@ R1 的九个批次已执行完毕；其后续阶段此前没有对应的清单�
 总控重启不会产生隐式重采样：批处理运行器先检查 evaluator scorecard、模型响应后终态清单和零响应授权重试清单，再决定是否启动实例。已有任意持久化模型响应而缺 prediction 的条目保持不可重跑；零模型响应仍仅有一个保留的 `_attempt_2`。因此，批次级恢复只覆盖主机/脚本中断，不改变冻结的实例级重试规则。
 
 预算脚本改为在 R2、R3、R4 检查点累计读取从 R1 至当前轮的全部 trajectory usage，而非只读取当前轮。这样 50 × `C0` 暂停线和 80 × `C0` 硬停线始终针对实验累计消耗生效。R1 完成后的累计账本为 174 条轨迹、保守使用量 9.7902 × `C0`，状态为 `WITHIN_RELATIVE_BUDGET`。
+
+## R4 / 最终停止点与分析冻结
+
+- 完成日期：2026-07-26
+- 调度终态：`completed_stage=R4`
+- 预注册单元：828/828
+- 新增单元：808/808
+- 原始 evaluator scorecard：717（既有基线20，新增697）
+- 协议终态：111
+- 不可重试清单与 evaluator 重叠：6（canonical 分析以 evaluator 优先）
+- 轨迹预算账本：697 条 trajectory，39.8713 × `C0`
+- 含保留日志恢复 usage 的最终保守值：44.3438 × `C0`
+
+R4 最后一个批次为 `bounded_r4_no_demonstration`，最后一个已评分单元为 `sqlfluff__sqlfluff-2419`。总控在完成 evaluator 后运行累计预算评估并输出 `completed_stage=R4`，随后正常退出。没有启动第五轮、额外模型、prompt 变体、配置或 Lite test。
+
+最终分析把四个 plan 的 828 个计划键作为唯一分母。20 个 default-ACI dev20 基线从冻结分析清单计入 repetition 1；697 个新增单元直接读取原始 scorecard；其余111个按不可重试协议进入未解决分母。117条不可重试清单记录中有6条后来保留了 evaluator scorecard，因此只按 scorecard 计一次，避免重复失败。
+
+每个配置固定92个单元。默认 ACI 为34/92；八个变体的解决数依次为35、31、34、28、34、29、27、33。八项 exact McNemar 经 Holm 校正后均未达到0.05显著性；完成判定不依赖效应方向或显著性。按实例聚类的10,000次 bootstrap 使用冻结 seed 42。
+
+原始 trajectory、prediction、scorecard、配置和协议终态日志的 SHA-256 写入 `data/manifests/bounded_modern_artifact_index.json`；828条 canonical 终态写入 `data/manifests/bounded_modern_terminal_scorecards.json`。统计、失败分解和资源账本写入 `data/manifests/bounded_modern_final_analysis.json`，完整报告为 `docs/bounded_modern_reproduction_report.md`。
+
+最终停止标志为 `BOUNDED_MODERN_REPRODUCTION_COMPLETE`。该标志确认预算约束现代复现完成，但不改变论文原模型与私有工件边界：`exact_model_rerun_complete=false`，`strict_full_paper_reproduction_complete=false`。

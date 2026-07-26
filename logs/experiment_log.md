@@ -1879,3 +1879,45 @@ R1 新增 187 个 episode，累计 9.35 × C0；R2、R3、R4 各新增 207 个�
 R1 已物化为九个可恢复批次：default ACI 补齐 3 个 holdout，八个单因素变体各覆盖 23 个 dev 实例。20 个既有 default 轨迹仅计为可信的 repetition-1 单元，不复制或重跑。新增单元为 187，调用绝对上限为 4,675。
 
 执行器默认只输出计划；付费模式必须有独立环境确认。每完成一个批次，预算脚本从 trajectory 的 model stats 汇总 input/output token 与调用，并以现有 dev20 usage 为 `C0` 基线给出保守相对倍数。达到 50 × C0 或 80 × C0 时停止，不根据模型结果改变剩余矩阵。准备、语法检查和计划输出均已完成，新增 API 调用为 0。
+
+## 2026-07-26 — EXP-BOUNDED-FINAL-001：828单元现代 ACI 复现最终收口
+
+### 执行终态
+
+R1–R4 总控完成全部预注册批次，最终日志输出 `completed_stage=R4` 后正常退出。计划矩阵为九配置 × 23个 SWE-bench Lite dev实例 ×四重复，共828个单元。20个 default-ACI dev20基线作为 repetition 1 的既有证据；新增808个单元中，697个保存 trajectory、prediction和 evaluator scorecard，111个按冻结不可重试规则保存协议终态。
+
+117条不可重试记录中有6条同时存在 evaluator scorecard。canonical 汇总以 evaluator scorecard 为优先且只计一次，因此单元恒等式为20 + 697 + 111 = 828。模型响应后无 prediction、evaluator失败和容器失败均未重试；零模型响应只允许一个保留的 `_attempt_2`。系统性代理启动前安装失败和模型前网络失败已分别完成签名重分类、原日志归档和哈希审计。
+
+### 配置结果与预注册统计
+
+每个配置固定92个单元。`RESOLVED_FULL` 依次为：
+
+- default ACI：34/92；
+- edit without linting：35/92；
+- no edit：31/92；
+- iterative search：34/92；
+- no search：28/92；
+- window 30：34/92；
+- full file：29/92；
+- full history：27/92；
+- no demonstration：33/92。
+
+八个变体分别与 default ACI 按实例和 repetition 配对。双侧 exact McNemar 的原始 p 值经八比较 Holm family-wise 校正后均为1.0，没有比较达到0.05显著性。效应区间使用 seed 42 的10,000次 instance-cluster bootstrap，cluster 内保留四个 repetition；各区间均包含0或以0为端点。实验未因效应方向或显著性增加样本。
+
+### 失败、usage 与工件
+
+828个单元中 `RESOLVED_FULL` 285、`RESOLVED_PARTIAL` 40、`RESOLVED_NO` 220、`PATCH_APPLY_FAILED` 69、普通 `NOT_GENERATED` 97；协议终态进一步包含68个模型响应后无 prediction、42个零响应重试耗尽、5个 evaluator失败、1个 evaluator基础设施失败和1个模型响应后容器失败。
+
+trajectory-only 预算账本记录697条轨迹、14,689次调用、218,665,407 input tokens、2,807,136 output tokens，保守值39.8713 × `C0`。从保留日志补足无 trajectory 的模型响应后 usage 后，新增808单元为16,314次调用、243,755,414 input tokens、3,097,085 output tokens；保守值44.3438 × `C0`，低于50 ×常规线与80 ×硬停线。美元单价和失败请求账单不可核验，美元成本保持未知而非0。
+
+`scripts/analyze_bounded_modern_reproduction.py` 确定性生成828条 canonical 终态、配置汇总、McNemar/Holm/bootstrap、失败分解和原始工件 SHA-256 索引。主要输出为：
+
+- `data/manifests/bounded_modern_terminal_scorecards.json`；
+- `data/manifests/bounded_modern_artifact_index.json`；
+- `data/manifests/bounded_modern_final_analysis.json`；
+- `data/derived/bounded_modern_*.csv`；
+- `docs/bounded_modern_reproduction_report.md`。
+
+### 完成边界
+
+公开工件仍为54/54，ACI静态与运行时验证仍为8/8。预算约束现代研究达到唯一停止点 `BOUNDED_MODERN_REPRODUCTION_COMPLETE`，随后不再启动第五轮、新模型、新 prompt、新配置或 Lite test。`modern_replication_complete=true`；论文原模型和私有工件仍不可得，因此 `exact_model_rerun_complete=false`、`strict_full_paper_reproduction_complete=false`。正式实验全部在本地 WSL2/Docker 顺序执行，GPU和远程服务器均未使用。

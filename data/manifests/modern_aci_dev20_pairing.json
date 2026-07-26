@@ -72,8 +72,8 @@
     },
     "runtime_validation": {
       "path": "data/manifests/modern_aci_runtime_validation.json",
-      "bytes": 6462,
-      "sha256": "ce2071a52015ff520ad10457451a7db271962d9d956370453d0662dd690dde50"
+      "bytes": 6463,
+      "sha256": "95d45c9ff28b288648e2b8c7d48ffffe9a32e9ef2664f4a7f0c7d0239a9c828b"
     }
   },
   "variants": [

@@ -2,7 +2,8 @@ project:
   name: sweagent-reproduction
   objective: full_paper_reproduction
   local_root: D:/0code/Research/05
-  server_root: /public/home/mty/GeYugong/05_sweagent_repro_ser
+  server_root: null
+  server_status: not_used_deleted_after_local_completion
 
 paper:
   arxiv_id: "2405.15793"
@@ -90,8 +91,13 @@ modern_replication:
   bounded_r1_plan: data/manifests/bounded_modern_r1_plan.json
   bounded_r1_runner: scripts/run_bounded_modern_r1.sh
   bounded_budget_ledger: data/manifests/bounded_modern_budget_ledger.json
+  bounded_final_analysis: data/manifests/bounded_modern_final_analysis.json
+  bounded_cost_failure_ledger: data/manifests/bounded_modern_cost_failure_ledger.json
+  bounded_artifact_index: data/manifests/bounded_modern_artifact_index.json
+  bounded_terminal_scorecards: data/manifests/bounded_modern_terminal_scorecards.json
+  bounded_final_report: docs/bounded_modern_reproduction_report.md
   bounded_completion_marker: BOUNDED_MODERN_REPRODUCTION_COMPLETE
-  bounded_status: relative_budget_authorized_price_unverified
+  bounded_status: complete_bounded_modern_reproduction_price_unverified
   bounded_configurations: 9
   bounded_instances: 23
   bounded_repetitions: 4
@@ -101,7 +107,11 @@ modern_replication:
   bounded_planned_cost_multiple_of_current: 40.4
   bounded_normal_budget_multiple_of_current: 50.0
   bounded_absolute_hard_stop_multiple_of_current: 80.0
-  paired_aci_ablations_complete: false
+  bounded_completed_episode_cells: 828
+  bounded_evaluator_scorecard_cells: 717
+  bounded_protocol_terminal_cells: 111
+  bounded_conservative_usage_multiple_of_current: 44.3437810115324
+  paired_aci_ablations_complete: true
 
 exploratory_combined_ablation:
   variant: custom_no_search_plus_no_editor
@@ -138,7 +148,7 @@ full_reproduction:
   evidence_types: [source, artifact, exact, modern, exploratory]
   public_artifact_reproduction_complete: true
   exact_model_rerun_complete: false
-  modern_replication_complete: false
+  modern_replication_complete: true
   strict_full_paper_reproduction_complete: false
   relay_pricing_required_before_scale_up: true
   explicit_total_budget_authorization_required_before_scale_up: true

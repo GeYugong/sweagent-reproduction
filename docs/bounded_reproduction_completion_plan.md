@@ -121,6 +121,14 @@ R1–R3 只是检查点，不是完成标志。即使中间结果已经显著或
 
 满足全部条件后，将 `conf/bounded_modern_reproduction.yaml` 的完成字段更新为真，在报告中写入 `BOUNDED_MODERN_REPRODUCTION_COMPLETE`，随后停止本实验。未获得论文精确模型与私有工件时，`exact_model_rerun_complete` 和 `strict_full_paper_reproduction_complete` 永远保持 false。
 
-## 8. 当前状态
+## 8. 最终状态
 
-当前状态为 `R1_IN_PROGRESS_RELATIVE_BUDGET_WITHIN_LIMIT_PRICE_UNVERIFIED`。实验范围、四轮顺序、统计方法、正常预算和绝对硬停线已经冻结。默认 ACI 补齐批次的三个新增 episode 已完成并通过 evaluator 终态检查，预算账本判定为 `WITHIN_RELATIVE_BUDGET`；R1 的其余八个 ACI 配置批次正在按冻结顺序执行。阶段性、不可变结果见 `docs/bounded_execution_log.md`。在获得中转定价后补充美元 ledger，但不改变已冻结矩阵。
+截至 2026-07-26，R1–R4 已全部执行并停止。九配置 × 23 个实例 × 四重复的 828/828 个单元均进入 canonical 终态：20 个既有默认基线、697 个新增 evaluator scorecard 和 111 个冻结协议终态。117 条不可重试记录中有 6 条同时存在 evaluator scorecard，最终分析以 evaluator 结果优先且只计一次。
+
+八项预注册比较均已生成双侧 exact McNemar、Holm family-wise 校正和 seed 42 的 10,000 次 instance-cluster bootstrap。保留日志补足模型响应后无 trajectory 单元的 usage 后，新增808单元的保守资源使用量为 44.3438 × `C0`，低于50 × `C0` 常规线与80 × `C0` 绝对硬停线。中转美元定价仍不可核验，因此没有把未知费用记为0。
+
+最终结果、单元表、失败分解与原始工件哈希分别保存在 `docs/bounded_modern_reproduction_report.md`、`data/derived/bounded_modern_*.csv`、`data/manifests/bounded_modern_final_analysis.json` 和 `data/manifests/bounded_modern_artifact_index.json`。本实验达到唯一停止点：
+
+`BOUNDED_MODERN_REPRODUCTION_COMPLETE`
+
+该标志仅表示公开工件与预算约束现代模型研究完成；`exact_model_rerun_complete=false`，`strict_full_paper_reproduction_complete=false`。

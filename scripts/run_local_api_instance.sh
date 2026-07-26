@@ -54,7 +54,10 @@ latest_run_log="${log_dir}/${run_id}.log"
 
 mkdir -p "${log_dir}" "${trace_dir}"
 trap 'if [[ -f "${run_log}" ]]; then cp -f "${run_log}" "${latest_run_log}"; fi' EXIT
-"${repo_root}/scripts/prepare_local_runtime.sh" "${runtime_root}" >"${setup_log}" 2>&1
+if ! "${repo_root}/scripts/prepare_local_runtime.sh" "${runtime_root}" >"${setup_log}" 2>&1; then
+  echo "Runtime setup failed before the agent process started; see ${setup_log}." >&2
+  exit 3
+fi
 
 repo_root_abs="$(realpath "${repo_root}")"
 config_source_record="upstream_default"
@@ -137,6 +140,14 @@ set -o pipefail
   --suffix "${run_id}" \
   --skip_existing false \
   2>&1 | tee "${run_log}"
+
+if ! grep -q "total_api_calls=" "${run_log}" \
+  && grep -Eq \
+    "Failed to clone repository|Failed to install build-essential|Failed to install pip packages|Install command failed to execute successfully|Timeout reached while reading from subprocess|Upstream access forbidden" \
+    "${run_log}"; then
+  echo "Pre-model infrastructure failure detected; the episode attempt is invalid." >&2
+  exit 4
+fi
 
 trajectory_root="$(find trajectories -type d -name "*__${run_id}" -print -quit)"
 trajectory_file="${trajectory_root}/${instance_id}.traj"

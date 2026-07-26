@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-07-26",
+  "status": "COMPLETE_COST_AND_FAILURE_LEDGER_WITH_PRICE_UNVERIFIED",
+  "scope": "808 new bounded modern episode cells",
+  "usage": {
+    "persisted_or_log_recovered": {
+      "api_calls": 16314,
+      "input_tokens": 243755414,
+      "output_tokens": 3097085
+    },
+    "baseline_C0_resource_denominators": {
+      "api_calls": 398,
+      "input_tokens": 5496947,
+      "output_tokens": 70405
+    },
+    "relative_usage_multiples_C0": {
+      "api_calls": 40.98994974874372,
+      "input_tokens": 44.3437810115324,
+      "output_tokens": 43.98956040053974
+    },
+    "conservative_usage_multiple_C0": 44.3437810115324,
+    "trajectory_only_checkpoint": {
+      "trajectory_count": 697,
+      "totals": {
+        "persisted_calls": 14689,
+        "input_tokens": 218665407,
+        "output_tokens": 2807136
+      },
+      "conservative_usage_multiple_C0": 39.871259143526736
+    }
+  },
+  "failure_summary_all_828_cells": [
+    {
+      "classification": "MODEL_RESPONSE_EVALUATOR_FAILURE_NO_RETRY",
+      "count": 5
+    },
+    {
+      "classification": "MODEL_RESPONSE_EVALUATOR_INFRASTRUCTURE_FAILURE_NO_RETRY",
+      "count": 1
+    },
+    {
+      "classification": "MODEL_RESPONSE_INFRASTRUCTURE_FAILURE_NO_RETRY",
+      "count": 1
+    },
+    {
+      "classification": "MODEL_RESPONSE_NO_PREDICTION_NO_RETRY",
+      "count": 68
+    },
+    {
+      "classification": "NOT_GENERATED",
+      "count": 97
+    },
+    {
+      "classification": "PATCH_APPLY_FAILED",
+      "count": 69
+    },
+    {
+      "classification": "RESOLVED_FULL",
+      "count": 285
+    },
+    {
+      "classification": "RESOLVED_NO",
+      "count": 220
+    },
+    {
+      "classification": "RESOLVED_PARTIAL",
+      "count": 40
+    },
+    {
+      "classification": "ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY",
+      "count": 42
+    }
+  ],
+  "retry_accounting": {
+    "zero_model_response_retry_authorizations": 58,
+    "nonretry_manifest_entries": 117,
+    "unique_protocol_terminal_cells": 111,
+    "entries_overlapping_evaluator_scorecards": 6
+  },
+  "budget": {
+    "normal_ceiling_multiple_C0": 50.0,
+    "absolute_hard_stop_multiple_C0": 80.0,
+    "within_normal_ceiling": true,
+    "within_absolute_hard_stop": true
+  },
+  "pricing": {
+    "dollar_price_verified": false,
+    "unknown_price_reported_as_zero": false,
+    "failure_request_billing_verified": false
+  }
+}

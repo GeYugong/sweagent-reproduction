@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-07-17",
-  "generated_at_utc": "2026-07-17T02:24:06.078029+00:00",
+  "generated_at_utc": "2026-07-26T07:52:45.711699+00:00",
   "status": "COMPLETE_BASELINE_STATISTICS_WITH_ONE_USAGE_PERSISTENCE_GAP",
   "evidence": "modern",
   "model": "gpt-5.6-terra",
@@ -1268,8 +1268,8 @@
     },
     "analysis_document": {
       "path": "docs/modern_dev20_baseline_analysis.md",
-      "bytes": 3108,
-      "sha256": "40b8711f0c6da7a6f279f87b8872798e121fb7135c41bbe9e206ff8e5b0ec12b"
+      "bytes": 3226,
+      "sha256": "8e7397901b403343aae5f89f6618e11c7f1f8f49853c1e7e985534bb8a7b1556"
     }
   }
 }

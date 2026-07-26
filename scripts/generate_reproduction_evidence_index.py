@@ -32,7 +32,11 @@ KEY_EVIDENCE_PATHS = [
     "data/manifests/official_evaluator_replay.json",
     "data/manifests/official_gold_repository_replay.json",
     "data/manifests/modern_dev20_baseline_analysis.json",
+    "data/manifests/bounded_modern_final_analysis.json",
+    "data/manifests/bounded_modern_artifact_index.json",
+    "data/manifests/bounded_modern_cost_failure_ledger.json",
     "docs/reproduction_report.md",
+    "docs/bounded_modern_reproduction_report.md",
     "logs/experiment_log.md",
     "logs/experiment_registry.csv",
 ]
@@ -188,7 +192,7 @@ def main() -> int:
     completion_valid = (
         completion.get("public_artifact_reproduction_complete") is True
         and completion.get("exact_model_rerun_complete") is False
-        and completion.get("modern_replication_complete") is False
+        and completion.get("modern_replication_complete") is True
         and completion.get("strict_full_paper_reproduction_complete") is False
     )
     status = (

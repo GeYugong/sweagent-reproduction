@@ -11,8 +11,8 @@
     },
     "runtime_patch": {
       "path": "patches/sweagent_local_api.patch",
-      "bytes": 8127,
-      "sha256": "4f59244a7f371184e4b0b3982c1deb4bb5ded058d04dd9a0be478bd4422bfd24"
+      "bytes": 10636,
+      "sha256": "e04744effe3a6468bdf39766ee8429c4e6a1399dcff66af578d028d96c4b41ee"
     },
     "command_assets": [
       {
@@ -34,7 +34,7 @@
   },
   "runtime": {
     "execution": "local_wsl2",
-    "runtime_root": "/mnt/d/0code/Research/05/tmp/runtime/SWE-agent-local-4f59244a7f37",
+    "runtime_root": "/mnt/d/0code/Research/05/tmp/runtime/SWE-agent-local-e04744effe3a",
     "python": "3.9.25",
     "model_api_calls": 0,
     "gpu_used": false,
