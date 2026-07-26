@@ -480,8 +480,8 @@
     ],
     "baseline_analysis": {
       "path": "data/manifests/modern_dev20_baseline_analysis.json",
-      "bytes": 48640,
-      "sha256": "2f23814152cee43f7d1cdf578b6a17f8cd214b7208d88ffa37f6ce2d8a260623"
+      "bytes": 47365,
+      "sha256": "ce0949949cf6933fb10bb47c6cd90bf042aef2da6b732a168a460829f6bbed84"
     },
     "nonretry_manifest": {
       "path": "data/manifests/nonretry_after_model_response.json",
@@ -502,43 +502,43 @@
   "outputs": {
     "terminal_scorecards": {
       "path": "data/manifests/bounded_modern_terminal_scorecards.json",
-      "bytes": 509055,
-      "sha256": "1782eb9a79cfa2e1ca95ca62a66d85cb5a409fb74d43f1966483d8628e911f69"
+      "bytes": 494143,
+      "sha256": "1228ac45c7e48e2d0e026b3e4ba8ec0434416cea6dbe2de68b1ed70a3ea8ef20"
     },
     "artifact_index": {
       "path": "data/manifests/bounded_modern_artifact_index.json",
-      "bytes": 1516921,
-      "sha256": "6d1fb54c2e3ef8e9816d167ff4292bb956119e4c79c4b1ff8c9cd4b493bb211e"
+      "bytes": 1483216,
+      "sha256": "f65879d8d343d087d6828f11e827077fc90ad82786de04a0a8ace6c9f07c5649"
     },
     "cell_csv": {
       "path": "data/derived/bounded_modern_cell_results.csv",
-      "bytes": 164130,
-      "sha256": "f315f485d0242c4085ca8e4564aea6e9a815e910abe4c07001bfb9c6a0649386"
+      "bytes": 163301,
+      "sha256": "97ab1836e9c8f18616c74eb33e082bf52a34e3d1adaad40439a185efa833e431"
     },
     "configuration_csv": {
       "path": "data/derived/bounded_modern_configuration_summary.csv",
-      "bytes": 1886,
-      "sha256": "a81696fa69eae802175ef93977e5c3a6808e329ec498c11d519c35a47fbc650f"
+      "bytes": 1876,
+      "sha256": "e4cb706837a3993556ca9b78f5f504259003ab6b37bed16611bc0e7c13be424e"
     },
     "pairwise_csv": {
       "path": "data/derived/bounded_modern_pairwise_comparisons.csv",
-      "bytes": 1483,
-      "sha256": "f349945a7e93fce878fb40472bd30e29e3665a48b8070e03a715d456959c0a19"
+      "bytes": 1474,
+      "sha256": "add1252602dac8e805ae65038ab2e0a43fed0be7f7cbe309e64904b7bc4336d6"
     },
     "failure_csv": {
       "path": "data/derived/bounded_modern_failure_summary.csv",
-      "bytes": 366,
-      "sha256": "b9bce7172ee8edae998a3af643e0bf94cabce14b593ce2f029d7f5511ac0018f"
+      "bytes": 355,
+      "sha256": "f72e2f779f458ae823642bf0672d91f32d5820dfa1dec6a161f994474c487a06"
     },
     "cost_failure_ledger": {
       "path": "data/manifests/bounded_modern_cost_failure_ledger.json",
-      "bytes": 2489,
-      "sha256": "0961fffe530df4cbe891b056e0266a2cea30c38624a4ba089055932b6342abfd"
+      "bytes": 2397,
+      "sha256": "6889424db09e4c85563f12d86cce3c02f48ea8316ef801b48840927737f974cc"
     },
     "report": {
       "path": "docs/bounded_modern_reproduction_report.md",
-      "bytes": 5695,
-      "sha256": "5b7556d911534d012a00aaae3076dc88b9aa705b70f54fcaf17fbbbd8340f829"
+      "bytes": 5589,
+      "sha256": "b3c6b91db98417634fc238021697c444f166b5b5ffe6cbaeb7a4e101cfb29bfa"
     }
   },
   "completion": {

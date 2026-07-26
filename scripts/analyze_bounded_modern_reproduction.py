@@ -58,6 +58,7 @@ def write_json(path: Path, value: Any) -> None:
     path.write_text(
         json.dumps(value, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
 
 
@@ -193,7 +194,7 @@ def numeric_summary(values: list[int]) -> dict[str, float | int]:
 def write_csv(path: Path, rows: list[dict[str, Any]], fields: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows({field: row.get(field) for field in fields} for row in rows)
 
@@ -998,7 +999,7 @@ def main() -> int:
 - `exact_model_rerun_complete=false`；
 - `strict_full_paper_reproduction_complete=false`。
 """
-    REPORT_PATH.write_text(report, encoding="utf-8")
+    REPORT_PATH.write_text(report, encoding="utf-8", newline="\n")
     analysis["outputs"]["report"] = file_record(REPORT_PATH)
     write_json(ANALYSIS_PATH, analysis)
 

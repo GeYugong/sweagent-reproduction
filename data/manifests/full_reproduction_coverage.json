@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-07-26",
-  "generated_at_utc": "2026-07-26T07:53:54.167615+00:00",
+  "generated_at_utc": "2026-07-26T08:14:28.885615+00:00",
   "scope": "SWE-agent paper public-artifact completion audit",
   "status": "COMPLETE_PUBLIC_ARTIFACT_REPRODUCTION",
   "inputs": {
@@ -1949,8 +1949,8 @@
     },
     "completion_audit": {
       "path": "docs/public_artifact_completion_audit.md",
-      "bytes": 3181,
-      "sha256": "4cf6728080d621462549e04e752a4a9e65053f9755614a62f049d076064e5d3d"
+      "bytes": 3119,
+      "sha256": "5301e11e1f1675ddcea735cd586e30603777f89450f05bd0da7202d69bc3e3f5"
     }
   }
 }

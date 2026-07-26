@@ -65,6 +65,7 @@ def write_json(path: Path, value: Any) -> None:
     path.write_text(
         json.dumps(value, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
 
 
@@ -431,7 +432,11 @@ def main() -> int:
             "exact_model_rerun_complete": False,
         },
     }
-    output_document.write_text(render_markdown(manifest), encoding="utf-8")
+    output_document.write_text(
+        render_markdown(manifest),
+        encoding="utf-8",
+        newline="\n",
+    )
     manifest["outputs"] = {
         "instance_csv": file_record(output_csv),
         "analysis_document": file_record(output_document),

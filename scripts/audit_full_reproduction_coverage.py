@@ -86,6 +86,7 @@ def write_json(path: Path, value: Any) -> None:
     path.write_text(
         json.dumps(value, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
 
 
@@ -321,6 +322,7 @@ def main() -> int:
             blocking_gates=blocking_gates,
         ),
         encoding="utf-8",
+        newline="\n",
     )
 
     completion = matrix.get("completion_contract", {})

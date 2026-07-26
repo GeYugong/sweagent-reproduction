@@ -49,8 +49,8 @@
     },
     "baseline_analysis": {
       "path": "data/manifests/modern_dev20_baseline_analysis.json",
-      "bytes": 48640,
-      "sha256": "2f23814152cee43f7d1cdf578b6a17f8cd214b7208d88ffa37f6ce2d8a260623"
+      "bytes": 47365,
+      "sha256": "ce0949949cf6933fb10bb47c6cd90bf042aef2da6b732a168a460829f6bbed84"
     }
   },
   "cells": [
