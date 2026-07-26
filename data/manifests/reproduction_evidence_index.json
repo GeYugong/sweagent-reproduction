@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-07-26T08:15:35.495833+00:00",
+  "generated_at_utc": "2026-07-26T08:25:15.381903+00:00",
   "status": "COMPLETE_COMMITTED_EVIDENCE_INDEX",
   "scope": "Committed SWE-agent reproduction evidence",
   "repository": {
-    "indexed_revision": "e0f7986aa8c57b4e93079ea3230acbb640b5eb68",
+    "indexed_revision": "bfc406ef264c7afbbb0cbd092665fa0817c5589a",
     "tracked_worktree_clean_before_index_write": true,
     "tracked_status_before_index_write": [],
     "self_excluded_from_index": true,
@@ -20,25 +20,25 @@
   "runtime": {
     "python": "3.11.4",
     "platform": "Windows-10-10.0.26200-SP0",
-    "pid": 68836,
+    "pid": 77164,
     "model_api_calls": 0,
     "gpu_used": false,
     "server_used": false,
     "disk_total_bytes": 699697983488,
-    "disk_free_bytes": 72316301312
+    "disk_free_bytes": 72318210048
   },
   "summary": {
-    "tracked_file_count": 218,
+    "tracked_file_count": 220,
     "submodule_count": 4,
     "category_counts": {
       "configuration": 20,
       "data": 107,
-      "documentation": 23,
+      "documentation": 24,
       "experiment_log": 5,
       "paper": 3,
       "patch": 1,
       "rendered_artifact": 7,
-      "repository_root": 11,
+      "repository_root": 12,
       "script": 41,
       "submodule": 4
     },
@@ -248,11 +248,19 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "9d9e5151290a3be8c5249b7a39a5c302facf9dc1",
+      "git_object_id": "f20b1d6cac5c60d6ed5692e91a4dee4120ae0aeb",
+      "path": "CITATION.cff",
+      "category": "repository_root",
+      "bytes": 556,
+      "working_tree_sha256": "6614110eda6b7c9cf2b9ddf7ff24bb7f8c5e9ece01cc5e083ad8b0b7a9bfde60"
+    },
+    {
+      "mode": "100644",
+      "git_object_id": "5ed4ad0a77f51b68a247861bc6c3428fb47987e5",
       "path": "README.md",
       "category": "repository_root",
-      "bytes": 7406,
-      "working_tree_sha256": "0c7547813e584da67a6deb1bdd975f4d25b5826fd71278f64b3e4ec111d8cfe9"
+      "bytes": 8730,
+      "working_tree_sha256": "62cde9089a668843db84f616e0a0324550547ba67885f606d0ab3f999645a2c0"
     },
     {
       "mode": "100644",
@@ -1216,11 +1224,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "8b9929d9350146f84e0d93ebc00555c79d616e1a",
+      "git_object_id": "55ec9416f0ee0d83ef9215dc261f8213ce7660c1",
       "path": "data/manifests/reproduction_evidence_index.json",
       "category": "data",
-      "bytes": 78367,
-      "working_tree_sha256": "3fdf348dae658076af218c6e48f6e56d8b4771425971ef7857059831c7842c76"
+      "bytes": 80412,
+      "working_tree_sha256": "20c02355d5b3b401f65b0885e6c83651da9dff8912798b25c60b9ceaa53758a7"
     },
     {
       "mode": "100644",
@@ -1341,6 +1349,14 @@
       "category": "documentation",
       "bytes": 19384,
       "working_tree_sha256": "2e1fa99911c9c88eed5d702bdc7e3f1eba1318ddcf36f82fdc752011c1289cec"
+    },
+    {
+      "mode": "100644",
+      "git_object_id": "a623adcdf92fdec02ba2d96c8ad24720d1530c5b",
+      "path": "docs/external_verification_guide.md",
+      "category": "documentation",
+      "bytes": 3939,
+      "working_tree_sha256": "0cd0e8ca9a1fcd9731277c5eb74161eb02788db904ecb17af23d71b5bb2873c0"
     },
     {
       "mode": "100644",
@@ -1969,6 +1985,14 @@
   ],
   "recent_commits": [
     {
+      "commit": "bfc406ef264c7afbbb0cbd092665fa0817c5589a",
+      "subject": "docs(readme): polish public reproduction overview"
+    },
+    {
+      "commit": "a1865606ca466f07691335d58a254afcf5ca2f0b",
+      "subject": "chore(reproduction): refresh merged evidence index"
+    },
+    {
       "commit": "e0f7986aa8c57b4e93079ea3230acbb640b5eb68",
       "subject": "fix(validation): canonicalize generated line endings"
     },
@@ -2039,14 +2063,6 @@
     {
       "commit": "1cce7283c8f7169381eb8310200aad615309f1fa",
       "subject": "docs(experiments): record R1 default checkpoint"
-    },
-    {
-      "commit": "647269a6e16c5268ba37f78705bf8aee1cd1987e",
-      "subject": "feat(experiments): prepare bounded R1 execution"
-    },
-    {
-      "commit": "f509683bd1b0c31b24243302a8222bf217b76709",
-      "subject": "fix(validation): accept authorized relative budget"
     }
   ]
 }
