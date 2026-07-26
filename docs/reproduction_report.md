@@ -2,18 +2,18 @@
 
 ## 摘要
 
-本研究复现并审计《SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering》（arXiv 2405.15793v3）的公开论文工件、历史 evaluator、实例级分析、定性案例、一组现代模型开发集基线及八项现代 ACI 配对实验预注册。研究将证据拆分为源码、作者工件、原模型严格重跑、现代模型复验和探索性实验五类，避免把论文源码中的最终数字或现代模型结果误写成原始模型重新推理。
+本研究复现并审计《SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering》（arXiv 2405.15793v3）的公开论文工件、历史 evaluator、实例级分析、定性案例，以及九配置 × 23 个开发集实例 × 四重复的现代模型 ACI 配对实验。研究将证据拆分为源码、作者工件、原模型严格重跑、现代模型复验和探索性实验五类，避免把论文源码中的最终数字或现代模型结果误写成原始模型重新推理。
 
-截至 2026-07-17，完成状态为：
+截至 2026-07-26，完成状态为：
 
 | 证据层 | 状态 | 机器判定 |
 |---|---|---|
 | 公开工件复现 | 完成 | 54/54 个论文输出进入可审计终态 |
 | 原模型严格重跑 | 未完成 | 0/18 个 exact 实验启动 |
-| 现代模型复验 | 部分完成 | 默认 ACI dev20 基线完成；八项配置与 160 条配对计划就绪，运行 0/160 |
+| 现代模型复验 | 完成 | 828/828 个预注册单元进入 canonical 终态；八项配对统计完成 |
 | 整篇论文严格复现 | 未完成 | `public_artifact_complete AND exact_rerun_complete = false` |
 
-公开工件层包含 18 项作者工件精确复算、15 项公开部分复算并量化缺口、8 项论文源码资产验证、13 项 prompt/命令/界面审计。退役模型、未发布的精确消融实现和原始运行、dev37 ID、失败标签、价格/预算与正式运行资源仍阻止原模型严格重跑。因此本报告的最终结论是“公开工件复现完成，严格重跑受阻”，而不是整篇论文 100% 严格复现完成。
+公开工件层包含 18 项作者工件精确复算、15 项公开部分复算并量化缺口、8 项论文源码资产验证、13 项 prompt/命令/界面审计。现代研究层完成20个既有默认基线与808个新增单元，并执行预注册 McNemar、Holm 和 instance-cluster bootstrap。退役模型、未发布的精确消融实现和私有原始运行仍阻止原模型严格重跑。因此最终状态是“公开工件与预算约束现代复现完成，论文原模型严格重跑受阻”，而不是整篇论文 100% strict/exact reproduction 完成。
 
 ## 1. 研究对象与版本冻结
 
@@ -50,7 +50,7 @@
 
 ### 2.3 运行环境
 
-公开工件复算和 evaluator 验证在本地 Windows + WSL2 完成。模型推理由远程兼容 API 提供，本地不加载模型权重，因此无需 GPU。远程服务器目录 `/public/home/mty/GeYugong/05_sweagent_repro_ser/` 已建立，但服务器没有通过容器 runtime 验证，本研究未在服务器执行正式 evaluator。
+公开工件复算、现代模型代理运行和 evaluator 验证均在本地 Windows + WSL2/Docker 完成。模型推理由远程兼容 API 提供，本地不加载模型权重，因此无需 GPU。远程服务器没有用于正式实验，临时服务器目录已在本地实验完成后删除。
 
 宿主 D 盘测得 651.64 GB 总容量、约 64.07 GB 空闲，低于正式批次 120 GB 门槛。逐仓库 gold 环境采用顺序创建和清理；全量 Lite/Full 容器批次未启动。
 
@@ -158,9 +158,11 @@ A14 遍历 2,268 条 GPT-4 Full 与 300 条 Lite trajectory。2,002 条使用 sy
 
 trajectory 持久化 397 次 API 调用、5,496,947 input tokens 和 70,405 output tokens。SQLFluff 1763 的最后一次格式纠正请求没有写入 usage，资源日志确认总调用为 398，因此 token 合计是下界。19/20 份 `args.yaml` 精确确认模型、temperature 和 top-p；该实例的缺失运行参数与 usage 单独保留。
 
-八个论文单因素 ACI 的现代重建已经完成离线准备。相对默认配置的结构 diff 通过 8/8，冻结 `AgentConfig` 解析通过 8/8，自定义命令的语法与行为测试通过 4/4。三项未公开命令实现标为行为重建；特别是 iterative search 的上下文每侧 5 行属于显式假设。20 个基线实例与八项变体形成 160 条配对计划，25 次/实例的硬调用上限为 4,000。
+八个论文单因素 ACI 的现代重建通过 8/8 结构 diff、8/8 冻结 `AgentConfig` 解析和4/4命令语法/行为测试。随后按冻结 dev23 与四重复方案完成828/828个单元：20个既有默认基线、697个新增 evaluator scorecard 和111个协议终态。不可重试清单中的6个条目同时存在 evaluator scorecard，canonical 分析以 evaluator 为优先且只计一次。
 
-按 dev20 持久化均值，160 条新增运行投影为 3,176 次调用、43,975,576 input tokens 和 563,240 output tokens；资源审计口径为 3,184 次调用。中转端点没有可核验价格，美元成本不填 0，总预算也未授权，因此实际运行仍为 0/160。尚无 McNemar 统计，`modern_replication_complete=false`。配置、配对表和预注册见 `docs/modern_aci_reconstruction.md`。
+各配置 `RESOLVED_FULL` 为：default ACI 34/92、edit without linting 35/92、no edit 31/92、iterative search 34/92、no search 28/92、window 30 34/92、full file 29/92、full history 27/92、no demonstration 33/92。八项双侧 exact McNemar 经 Holm 校正后均未达到0.05显著性；按实例聚类、保留四重复的10,000次 bootstrap 也未支持稳定的显著改善。完成判定不依赖效应方向或显著性，实验没有追加第五轮或结果驱动变体。
+
+新增808单元从 trajectory 与保留日志恢复16,314次调用、243,755,414 input tokens 和3,097,085 output tokens；保守资源比为44.3438 × `C0`，低于50 ×常规预算线和80 ×绝对硬停线。中转端点没有可核验美元单价，因此美元成本保持未知而非0。完整统计与工件索引见 `docs/bounded_modern_reproduction_report.md` 和 `data/manifests/bounded_modern_final_analysis.json`。
 
 早期自定义 `no_search + no_editor` 同时改变两个因素，既不是论文 Shell-only 也不是单因素消融。两条完成轨迹只作为 exploratory 证据，后续运行已停止，不进入论文对齐结果。
 
@@ -193,7 +195,7 @@ trajectory 持久化 397 次 API 调用、5,496,947 input tokens 和 70,405 outp
 4. 上游数据 revision 会改变少量 resolved 结果，必须使用论文期 revision。
 5. 历史 Python/conda/PyPI/系统包漂移需要实例级兼容修正；所有修正均保留理由与 attempt 历史。
 6. Requests 的一个测试依赖已漂移的公网服务，只能提供本地等价安全语义验证，不能算作直接 full-reference outcome。
-7. 现代 dev20 样本量小、仓库分布不均；配对消融只完成配置与运行预注册、尚未执行，不支持对 ACI 因果效应作正式结论。
+7. 现代实验只覆盖23个 dev 实例；四重复提高了运行稳定性估计，但独立 instance cluster 仍只有23个，效应区间较宽，不能把不显著解释为 ACI 设计完全无效。
 
 ## 11. 主要可复核入口
 
@@ -216,6 +218,6 @@ trajectory 持久化 397 次 API 调用、5,496,947 input tokens 和 70,405 outp
 
 原模型严格重跑仍为 0/18。缺失精确模型、未发布协议工件和未获授权的高额批量预算使严格复现无法诚实标为完成。若后续获得论文模型访问、精确缺失配置和明确费用 ceiling，可按已冻结矩阵直接进入 E01–E18；在此之前，最准确的终态是：
 
-`COMPLETE_PUBLIC_ARTIFACT_REPRODUCTION / BLOCKED_EXACT_MODEL_RERUN / PARTIAL_MODERN_REPLICATION / STRICT_COMPLETE_FALSE`
+`COMPLETE_PUBLIC_ARTIFACT_REPRODUCTION / BOUNDED_MODERN_REPRODUCTION_COMPLETE / BLOCKED_EXACT_MODEL_RERUN / STRICT_COMPLETE_FALSE`
 
-后续项目终点已经另行固定为预算约束的现代复现：九配置 × dev23 × 四 repetitions，828 个单元中现有 20 个、需新增 808 个，预计新增成本为当前成本的 40.4 倍。正常预算为 50 倍，80 倍绝对硬停；完成全量评测、预注册统计、成本审计、哈希和 Git 冻结后写入 `BOUNDED_MODERN_REPRODUCTION_COMPLETE` 并停止。该标志不改变上述 exact/strict 结论。
+预算约束现代复现已经在九配置 × dev23 × 四 repetitions 的828个单元处停止。全量 canonical 终态、预注册统计、成本审计和原始工件哈希均已冻结，没有增加第五次重复、新模型、新 prompt、新配置或 Lite test。该完成标志不改变 exact/strict 结论。

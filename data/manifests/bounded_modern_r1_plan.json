@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-07-17",
-  "status": "READY_FOR_R1_EXECUTION",
+  "status": "COMPLETE_R1",
   "stage": "R1",
   "inputs": {
     "bounded_plan": {
@@ -1622,7 +1622,7 @@
     }
   ],
   "completion": {
-    "r1_complete": false,
-    "bounded_modern_reproduction_complete": false
+    "r1_complete": true,
+    "bounded_modern_reproduction_complete": true
   }
 }

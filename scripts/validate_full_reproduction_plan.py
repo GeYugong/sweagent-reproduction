@@ -33,6 +33,9 @@ MODERN_ACI_PAIRING_PATH = (
 )
 BOUNDED_MODERN_CONFIG_PATH = ROOT / "conf" / "bounded_modern_reproduction.yaml"
 BOUNDED_DEV23_PATH = ROOT / "data" / "manifests" / "swebench_lite_dev23_full.json"
+BOUNDED_FINAL_ANALYSIS_PATH = (
+    ROOT / "data" / "manifests" / "bounded_modern_final_analysis.json"
+)
 DEV20_SELECTION_PATH = ROOT / "data" / "manifests" / "swebench_lite_dev20_seed42.json"
 
 
@@ -511,8 +514,10 @@ def main() -> int:
         errors.append("bounded modern reproduction entry is missing from the matrix")
     if bounded.get("schema_version") != 1:
         errors.append("bounded modern reproduction config must use schema_version 1")
-    if bounded.get("status") != "RELATIVE_BUDGET_AUTHORIZED_PRICE_UNVERIFIED":
-        errors.append("bounded modern reproduction status is not relative-budget authorized")
+    if bounded.get("status") != (
+        "COMPLETE_BOUNDED_MODERN_REPRODUCTION_PRICE_UNVERIFIED"
+    ):
+        errors.append("bounded modern reproduction status is not complete")
     if bounded.get("completion_marker") != "BOUNDED_MODERN_REPRODUCTION_COMPLETE":
         errors.append("bounded modern completion marker is not frozen")
     bounded_experiment = bounded.get("experiment", {})
@@ -566,6 +571,45 @@ def main() -> int:
         errors.append("bounded modern cumulative episode checkpoints are invalid")
     if bounded.get("completion_contract", {}).get("completion_flag_initial") is not False:
         errors.append("bounded modern completion flag must remain false before execution")
+    if bounded.get("completion_contract", {}).get("completion_flag_final") is not True:
+        errors.append("bounded modern final completion flag is not true")
+    bounded_completion = bounded.get("completion", {})
+    if not (
+        bounded_completion.get("bounded_modern_reproduction_complete") is True
+        and bounded_completion.get("episode_cells_terminal") == 828
+        and bounded_completion.get("new_episode_cells_terminal") == 808
+        and bounded_completion.get("exact_model_rerun_complete") is False
+        and bounded_completion.get("strict_full_paper_reproduction_complete")
+        is False
+    ):
+        errors.append("bounded modern completion accounting is incomplete")
+    bounded_final = (
+        load_json(BOUNDED_FINAL_ANALYSIS_PATH)
+        if BOUNDED_FINAL_ANALYSIS_PATH.is_file()
+        else {}
+    )
+    if bounded_final.get("status") != (
+        "COMPLETE_BOUNDED_MODERN_REPRODUCTION_ANALYSIS"
+    ):
+        errors.append("bounded modern final analysis is missing or incomplete")
+    final_completion = bounded_final.get("completion", {})
+    if not (
+        final_completion.get("all_828_cells_terminal") is True
+        and final_completion.get("all_configurations_have_92_cells") is True
+        and final_completion.get("eight_primary_comparisons_complete") is True
+        and final_completion.get("mcnemar_complete") is True
+        and final_completion.get("holm_complete") is True
+        and final_completion.get("cluster_bootstrap_complete") is True
+        and final_completion.get("artifact_hash_index_complete") is True
+        and final_completion.get("budget_below_absolute_hard_stop") is True
+    ):
+        errors.append("bounded modern final analysis completion gates failed")
+    if not (
+        bounded_run.get("completed_episode_cells") == 828
+        and bounded_run.get("paired_aci_ablations_complete") is True
+        and bounded_run.get("modern_replication_complete") is True
+    ):
+        errors.append("matrix bounded modern completion fields are stale")
     dev23_instances = dev23.get("instances", [])
     expected_dev23 = sorted(
         list(dev20.get("instances", [])) + list(dev20.get("holdout_instances", []))
@@ -595,7 +639,9 @@ def main() -> int:
     for path in (
         BOUNDED_MODERN_CONFIG_PATH,
         BOUNDED_DEV23_PATH,
+        BOUNDED_FINAL_ANALYSIS_PATH,
         ROOT / "docs" / "bounded_reproduction_completion_plan.md",
+        ROOT / "docs" / "bounded_modern_reproduction_report.md",
     ):
         if not path.is_file():
             errors.append(f"bounded modern required file is missing: {path}")

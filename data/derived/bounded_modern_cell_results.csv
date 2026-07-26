@@ -1,0 +1,829 @@
+configuration_id,repetition,instance_id,stage,batch_id,run_id,terminal_source,outcome,resolved_full,evaluator_scorecard_present,protocol_classification,exit_status,turns,api_calls,input_tokens,output_tokens
+default_aci,1,marshmallow-code__marshmallow-1343,R1,credited_dev20_baseline,dev20_baseline_marshmallow-code_marshmallow-1343,CREDITED_EXISTING_BASELINE,RESOLVED_FULL,True,True,,submitted,,22,243975,2750
+default_aci,1,marshmallow-code__marshmallow-1359,R1,credited_dev20_baseline,dev20_baseline_marshmallow-code_marshmallow-1359,CREDITED_EXISTING_BASELINE,RESOLVED_FULL,True,True,,submitted,,23,299097,5405
+default_aci,1,pvlib__pvlib-python-1072,R1,bounded_r1_default_aci,bounded_r1_default_aci_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,22,259232,3322
+default_aci,1,pvlib__pvlib-python-1154,R1,credited_dev20_baseline,dev20_baseline_pvlib_pvlib-python-1154,CREDITED_EXISTING_BASELINE,PATCH_APPLY_FAILED,False,True,,submitted,,23,363417,5377
+default_aci,1,pvlib__pvlib-python-1606,R1,credited_dev20_baseline,dev20_baseline_pvlib_pvlib-python-1606,CREDITED_EXISTING_BASELINE,NOT_GENERATED,False,True,,exit_format,,4,55879,632
+default_aci,1,pvlib__pvlib-python-1707,R1,credited_dev20_baseline,dev20_baseline_pvlib_pvlib-python-1707,CREDITED_EXISTING_BASELINE,RESOLVED_FULL,True,True,,submitted,,21,361753,4612
+default_aci,1,pvlib__pvlib-python-1854,R1,credited_dev20_baseline,dev20_baseline_pvlib_pvlib-python-1854,CREDITED_EXISTING_BASELINE,NOT_GENERATED,False,True,,exit_format,,4,51333,1269
+default_aci,1,pydicom__pydicom-1139,R1,credited_dev20_baseline,dev20_baseline_pydicom_pydicom-1139,CREDITED_EXISTING_BASELINE,RESOLVED_PARTIAL,False,True,,submitted,,21,353071,2521
+default_aci,1,pydicom__pydicom-1256,R1,credited_dev20_baseline,dev20_baseline_pydicom_pydicom-1256,CREDITED_EXISTING_BASELINE,RESOLVED_FULL,True,True,,submitted,,21,248681,2580
+default_aci,1,pydicom__pydicom-1413,R1,credited_dev20_baseline,dev20_baseline_pydicom_pydicom-1413,CREDITED_EXISTING_BASELINE,RESOLVED_PARTIAL,False,True,,submitted,,20,249072,5460
+default_aci,1,pydicom__pydicom-1694,R1,credited_dev20_baseline,dev20_baseline_pydicom_pydicom-1694,CREDITED_EXISTING_BASELINE,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),,25,312767,3346
+default_aci,1,pydicom__pydicom-901,R1,credited_dev20_baseline,dev20_baseline_pydicom_pydicom-901,CREDITED_EXISTING_BASELINE,RESOLVED_NO,False,True,,submitted (exit_cost),,25,287071,3485
+default_aci,1,pylint-dev__astroid-1196,R1,credited_dev20_baseline,dev20_baseline_pylint-dev_astroid-1196,CREDITED_EXISTING_BASELINE,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),,25,289720,3862
+default_aci,1,pylint-dev__astroid-1268,R1,credited_dev20_baseline,dev20_baseline_pylint-dev_astroid-1268,CREDITED_EXISTING_BASELINE,RESOLVED_NO,False,True,,submitted,,20,210496,2509
+default_aci,1,pylint-dev__astroid-1333,R1,credited_dev20_baseline,dev20_baseline_pylint-dev_astroid-1333,CREDITED_EXISTING_BASELINE,NOT_GENERATED,False,True,,exit_cost,,25,303979,3845
+default_aci,1,pylint-dev__astroid-1866,R1,bounded_r1_default_aci,bounded_r1_default_aci_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,23,258777,2915
+default_aci,1,pylint-dev__astroid-1978,R1,bounded_r1_default_aci,bounded_r1_default_aci_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,21,24,276171,9139
+default_aci,1,pyvista__pyvista-4315,R1,credited_dev20_baseline,dev20_baseline_pyvista_pyvista-4315,CREDITED_EXISTING_BASELINE,NOT_GENERATED,False,True,,exit_format,,4,50758,802
+default_aci,1,sqlfluff__sqlfluff-1517,R1,credited_dev20_baseline,dev20_baseline_sqlfluff_sqlfluff-1517,CREDITED_EXISTING_BASELINE,NOT_GENERATED,False,True,,exit_format,,17,279449,3105
+default_aci,1,sqlfluff__sqlfluff-1625,R1,credited_dev20_baseline,exp_api_baseline_001,CREDITED_EXISTING_BASELINE,RESOLVED_NO,False,True,,submitted (exit_cost),,25,270910,3248
+default_aci,1,sqlfluff__sqlfluff-1733,R1,credited_dev20_baseline,dev20_baseline_sqlfluff_sqlfluff-1733,CREDITED_EXISTING_BASELINE,RESOLVED_NO,False,True,,submitted (exit_cost),,25,472317,8425
+default_aci,1,sqlfluff__sqlfluff-1763,R1,credited_dev20_baseline,dev20_baseline_sqlfluff_sqlfluff-1763,CREDITED_EXISTING_BASELINE,NOT_GENERATED,False,True,,,,24,440710,3707
+default_aci,1,sqlfluff__sqlfluff-2419,R1,credited_dev20_baseline,dev20_baseline_sqlfluff_sqlfluff-2419,CREDITED_EXISTING_BASELINE,PATCH_APPLY_FAILED,False,True,,submitted,,23,352492,3465
+edit_without_linting,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,292502,3028
+edit_without_linting,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),26,25,288831,3259
+edit_without_linting,1,pvlib__pvlib-python-1072,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,25,261842,3422
+edit_without_linting,1,pvlib__pvlib-python-1154,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,13,15,151991,4089
+edit_without_linting,1,pvlib__pvlib-python-1606,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,252658,4435
+edit_without_linting,1,pvlib__pvlib-python-1707,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,17,221759,4054
+edit_without_linting,1,pvlib__pvlib-python-1854,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,25,290344,3175
+edit_without_linting,1,pydicom__pydicom-1139,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,263577,6404
+edit_without_linting,1,pydicom__pydicom-1256,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,23,25,294264,2688
+edit_without_linting,1,pydicom__pydicom-1413,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted (exit_cost),26,25,279617,3677
+edit_without_linting,1,pydicom__pydicom-1694,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,304386,3339
+edit_without_linting,1,pydicom__pydicom-901,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pydicom_pydicom-901,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,274479,3438
+edit_without_linting,1,pylint-dev__astroid-1196,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,32060,697
+edit_without_linting,1,pylint-dev__astroid-1268,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,17,19,219601,2508
+edit_without_linting,1,pylint-dev__astroid-1333,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,PROTOCOL_TERMINAL_FAILURE,False,False,MODEL_RESPONSE_INFRASTRUCTURE_FAILURE_NO_RETRY,,,20,240312,2342
+edit_without_linting,1,pylint-dev__astroid-1866,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,21,23,247738,2675
+edit_without_linting,1,pylint-dev__astroid-1978,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,268617,4093
+edit_without_linting,1,pyvista__pyvista-4315,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_pyvista_pyvista-4315_attempt_2,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,18,204920,3803
+edit_without_linting,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,20,243664,3128
+edit_without_linting,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,267620,4039
+edit_without_linting,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,270876,4276
+edit_without_linting,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,305085,4091
+edit_without_linting,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_edit_without_linting,bounded_r1_edit_without_linting_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,MODEL_RESPONSE_EVALUATOR_INFRASTRUCTURE_FAILURE_NO_RETRY,submitted (exit_cost),23,25,236694,3649
+no_edit,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_no_edit,bounded_r1_no_edit_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,12,13,133690,2035
+no_edit,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_no_edit,bounded_r1_no_edit_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,248145,2517
+no_edit,1,pvlib__pvlib-python-1072,R1,bounded_r1_no_edit,bounded_r1_no_edit_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,22,226150,2846
+no_edit,1,pvlib__pvlib-python-1154,R1,bounded_r1_no_edit,bounded_r1_no_edit_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,16,144295,3499
+no_edit,1,pvlib__pvlib-python-1606,R1,bounded_r1_no_edit,bounded_r1_no_edit_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,293468,5356
+no_edit,1,pvlib__pvlib-python-1707,R1,bounded_r1_no_edit,bounded_r1_no_edit_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,270210,4838
+no_edit,1,pvlib__pvlib-python-1854,R1,bounded_r1_no_edit,bounded_r1_no_edit_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,31036,2739
+no_edit,1,pydicom__pydicom-1139,R1,bounded_r1_no_edit,bounded_r1_no_edit_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,16,18,166208,2247
+no_edit,1,pydicom__pydicom-1256,R1,bounded_r1_no_edit,bounded_r1_no_edit_pydicom_pydicom-1256,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,277599,4547
+no_edit,1,pydicom__pydicom-1413,R1,bounded_r1_no_edit,bounded_r1_no_edit_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,20,278899,4960
+no_edit,1,pydicom__pydicom-1694,R1,bounded_r1_no_edit,bounded_r1_no_edit_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),26,25,273155,3500
+no_edit,1,pydicom__pydicom-901,R1,bounded_r1_no_edit,bounded_r1_no_edit_pydicom_pydicom-901,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,23,25,246109,4761
+no_edit,1,pylint-dev__astroid-1196,R1,bounded_r1_no_edit,bounded_r1_no_edit_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,15,18,198899,8060
+no_edit,1,pylint-dev__astroid-1268,R1,bounded_r1_no_edit,bounded_r1_no_edit_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,15,17,167989,2643
+no_edit,1,pylint-dev__astroid-1333,R1,bounded_r1_no_edit,bounded_r1_no_edit_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,271295,3862
+no_edit,1,pylint-dev__astroid-1866,R1,bounded_r1_no_edit,bounded_r1_no_edit_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,17,169257,2503
+no_edit,1,pylint-dev__astroid-1978,R1,bounded_r1_no_edit,bounded_r1_no_edit_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,13,16,148596,4012
+no_edit,1,pyvista__pyvista-4315,R1,bounded_r1_no_edit,bounded_r1_no_edit_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,19,212732,4461
+no_edit,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_no_edit,bounded_r1_no_edit_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,302101,5441
+no_edit,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_no_edit,bounded_r1_no_edit_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,14,15,150452,3031
+no_edit,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_no_edit,bounded_r1_no_edit_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,327948,5394
+no_edit,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_no_edit,bounded_r1_no_edit_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,284880,4710
+no_edit,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_no_edit,bounded_r1_no_edit_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,244586,3453
+iterative_search,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,286995,5367
+iterative_search,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,273273,5219
+iterative_search,1,pvlib__pvlib-python-1072,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,23,267494,5300
+iterative_search,1,pvlib__pvlib-python-1154,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,17,195003,4073
+iterative_search,1,pvlib__pvlib-python-1606,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,23,24,306188,3780
+iterative_search,1,pvlib__pvlib-python-1707,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,23,25,368856,5613
+iterative_search,1,pvlib__pvlib-python-1854,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,314052,2926
+iterative_search,1,pydicom__pydicom-1139,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,19,21,235756,2845
+iterative_search,1,pydicom__pydicom-1256,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,24,243407,2872
+iterative_search,1,pydicom__pydicom-1413,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,18,20,299588,3747
+iterative_search,1,pydicom__pydicom-1694,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),26,25,411534,3329
+iterative_search,1,pydicom__pydicom-901,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,398781,3197
+iterative_search,1,pylint-dev__astroid-1196,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,373117,4653
+iterative_search,1,pylint-dev__astroid-1268,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,11,12,129326,1658
+iterative_search,1,pylint-dev__astroid-1333,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,12,127225,1210
+iterative_search,1,pylint-dev__astroid-1866,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,18,179452,2092
+iterative_search,1,pylint-dev__astroid-1978,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),26,25,312148,5646
+iterative_search,1,pyvista__pyvista-4315,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,13,17,199529,6672
+iterative_search,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,22,271509,2626
+iterative_search,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,282521,3037
+iterative_search,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_sqlfluff_sqlfluff-1733_attempt_2,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,23,25,284408,3869
+iterative_search,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,311568,4029
+iterative_search,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_iterative_search,bounded_r1_iterative_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,17,155115,1828
+no_search,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_no_search,bounded_r1_no_search_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,286217,3536
+no_search,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_no_search,bounded_r1_no_search_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),26,25,307838,2549
+no_search,1,pvlib__pvlib-python-1072,R1,bounded_r1_no_search,bounded_r1_no_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,275204,3566
+no_search,1,pvlib__pvlib-python-1154,R1,bounded_r1_no_search,bounded_r1_no_search_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,263258,5229
+no_search,1,pvlib__pvlib-python-1606,R1,bounded_r1_no_search,bounded_r1_no_search_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,21,266500,4003
+no_search,1,pvlib__pvlib-python-1707,R1,bounded_r1_no_search,bounded_r1_no_search_pvlib_pvlib-python-1707,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,368148,4988
+no_search,1,pvlib__pvlib-python-1854,R1,bounded_r1_no_search,bounded_r1_no_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,279377,3273
+no_search,1,pydicom__pydicom-1139,R1,bounded_r1_no_search,bounded_r1_no_search_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,15,17,162940,1974
+no_search,1,pydicom__pydicom-1256,R1,bounded_r1_no_search,bounded_r1_no_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,23,283655,2596
+no_search,1,pydicom__pydicom-1413,R1,bounded_r1_no_search,bounded_r1_no_search_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,22,23,309712,2773
+no_search,1,pydicom__pydicom-1694,R1,bounded_r1_no_search,bounded_r1_no_search_pydicom_pydicom-1694,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,255505,3387
+no_search,1,pydicom__pydicom-901,R1,bounded_r1_no_search,bounded_r1_no_search_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,19,20,231556,3285
+no_search,1,pylint-dev__astroid-1196,R1,bounded_r1_no_search,bounded_r1_no_search_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,277242,7234
+no_search,1,pylint-dev__astroid-1268,R1,bounded_r1_no_search,bounded_r1_no_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,9,10,97064,1160
+no_search,1,pylint-dev__astroid-1333,R1,bounded_r1_no_search,bounded_r1_no_search_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,287613,2841
+no_search,1,pylint-dev__astroid-1866,R1,bounded_r1_no_search,bounded_r1_no_search_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,21,230085,2786
+no_search,1,pylint-dev__astroid-1978,R1,bounded_r1_no_search,bounded_r1_no_search_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,274957,4339
+no_search,1,pyvista__pyvista-4315,R1,bounded_r1_no_search,bounded_r1_no_search_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,24,272408,4962
+no_search,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_no_search,bounded_r1_no_search_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,20,241940,2702
+no_search,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_no_search,bounded_r1_no_search_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,250701,3368
+no_search,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_no_search,bounded_r1_no_search_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,25,25,259793,4340
+no_search,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_no_search,bounded_r1_no_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,297530,6026
+no_search,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_no_search,bounded_r1_no_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,227209,2555
+window_30,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_window_30,bounded_r1_window_30_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,244846,2594
+window_30,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_window_30,bounded_r1_window_30_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,246817,6122
+window_30,1,pvlib__pvlib-python-1072,R1,bounded_r1_window_30,bounded_r1_window_30_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,22,222240,2087
+window_30,1,pvlib__pvlib-python-1154,R1,bounded_r1_window_30,bounded_r1_window_30_pvlib_pvlib-python-1154,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,235423,5776
+window_30,1,pvlib__pvlib-python-1606,R1,bounded_r1_window_30,bounded_r1_window_30_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,21,275078,3457
+window_30,1,pvlib__pvlib-python-1707,R1,bounded_r1_window_30,bounded_r1_window_30_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,244825,3905
+window_30,1,pvlib__pvlib-python-1854,R1,bounded_r1_window_30,bounded_r1_window_30_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,23,25,248174,3457
+window_30,1,pydicom__pydicom-1139,R1,bounded_r1_window_30,bounded_r1_window_30_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted (exit_cost),23,25,227338,2202
+window_30,1,pydicom__pydicom-1256,R1,bounded_r1_window_30,bounded_r1_window_30_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,249316,2443
+window_30,1,pydicom__pydicom-1413,R1,bounded_r1_window_30,bounded_r1_window_30_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,17,19,224585,3042
+window_30,1,pydicom__pydicom-1694,R1,bounded_r1_window_30,bounded_r1_window_30_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,241631,2178
+window_30,1,pydicom__pydicom-901,R1,bounded_r1_window_30,bounded_r1_window_30_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,17,20,194992,3331
+window_30,1,pylint-dev__astroid-1196,R1,bounded_r1_window_30,bounded_r1_window_30_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,229844,2640
+window_30,1,pylint-dev__astroid-1268,R1,bounded_r1_window_30,bounded_r1_window_30_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,237580,4688
+window_30,1,pylint-dev__astroid-1333,R1,bounded_r1_window_30,bounded_r1_window_30_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,314915,3483
+window_30,1,pylint-dev__astroid-1866,R1,bounded_r1_window_30,bounded_r1_window_30_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,237127,2503
+window_30,1,pylint-dev__astroid-1978,R1,bounded_r1_window_30,bounded_r1_window_30_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,244134,3000
+window_30,1,pyvista__pyvista-4315,R1,bounded_r1_window_30,bounded_r1_window_30_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,240691,3184
+window_30,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_window_30,bounded_r1_window_30_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,11,13,152804,4827
+window_30,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_window_30,bounded_r1_window_30_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),26,25,245559,3849
+window_30,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_window_30,bounded_r1_window_30_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,232555,3212
+window_30,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_window_30,bounded_r1_window_30_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,293274,4989
+window_30,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_window_30,bounded_r1_window_30_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,232491,2321
+full_file,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_full_file,bounded_r1_full_file_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,17,939382,4719
+full_file,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_full_file,bounded_r1_full_file_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,17,832858,4266
+full_file,1,pvlib__pvlib-python-1072,R1,bounded_r1_full_file,bounded_r1_full_file_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,22,393468,2702
+full_file,1,pvlib__pvlib-python-1154,R1,bounded_r1_full_file,bounded_r1_full_file_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,20,1916820,6406
+full_file,1,pvlib__pvlib-python-1606,R1,bounded_r1_full_file,bounded_r1_full_file_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,22,302468,3613
+full_file,1,pvlib__pvlib-python-1707,R1,bounded_r1_full_file,bounded_r1_full_file_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,643486,6032
+full_file,1,pvlib__pvlib-python-1854,R1,bounded_r1_full_file,bounded_r1_full_file_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,1283737,2602
+full_file,1,pydicom__pydicom-1139,R1,bounded_r1_full_file,bounded_r1_full_file_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,19,21,447749,2583
+full_file,1,pydicom__pydicom-1256,R1,bounded_r1_full_file,bounded_r1_full_file_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,13,14,209855,1925
+full_file,1,pydicom__pydicom-1413,R1,bounded_r1_full_file,bounded_r1_full_file_pydicom_pydicom-1413,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),22,25,747178,4445
+full_file,1,pydicom__pydicom-1694,R1,bounded_r1_full_file,bounded_r1_full_file_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,616162,3277
+full_file,1,pydicom__pydicom-901,R1,bounded_r1_full_file,bounded_r1_full_file_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,276667,4993
+full_file,1,pylint-dev__astroid-1196,R1,bounded_r1_full_file,bounded_r1_full_file_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,22,23,3733179,3853
+full_file,1,pylint-dev__astroid-1268,R1,bounded_r1_full_file,bounded_r1_full_file_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,17,820110,1787
+full_file,1,pylint-dev__astroid-1333,R1,bounded_r1_full_file,bounded_r1_full_file_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,25,25,465457,4128
+full_file,1,pylint-dev__astroid-1866,R1,bounded_r1_full_file,bounded_r1_full_file_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,14,17,306486,6225
+full_file,1,pylint-dev__astroid-1978,R1,bounded_r1_full_file,bounded_r1_full_file_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,351196,9233
+full_file,1,pyvista__pyvista-4315,R1,bounded_r1_full_file,bounded_r1_full_file_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,20,796841,5450
+full_file,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_full_file,bounded_r1_full_file_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,24,25,679733,3185
+full_file,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_full_file,bounded_r1_full_file_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,23,253734,3754
+full_file,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_full_file,bounded_r1_full_file_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,308969,7729
+full_file,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_full_file,bounded_r1_full_file_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,353899,4367
+full_file,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_full_file,bounded_r1_full_file_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,24,25,308381,2683
+full_history,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_full_history,bounded_r1_full_history_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,33960,3614
+full_history,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_full_history,bounded_r1_full_history_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,344478,4798
+full_history,1,pvlib__pvlib-python-1072,R1,bounded_r1_full_history,bounded_r1_full_history_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,33526,658
+full_history,1,pvlib__pvlib-python-1154,R1,bounded_r1_full_history,bounded_r1_full_history_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,326494,4141
+full_history,1,pvlib__pvlib-python-1606,R1,bounded_r1_full_history,bounded_r1_full_history_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,394304,6587
+full_history,1,pvlib__pvlib-python-1707,R1,bounded_r1_full_history,bounded_r1_full_history_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,459491,11479
+full_history,1,pvlib__pvlib-python-1854,R1,bounded_r1_full_history,bounded_r1_full_history_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,21,268570,4206
+full_history,1,pydicom__pydicom-1139,R1,bounded_r1_full_history,bounded_r1_full_history_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,15,17,197099,1579
+full_history,1,pydicom__pydicom-1256,R1,bounded_r1_full_history,bounded_r1_full_history_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,290154,2413
+full_history,1,pydicom__pydicom-1413,R1,bounded_r1_full_history,bounded_r1_full_history_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,21,352735,5253
+full_history,1,pydicom__pydicom-1694,R1,bounded_r1_full_history,bounded_r1_full_history_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,438356,2840
+full_history,1,pydicom__pydicom-901,R1,bounded_r1_full_history,bounded_r1_full_history_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,326966,3823
+full_history,1,pylint-dev__astroid-1196,R1,bounded_r1_full_history,bounded_r1_full_history_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,350976,5028
+full_history,1,pylint-dev__astroid-1268,R1,bounded_r1_full_history,bounded_r1_full_history_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,17,259552,1674
+full_history,1,pylint-dev__astroid-1333,R1,bounded_r1_full_history,bounded_r1_full_history_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,7,78630,961
+full_history,1,pylint-dev__astroid-1866,R1,bounded_r1_full_history,bounded_r1_full_history_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,17,19,225611,6814
+full_history,1,pylint-dev__astroid-1978,R1,bounded_r1_full_history,bounded_r1_full_history_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,339958,4806
+full_history,1,pyvista__pyvista-4315,R1,bounded_r1_full_history,bounded_r1_full_history_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,389268,6204
+full_history,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_full_history,bounded_r1_full_history_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,22,399904,3243
+full_history,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_full_history,bounded_r1_full_history_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,364307,6113
+full_history,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_full_history,bounded_r1_full_history_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,362659,4758
+full_history,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_full_history,bounded_r1_full_history_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,460346,4859
+full_history,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_full_history,bounded_r1_full_history_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,21,225083,2586
+no_demonstration,1,marshmallow-code__marshmallow-1343,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,23,25,182610,3452
+no_demonstration,1,marshmallow-code__marshmallow-1359,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,17,92277,2544
+no_demonstration,1,pvlib__pvlib-python-1072,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,10,12,61473,4962
+no_demonstration,1,pvlib__pvlib-python-1154,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,18,121920,9853
+no_demonstration,1,pvlib__pvlib-python-1606,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,19,149997,3795
+no_demonstration,1,pvlib__pvlib-python-1707,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,19,141535,8334
+no_demonstration,1,pvlib__pvlib-python-1854,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,submitted,1,2,6465,2018
+no_demonstration,1,pydicom__pydicom-1139,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,13,15,88622,1897
+no_demonstration,1,pydicom__pydicom-1256,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pydicom_pydicom-1256,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,171910,3396
+no_demonstration,1,pydicom__pydicom-1413,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,16,175559,3517
+no_demonstration,1,pydicom__pydicom-1694,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,19,115388,2785
+no_demonstration,1,pydicom__pydicom-901,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,123625,4576
+no_demonstration,1,pylint-dev__astroid-1196,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,145860,8082
+no_demonstration,1,pylint-dev__astroid-1268,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,14,16,104181,3043
+no_demonstration,1,pylint-dev__astroid-1333,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,175016,3653
+no_demonstration,1,pylint-dev__astroid-1866,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,21,22,119316,4018
+no_demonstration,1,pylint-dev__astroid-1978,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,18,92634,8678
+no_demonstration,1,pyvista__pyvista-4315,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_pyvista_pyvista-4315,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,20360,2510
+no_demonstration,1,sqlfluff__sqlfluff-1517,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,17,154015,2539
+no_demonstration,1,sqlfluff__sqlfluff-1625,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,138997,3092
+no_demonstration,1,sqlfluff__sqlfluff-1733,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,24020,4012
+no_demonstration,1,sqlfluff__sqlfluff-1763,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,189269,6768
+no_demonstration,1,sqlfluff__sqlfluff-2419,R1,bounded_r1_no_demonstration,bounded_r1_no_demonstration_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,127965,3252
+default_aci,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_default_aci,bounded_r2_default_aci_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,25,306480,3024
+default_aci,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_default_aci,bounded_r2_default_aci_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,270865,2454
+default_aci,2,pvlib__pvlib-python-1072,R2,bounded_r2_default_aci,bounded_r2_default_aci_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,19,220406,2082
+default_aci,2,pvlib__pvlib-python-1154,R2,bounded_r2_default_aci,bounded_r2_default_aci_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,266238,7785
+default_aci,2,pvlib__pvlib-python-1606,R2,bounded_r2_default_aci,bounded_r2_default_aci_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,20,371779,4678
+default_aci,2,pvlib__pvlib-python-1707,R2,bounded_r2_default_aci,bounded_r2_default_aci_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,432262,7983
+default_aci,2,pvlib__pvlib-python-1854,R2,bounded_r2_default_aci,bounded_r2_default_aci_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,464037,2754
+default_aci,2,pydicom__pydicom-1139,R2,bounded_r2_default_aci,bounded_r2_default_aci_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,13,14,218601,1660
+default_aci,2,pydicom__pydicom-1256,R2,bounded_r2_default_aci,bounded_r2_default_aci_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),20,25,405041,4270
+default_aci,2,pydicom__pydicom-1413,R2,bounded_r2_default_aci,bounded_r2_default_aci_pydicom_pydicom-1413,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49926,683
+default_aci,2,pydicom__pydicom-1694,R2,bounded_r2_default_aci,bounded_r2_default_aci_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,423107,4074
+default_aci,2,pydicom__pydicom-901,R2,bounded_r2_default_aci,bounded_r2_default_aci_pydicom_pydicom-901,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49790,684
+default_aci,2,pylint-dev__astroid-1196,R2,bounded_r2_default_aci,bounded_r2_default_aci_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,421080,4263
+default_aci,2,pylint-dev__astroid-1268,R2,bounded_r2_default_aci,bounded_r2_default_aci_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,20,340958,2765
+default_aci,2,pylint-dev__astroid-1333,R2,bounded_r2_default_aci,bounded_r2_default_aci_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,50764,471
+default_aci,2,pylint-dev__astroid-1866,R2,bounded_r2_default_aci,bounded_r2_default_aci_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,51178,787
+default_aci,2,pylint-dev__astroid-1978,R2,bounded_r2_default_aci,bounded_r2_default_aci_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49987,584
+default_aci,2,pyvista__pyvista-4315,R2,bounded_r2_default_aci,bounded_r2_default_aci_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,438822,5851
+default_aci,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_default_aci,bounded_r2_default_aci_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,17,18,315193,2269
+default_aci,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_default_aci,bounded_r2_default_aci_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,2,6,75363,1564
+default_aci,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_default_aci,bounded_r2_default_aci_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,389604,4490
+default_aci,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_default_aci,bounded_r2_default_aci_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,457906,4317
+default_aci,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_default_aci,bounded_r2_default_aci_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),23,25,390657,3628
+edit_without_linting,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,51772,3224
+edit_without_linting,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_marshmallow-code_marshmallow-1359,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,408158,3508
+edit_without_linting,2,pvlib__pvlib-python-1072,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,19,310317,3265
+edit_without_linting,2,pvlib__pvlib-python-1154,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,18,296678,3723
+edit_without_linting,2,pvlib__pvlib-python-1606,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_format),18,25,450758,5910
+edit_without_linting,2,pvlib__pvlib-python-1707,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49167,685
+edit_without_linting,2,pvlib__pvlib-python-1854,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,25,406831,3037
+edit_without_linting,2,pydicom__pydicom-1139,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pydicom_pydicom-1139,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,48997,618
+edit_without_linting,2,pydicom__pydicom-1256,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,340363,2760
+edit_without_linting,2,pydicom__pydicom-1413,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),20,25,421438,6664
+edit_without_linting,2,pydicom__pydicom-1694,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pydicom_pydicom-1694,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,50399,628
+edit_without_linting,2,pydicom__pydicom-901,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pydicom_pydicom-901,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49383,848
+edit_without_linting,2,pylint-dev__astroid-1196,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,52001,5396
+edit_without_linting,2,pylint-dev__astroid-1268,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49690,957
+edit_without_linting,2,pylint-dev__astroid-1333,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,19,25,463234,4351
+edit_without_linting,2,pylint-dev__astroid-1866,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,13,17,282618,4504
+edit_without_linting,2,pylint-dev__astroid-1978,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49778,1194
+edit_without_linting,2,pyvista__pyvista-4315,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_pyvista_pyvista-4315,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,460080,7495
+edit_without_linting,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,476230,4039
+edit_without_linting,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,245530,3162
+edit_without_linting,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,306443,4655
+edit_without_linting,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,291888,4441
+edit_without_linting,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_edit_without_linting,bounded_r2_edit_without_linting_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,253370,2794
+no_edit,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_no_edit,bounded_r2_no_edit_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,365022,3684
+no_edit,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_no_edit,bounded_r2_no_edit_marshmallow-code_marshmallow-1359,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,366424,7331
+no_edit,2,pvlib__pvlib-python-1072,R2,bounded_r2_no_edit,bounded_r2_no_edit_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,358843,4004
+no_edit,2,pvlib__pvlib-python-1154,R2,bounded_r2_no_edit,bounded_r2_no_edit_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,355656,5882
+no_edit,2,pvlib__pvlib-python-1606,R2,bounded_r2_no_edit,bounded_r2_no_edit_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,23,376851,4984
+no_edit,2,pvlib__pvlib-python-1707,R2,bounded_r2_no_edit,bounded_r2_no_edit_pvlib_pvlib-python-1707,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,430325,8065
+no_edit,2,pvlib__pvlib-python-1854,R2,bounded_r2_no_edit,bounded_r2_no_edit_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,295809,4425
+no_edit,2,pydicom__pydicom-1139,R2,bounded_r2_no_edit,bounded_r2_no_edit_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted (exit_cost),22,25,367413,5409
+no_edit,2,pydicom__pydicom-1256,R2,bounded_r2_no_edit,bounded_r2_no_edit_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,399521,4418
+no_edit,2,pydicom__pydicom-1413,R2,bounded_r2_no_edit,bounded_r2_no_edit_pydicom_pydicom-1413,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,23,25,384948,5840
+no_edit,2,pydicom__pydicom-1694,R2,bounded_r2_no_edit,bounded_r2_no_edit_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,371870,4162
+no_edit,2,pydicom__pydicom-901,R2,bounded_r2_no_edit,bounded_r2_no_edit_pydicom_pydicom-901,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),21,25,367530,4217
+no_edit,2,pylint-dev__astroid-1196,R2,bounded_r2_no_edit,bounded_r2_no_edit_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,385090,4560
+no_edit,2,pylint-dev__astroid-1268,R2,bounded_r2_no_edit,bounded_r2_no_edit_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,21,308066,2746
+no_edit,2,pylint-dev__astroid-1333,R2,bounded_r2_no_edit,bounded_r2_no_edit_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,5,52112,730
+no_edit,2,pylint-dev__astroid-1866,R2,bounded_r2_no_edit,bounded_r2_no_edit_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,13,16,159960,2452
+no_edit,2,pylint-dev__astroid-1978,R2,bounded_r2_no_edit,bounded_r2_no_edit_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,24,25,260335,5812
+no_edit,2,pyvista__pyvista-4315,R2,bounded_r2_no_edit,bounded_r2_no_edit_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,282956,5517
+no_edit,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_no_edit,bounded_r2_no_edit_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,23,25,307219,4941
+no_edit,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_no_edit,bounded_r2_no_edit_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,280276,4229
+no_edit,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_no_edit,bounded_r2_no_edit_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,285592,5934
+no_edit,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_no_edit,bounded_r2_no_edit_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,308648,3775
+no_edit,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_no_edit,bounded_r2_no_edit_sqlfluff_sqlfluff-2419,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,241049,3301
+iterative_search,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,23,405741,2605
+iterative_search,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_marshmallow-code_marshmallow-1359,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,403890,4312
+iterative_search,2,pvlib__pvlib-python-1072,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,53893,4092
+iterative_search,2,pvlib__pvlib-python-1154,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,23,380187,5540
+iterative_search,2,pvlib__pvlib-python-1606,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,56319,426
+iterative_search,2,pvlib__pvlib-python-1707,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,22,387097,6418
+iterative_search,2,pvlib__pvlib-python-1854,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,24,380495,3726
+iterative_search,2,pydicom__pydicom-1139,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pydicom_pydicom-1139,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,50254,735
+iterative_search,2,pydicom__pydicom-1256,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,328280,3094
+iterative_search,2,pydicom__pydicom-1413,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pydicom_pydicom-1413,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),21,25,398136,4784
+iterative_search,2,pydicom__pydicom-1694,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,452497,5630
+iterative_search,2,pydicom__pydicom-901,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),22,25,412415,4004
+iterative_search,2,pylint-dev__astroid-1196,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,427167,4932
+iterative_search,2,pylint-dev__astroid-1268,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,20,341548,3375
+iterative_search,2,pylint-dev__astroid-1333,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,423483,4158
+iterative_search,2,pylint-dev__astroid-1866,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),20,25,400639,4147
+iterative_search,2,pylint-dev__astroid-1978,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),21,25,391725,3824
+iterative_search,2,pyvista__pyvista-4315,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_pyvista_pyvista-4315,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,472998,7173
+iterative_search,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_sqlfluff_sqlfluff-1517,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,447673,3137
+iterative_search,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,384360,4042
+iterative_search,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,397610,3062
+iterative_search,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,19,25,431434,6027
+iterative_search,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_iterative_search,bounded_r2_iterative_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),21,25,368026,3549
+no_search,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_no_search,bounded_r2_no_search_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,406140,3489
+no_search,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_no_search,bounded_r2_no_search_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,386022,3380
+no_search,2,pvlib__pvlib-python-1072,R2,bounded_r2_no_search,bounded_r2_no_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,22,376440,2750
+no_search,2,pvlib__pvlib-python-1154,R2,bounded_r2_no_search,bounded_r2_no_search_pvlib_pvlib-python-1154,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_search,2,pvlib__pvlib-python-1606,R2,bounded_r2_no_search,bounded_r2_no_search_pvlib_pvlib-python-1606_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_search,2,pvlib__pvlib-python-1707,R2,bounded_r2_no_search,bounded_r2_no_search_pvlib_pvlib-python-1707_attempt_2,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,48532,3669
+no_search,2,pvlib__pvlib-python-1854,R2,bounded_r2_no_search,bounded_r2_no_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,MODEL_RESPONSE_EVALUATOR_FAILURE_NO_RETRY,submitted,21,23,362958,2640
+no_search,2,pydicom__pydicom-1139,R2,bounded_r2_no_search,bounded_r2_no_search_pydicom_pydicom-1139_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_search,2,pydicom__pydicom-1256,R2,bounded_r2_no_search,bounded_r2_no_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,20,279301,2779
+no_search,2,pydicom__pydicom-1413,R2,bounded_r2_no_search,bounded_r2_no_search_pydicom_pydicom-1413_attempt_2,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,293562,6240
+no_search,2,pydicom__pydicom-1694,R2,bounded_r2_no_search,bounded_r2_no_search_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,312714,7230
+no_search,2,pydicom__pydicom-901,R2,bounded_r2_no_search,bounded_r2_no_search_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,MODEL_RESPONSE_EVALUATOR_FAILURE_NO_RETRY,submitted,22,25,258091,4023
+no_search,2,pylint-dev__astroid-1196,R2,bounded_r2_no_search,bounded_r2_no_search_pylint-dev_astroid-1196_attempt_2,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,20,239791,6700
+no_search,2,pylint-dev__astroid-1268,R2,bounded_r2_no_search,bounded_r2_no_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,23,24,283020,2711
+no_search,2,pylint-dev__astroid-1333,R2,bounded_r2_no_search,bounded_r2_no_search_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,22,25,282843,2775
+no_search,2,pylint-dev__astroid-1866,R2,bounded_r2_no_search,bounded_r2_no_search_pylint-dev_astroid-1866_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_search,2,pylint-dev__astroid-1978,R2,bounded_r2_no_search,bounded_r2_no_search_pylint-dev_astroid-1978_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_search,2,pyvista__pyvista-4315,R2,bounded_r2_no_search,bounded_r2_no_search_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,301022,6254
+no_search,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_no_search,bounded_r2_no_search_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,22,263291,3062
+no_search,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_no_search,bounded_r2_no_search_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,25,25,253686,3363
+no_search,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_no_search,bounded_r2_no_search_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,240824,3800
+no_search,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_no_search,bounded_r2_no_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,285705,3978
+no_search,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_no_search,bounded_r2_no_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,17,20,180433,3204
+window_30,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_window_30,bounded_r2_window_30_marshmallow-code_marshmallow-1343,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,396518,3371
+window_30,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_window_30,bounded_r2_window_30_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,376224,3311
+window_30,2,pvlib__pvlib-python-1072,R2,bounded_r2_window_30,bounded_r2_window_30_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,392662,3611
+window_30,2,pvlib__pvlib-python-1154,R2,bounded_r2_window_30,bounded_r2_window_30_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),20,25,374000,7039
+window_30,2,pvlib__pvlib-python-1606,R2,bounded_r2_window_30,bounded_r2_window_30_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,427690,5820
+window_30,2,pvlib__pvlib-python-1707,R2,bounded_r2_window_30,bounded_r2_window_30_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,394185,3688
+window_30,2,pvlib__pvlib-python-1854,R2,bounded_r2_window_30,bounded_r2_window_30_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,432960,3211
+window_30,2,pydicom__pydicom-1139,R2,bounded_r2_window_30,bounded_r2_window_30_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,16,22,348065,3501
+window_30,2,pydicom__pydicom-1256,R2,bounded_r2_window_30,bounded_r2_window_30_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,21,326897,2349
+window_30,2,pydicom__pydicom-1413,R2,bounded_r2_window_30,bounded_r2_window_30_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,21,25,430209,4062
+window_30,2,pydicom__pydicom-1694,R2,bounded_r2_window_30,bounded_r2_window_30_pydicom_pydicom-1694,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,early_exit,20,22,332872,3694
+window_30,2,pydicom__pydicom-901,R2,bounded_r2_window_30,bounded_r2_window_30_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),24,25,408851,5362
+window_30,2,pylint-dev__astroid-1196,R2,bounded_r2_window_30,bounded_r2_window_30_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,408381,5308
+window_30,2,pylint-dev__astroid-1268,R2,bounded_r2_window_30,bounded_r2_window_30_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,17,21,316530,2952
+window_30,2,pylint-dev__astroid-1333,R2,bounded_r2_window_30,bounded_r2_window_30_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,402876,2981
+window_30,2,pylint-dev__astroid-1866,R2,bounded_r2_window_30,bounded_r2_window_30_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,51056,646
+window_30,2,pylint-dev__astroid-1978,R2,bounded_r2_window_30,bounded_r2_window_30_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,417722,5735
+window_30,2,pyvista__pyvista-4315,R2,bounded_r2_window_30,bounded_r2_window_30_pyvista_pyvista-4315,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,390821,5384
+window_30,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_window_30,bounded_r2_window_30_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,450705,4874
+window_30,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_window_30,bounded_r2_window_30_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49680,431
+window_30,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_window_30,bounded_r2_window_30_sqlfluff_sqlfluff-1733_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+window_30,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_window_30,bounded_r2_window_30_sqlfluff_sqlfluff-1763_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+window_30,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_window_30,bounded_r2_window_30_sqlfluff_sqlfluff-2419_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_full_file,bounded_r2_full_file_marshmallow-code_marshmallow-1343_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_full_file,bounded_r2_full_file_marshmallow-code_marshmallow-1359_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pvlib__pvlib-python-1072,R2,bounded_r2_full_file,bounded_r2_full_file_pvlib_pvlib-python-1072_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pvlib__pvlib-python-1154,R2,bounded_r2_full_file,bounded_r2_full_file_pvlib_pvlib-python-1154_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pvlib__pvlib-python-1606,R2,bounded_r2_full_file,bounded_r2_full_file_pvlib_pvlib-python-1606_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pvlib__pvlib-python-1707,R2,bounded_r2_full_file,bounded_r2_full_file_pvlib_pvlib-python-1707_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pvlib__pvlib-python-1854,R2,bounded_r2_full_file,bounded_r2_full_file_pvlib_pvlib-python-1854_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pydicom__pydicom-1139,R2,bounded_r2_full_file,bounded_r2_full_file_pydicom_pydicom-1139_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pydicom__pydicom-1256,R2,bounded_r2_full_file,bounded_r2_full_file_pydicom_pydicom-1256_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,pydicom__pydicom-1413,R2,bounded_r2_full_file,bounded_r2_full_file_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,21,22,711154,2767
+full_file,2,pydicom__pydicom-1694,R2,bounded_r2_full_file,bounded_r2_full_file_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,653850,3323
+full_file,2,pydicom__pydicom-901,R2,bounded_r2_full_file,bounded_r2_full_file_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,23,25,274515,4168
+full_file,2,pylint-dev__astroid-1196,R2,bounded_r2_full_file,bounded_r2_full_file_pylint-dev_astroid-1196_attempt_2,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,1797081,4373
+full_file,2,pylint-dev__astroid-1268,R2,bounded_r2_full_file,bounded_r2_full_file_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,13,14,151672,1658
+full_file,2,pylint-dev__astroid-1333,R2,bounded_r2_full_file,bounded_r2_full_file_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,14,153973,1866
+full_file,2,pylint-dev__astroid-1866,R2,bounded_r2_full_file,bounded_r2_full_file_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,19,290067,2134
+full_file,2,pylint-dev__astroid-1978,R2,bounded_r2_full_file,bounded_r2_full_file_pylint-dev_astroid-1978,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,10,126368,2804
+full_file,2,pyvista__pyvista-4315,R2,bounded_r2_full_file,bounded_r2_full_file_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_full_file,bounded_r2_full_file_sqlfluff_sqlfluff-1517_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_full_file,bounded_r2_full_file_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,17,20,213037,3135
+full_file,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_full_file,bounded_r2_full_file_sqlfluff_sqlfluff-1733_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_full_file,bounded_r2_full_file_sqlfluff_sqlfluff-1763_attempt_2,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,25,637462,3807
+full_file,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_full_file,bounded_r2_full_file_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,261963,2687
+full_history,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_full_history,bounded_r2_full_history_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,13,14,190854,2114
+full_history,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_full_history,bounded_r2_full_history_marshmallow-code_marshmallow-1359_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pvlib__pvlib-python-1072,R2,bounded_r2_full_history,bounded_r2_full_history_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,MODEL_RESPONSE_EVALUATOR_FAILURE_NO_RETRY,submitted,19,21,309603,5734
+full_history,2,pvlib__pvlib-python-1154,R2,bounded_r2_full_history,bounded_r2_full_history_pvlib_pvlib-python-1154_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pvlib__pvlib-python-1606,R2,bounded_r2_full_history,bounded_r2_full_history_pvlib_pvlib-python-1606_attempt_2,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,529008,6600
+full_history,2,pvlib__pvlib-python-1707,R2,bounded_r2_full_history,bounded_r2_full_history_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,534390,5364
+full_history,2,pvlib__pvlib-python-1854,R2,bounded_r2_full_history,bounded_r2_full_history_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,52013,2780
+full_history,2,pydicom__pydicom-1139,R2,bounded_r2_full_history,bounded_r2_full_history_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,13,15,268637,1831
+full_history,2,pydicom__pydicom-1256,R2,bounded_r2_full_history,bounded_r2_full_history_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,446654,4896
+full_history,2,pydicom__pydicom-1413,R2,bounded_r2_full_history,bounded_r2_full_history_pydicom_pydicom-1413,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),24,25,518277,5819
+full_history,2,pydicom__pydicom-1694,R2,bounded_r2_full_history,bounded_r2_full_history_pydicom_pydicom-1694_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pydicom__pydicom-901,R2,bounded_r2_full_history,bounded_r2_full_history_pydicom_pydicom-901_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pylint-dev__astroid-1196,R2,bounded_r2_full_history,bounded_r2_full_history_pylint-dev_astroid-1196_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pylint-dev__astroid-1268,R2,bounded_r2_full_history,bounded_r2_full_history_pylint-dev_astroid-1268_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pylint-dev__astroid-1333,R2,bounded_r2_full_history,bounded_r2_full_history_pylint-dev_astroid-1333_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,451075,3945
+full_history,2,pylint-dev__astroid-1866,R2,bounded_r2_full_history,bounded_r2_full_history_pylint-dev_astroid-1866_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pylint-dev__astroid-1978,R2,bounded_r2_full_history,bounded_r2_full_history_pylint-dev_astroid-1978_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,pyvista__pyvista-4315,R2,bounded_r2_full_history,bounded_r2_full_history_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_full_history,bounded_r2_full_history_sqlfluff_sqlfluff-1517_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_full_history,bounded_r2_full_history_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,MODEL_RESPONSE_EVALUATOR_FAILURE_NO_RETRY,submitted,19,24,449773,5334
+full_history,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_full_history,bounded_r2_full_history_sqlfluff_sqlfluff-1733_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_full_history,bounded_r2_full_history_sqlfluff_sqlfluff-1763,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,523846,4953
+full_history,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_full_history,bounded_r2_full_history_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,20,311842,3171
+no_demonstration,2,marshmallow-code__marshmallow-1343,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,25,311974,3169
+no_demonstration,2,marshmallow-code__marshmallow-1359,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),20,25,331749,7517
+no_demonstration,2,pvlib__pvlib-python-1072,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,32975,1218
+no_demonstration,2,pvlib__pvlib-python-1154,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,17,191952,4644
+no_demonstration,2,pvlib__pvlib-python-1606,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,274362,4615
+no_demonstration,2,pvlib__pvlib-python-1707,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,321684,8104
+no_demonstration,2,pvlib__pvlib-python-1854,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,326971,3625
+no_demonstration,2,pydicom__pydicom-1139,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,12,15,178002,2127
+no_demonstration,2,pydicom__pydicom-1256,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,18,224448,3176
+no_demonstration,2,pydicom__pydicom-1413,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,19,25,369441,5378
+no_demonstration,2,pydicom__pydicom-1694,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pydicom_pydicom-1694,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,31649,757
+no_demonstration,2,pydicom__pydicom-901,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pydicom_pydicom-901,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,early_exit,14,17,177601,3136
+no_demonstration,2,pylint-dev__astroid-1196,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,311908,5096
+no_demonstration,2,pylint-dev__astroid-1268,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,19,240228,2471
+no_demonstration,2,pylint-dev__astroid-1333,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,31478,705
+no_demonstration,2,pylint-dev__astroid-1866,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,15,17,193885,3367
+no_demonstration,2,pylint-dev__astroid-1978,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,305096,6137
+no_demonstration,2,pyvista__pyvista-4315,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_pyvista_pyvista-4315,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,332561,5332
+no_demonstration,2,sqlfluff__sqlfluff-1517,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,24,339865,4135
+no_demonstration,2,sqlfluff__sqlfluff-1625,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,279023,4366
+no_demonstration,2,sqlfluff__sqlfluff-1733,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,340273,5713
+no_demonstration,2,sqlfluff__sqlfluff-1763,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_sqlfluff_sqlfluff-1763,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,312653,3529
+no_demonstration,2,sqlfluff__sqlfluff-2419,R2,bounded_r2_no_demonstration,bounded_r2_no_demonstration_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,22,25,244821,2960
+default_aci,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_default_aci,bounded_r3_default_aci_marshmallow-code_marshmallow-1343,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,415624,3652
+default_aci,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_default_aci,bounded_r3_default_aci_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,421561,2838
+default_aci,3,pvlib__pvlib-python-1072,R3,bounded_r3_default_aci,bounded_r3_default_aci_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,24,397729,3476
+default_aci,3,pvlib__pvlib-python-1154,R3,bounded_r3_default_aci,bounded_r3_default_aci_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,23,419173,6456
+default_aci,3,pvlib__pvlib-python-1606,R3,bounded_r3_default_aci,bounded_r3_default_aci_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,21,327775,5770
+default_aci,3,pvlib__pvlib-python-1707,R3,bounded_r3_default_aci,bounded_r3_default_aci_pvlib_pvlib-python-1707,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,303707,5375
+default_aci,3,pvlib__pvlib-python-1854,R3,bounded_r3_default_aci,bounded_r3_default_aci_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,282952,2642
+default_aci,3,pydicom__pydicom-1139,R3,bounded_r3_default_aci,bounded_r3_default_aci_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,20,23,253152,2404
+default_aci,3,pydicom__pydicom-1256,R3,bounded_r3_default_aci,bounded_r3_default_aci_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,18,182276,2674
+default_aci,3,pydicom__pydicom-1413,R3,bounded_r3_default_aci,bounded_r3_default_aci_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,16,226333,3283
+default_aci,3,pydicom__pydicom-1694,R3,bounded_r3_default_aci,bounded_r3_default_aci_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,16,201800,3113
+default_aci,3,pydicom__pydicom-901,R3,bounded_r3_default_aci,bounded_r3_default_aci_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,384530,4438
+default_aci,3,pylint-dev__astroid-1196,R3,bounded_r3_default_aci,bounded_r3_default_aci_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,282704,7895
+default_aci,3,pylint-dev__astroid-1268,R3,bounded_r3_default_aci,bounded_r3_default_aci_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,10,12,134345,1771
+default_aci,3,pylint-dev__astroid-1333,R3,bounded_r3_default_aci,bounded_r3_default_aci_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,15,174971,1808
+default_aci,3,pylint-dev__astroid-1866,R3,bounded_r3_default_aci,bounded_r3_default_aci_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,18,197719,2273
+default_aci,3,pylint-dev__astroid-1978,R3,bounded_r3_default_aci,bounded_r3_default_aci_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,50321,1282
+default_aci,3,pyvista__pyvista-4315,R3,bounded_r3_default_aci,bounded_r3_default_aci_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,295021,8383
+default_aci,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_default_aci,bounded_r3_default_aci_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,445005,5269
+default_aci,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_default_aci,bounded_r3_default_aci_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,387937,3688
+default_aci,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_default_aci,bounded_r3_default_aci_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),26,25,290391,5214
+default_aci,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_default_aci,bounded_r3_default_aci_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,330135,4387
+default_aci,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_default_aci,bounded_r3_default_aci_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),23,25,225922,3127
+edit_without_linting,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,285655,3836
+edit_without_linting,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,268655,2315
+edit_without_linting,3,pvlib__pvlib-python-1072,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,290463,3213
+edit_without_linting,3,pvlib__pvlib-python-1154,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,25,276860,5250
+edit_without_linting,3,pvlib__pvlib-python-1606,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,13,15,164589,2094
+edit_without_linting,3,pvlib__pvlib-python-1707,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pvlib_pvlib-python-1707,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,24,376550,5432
+edit_without_linting,3,pvlib__pvlib-python-1854,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_format),8,11,152317,1445
+edit_without_linting,3,pydicom__pydicom-1139,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,15,18,280668,2415
+edit_without_linting,3,pydicom__pydicom-1256,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,482213,5993
+edit_without_linting,3,pydicom__pydicom-1413,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pydicom_pydicom-1413,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,52255,4347
+edit_without_linting,3,pydicom__pydicom-1694,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,25,267640,3821
+edit_without_linting,3,pydicom__pydicom-901,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,22,23,259689,3677
+edit_without_linting,3,pylint-dev__astroid-1196,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,297269,7074
+edit_without_linting,3,pylint-dev__astroid-1268,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,17,19,272024,3192
+edit_without_linting,3,pylint-dev__astroid-1333,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,18,230733,2297
+edit_without_linting,3,pylint-dev__astroid-1866,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,13,15,159217,1925
+edit_without_linting,3,pylint-dev__astroid-1978,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,279121,7365
+edit_without_linting,3,pyvista__pyvista-4315,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,278582,4129
+edit_without_linting,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,19,219049,2262
+edit_without_linting,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),26,25,275907,3891
+edit_without_linting,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_sqlfluff_sqlfluff-1733,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,268580,3804
+edit_without_linting,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,326454,6061
+edit_without_linting,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_edit_without_linting,bounded_r3_edit_without_linting_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,22,25,240049,3573
+no_edit,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_no_edit,bounded_r3_no_edit_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,36198,3831
+no_edit,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_no_edit,bounded_r3_no_edit_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,12,13,134564,2565
+no_edit,3,pvlib__pvlib-python-1072,R3,bounded_r3_no_edit,bounded_r3_no_edit_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,23,25,264052,4002
+no_edit,3,pvlib__pvlib-python-1154,R3,bounded_r3_no_edit,bounded_r3_no_edit_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,21,196660,3892
+no_edit,3,pvlib__pvlib-python-1606,R3,bounded_r3_no_edit,bounded_r3_no_edit_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,18,207844,3547
+no_edit,3,pvlib__pvlib-python-1707,R3,bounded_r3_no_edit,bounded_r3_no_edit_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,20,220230,4612
+no_edit,3,pvlib__pvlib-python-1854,R3,bounded_r3_no_edit,bounded_r3_no_edit_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,280682,3531
+no_edit,3,pydicom__pydicom-1139,R3,bounded_r3_no_edit,bounded_r3_no_edit_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,14,16,155073,2038
+no_edit,3,pydicom__pydicom-1256,R3,bounded_r3_no_edit,bounded_r3_no_edit_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,197880,2831
+no_edit,3,pydicom__pydicom-1413,R3,bounded_r3_no_edit,bounded_r3_no_edit_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,19,255039,4109
+no_edit,3,pydicom__pydicom-1694,R3,bounded_r3_no_edit,bounded_r3_no_edit_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,17,170026,2772
+no_edit,3,pydicom__pydicom-901,R3,bounded_r3_no_edit,bounded_r3_no_edit_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),23,25,260908,3568
+no_edit,3,pylint-dev__astroid-1196,R3,bounded_r3_no_edit,bounded_r3_no_edit_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,250311,4569
+no_edit,3,pylint-dev__astroid-1268,R3,bounded_r3_no_edit,bounded_r3_no_edit_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,15,17,176797,2299
+no_edit,3,pylint-dev__astroid-1333,R3,bounded_r3_no_edit,bounded_r3_no_edit_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,290843,2781
+no_edit,3,pylint-dev__astroid-1866,R3,bounded_r3_no_edit,bounded_r3_no_edit_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,23,245884,5027
+no_edit,3,pylint-dev__astroid-1978,R3,bounded_r3_no_edit,bounded_r3_no_edit_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,267780,7695
+no_edit,3,pyvista__pyvista-4315,R3,bounded_r3_no_edit,bounded_r3_no_edit_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,12,14,166321,3752
+no_edit,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_no_edit,bounded_r3_no_edit_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,15,18,195457,3232
+no_edit,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_no_edit,bounded_r3_no_edit_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,266375,3674
+no_edit,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_no_edit,bounded_r3_no_edit_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,368289,7116
+no_edit,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_no_edit,bounded_r3_no_edit_sqlfluff_sqlfluff-1763,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,301653,3472
+no_edit,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_no_edit,bounded_r3_no_edit_sqlfluff_sqlfluff-2419,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,232455,3066
+iterative_search,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,293814,3593
+iterative_search,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,272387,2085
+iterative_search,3,pvlib__pvlib-python-1072,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,32731,2541
+iterative_search,3,pvlib__pvlib-python-1154,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pvlib_pvlib-python-1154,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,301102,8179
+iterative_search,3,pvlib__pvlib-python-1606,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,18,220785,8612
+iterative_search,3,pvlib__pvlib-python-1707,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,218356,4902
+iterative_search,3,pvlib__pvlib-python-1854,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,18,176247,4586
+iterative_search,3,pydicom__pydicom-1139,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,17,20,222802,2278
+iterative_search,3,pydicom__pydicom-1256,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,21,246847,6019
+iterative_search,3,pydicom__pydicom-1413,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,265418,3155
+iterative_search,3,pydicom__pydicom-1694,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pydicom_pydicom-1694_attempt_2,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,23,248191,5126
+iterative_search,3,pydicom__pydicom-901,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,18,19,216049,3211
+iterative_search,3,pylint-dev__astroid-1196,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),26,25,282606,4012
+iterative_search,3,pylint-dev__astroid-1268,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,24,279996,2660
+iterative_search,3,pylint-dev__astroid-1333,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pylint-dev_astroid-1333_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+iterative_search,3,pylint-dev__astroid-1866,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pylint-dev_astroid-1866_attempt_2,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,early_exit,9,10,104206,1018
+iterative_search,3,pylint-dev__astroid-1978,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pylint-dev_astroid-1978_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+iterative_search,3,pyvista__pyvista-4315,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,273910,5394
+iterative_search,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,22,261091,6743
+iterative_search,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,281502,4355
+iterative_search,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,257854,3031
+iterative_search,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,313182,3892
+iterative_search,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_iterative_search,bounded_r3_iterative_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,18,20,184966,2337
+no_search,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_no_search,bounded_r3_no_search_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,21,221565,5467
+no_search,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_no_search,bounded_r3_no_search_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,271603,4755
+no_search,3,pvlib__pvlib-python-1072,R3,bounded_r3_no_search,bounded_r3_no_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,21,238072,2757
+no_search,3,pvlib__pvlib-python-1154,R3,bounded_r3_no_search,bounded_r3_no_search_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,16,181402,3875
+no_search,3,pvlib__pvlib-python-1606,R3,bounded_r3_no_search,bounded_r3_no_search_pvlib_pvlib-python-1606,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,305375,3956
+no_search,3,pvlib__pvlib-python-1707,R3,bounded_r3_no_search,bounded_r3_no_search_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,297397,6486
+no_search,3,pvlib__pvlib-python-1854,R3,bounded_r3_no_search,bounded_r3_no_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,307437,2936
+no_search,3,pydicom__pydicom-1139,R3,bounded_r3_no_search,bounded_r3_no_search_pydicom_pydicom-1139,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,283055,2261
+no_search,3,pydicom__pydicom-1256,R3,bounded_r3_no_search,bounded_r3_no_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,286108,2669
+no_search,3,pydicom__pydicom-1413,R3,bounded_r3_no_search,bounded_r3_no_search_pydicom_pydicom-1413,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),24,25,283360,8301
+no_search,3,pydicom__pydicom-1694,R3,bounded_r3_no_search,bounded_r3_no_search_pydicom_pydicom-1694,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,279292,3102
+no_search,3,pydicom__pydicom-901,R3,bounded_r3_no_search,bounded_r3_no_search_pydicom_pydicom-901,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,246212,5247
+no_search,3,pylint-dev__astroid-1196,R3,bounded_r3_no_search,bounded_r3_no_search_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,282365,9055
+no_search,3,pylint-dev__astroid-1268,R3,bounded_r3_no_search,bounded_r3_no_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,23,264251,2613
+no_search,3,pylint-dev__astroid-1333,R3,bounded_r3_no_search,bounded_r3_no_search_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,284682,3236
+no_search,3,pylint-dev__astroid-1866,R3,bounded_r3_no_search,bounded_r3_no_search_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,19,196656,2711
+no_search,3,pylint-dev__astroid-1978,R3,bounded_r3_no_search,bounded_r3_no_search_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,260817,4451
+no_search,3,pyvista__pyvista-4315,R3,bounded_r3_no_search,bounded_r3_no_search_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,306249,5103
+no_search,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_no_search,bounded_r3_no_search_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,23,269810,3967
+no_search,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_no_search,bounded_r3_no_search_sqlfluff_sqlfluff-1625,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,264561,7023
+no_search,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_no_search,bounded_r3_no_search_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,301406,6496
+no_search,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_no_search,bounded_r3_no_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,315873,3126
+no_search,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_no_search,bounded_r3_no_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),24,25,234254,2820
+window_30,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_window_30,bounded_r3_window_30_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,253247,4666
+window_30,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_window_30,bounded_r3_window_30_marshmallow-code_marshmallow-1359_attempt_2,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,235238,2406
+window_30,3,pvlib__pvlib-python-1072,R3,bounded_r3_window_30,bounded_r3_window_30_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,241048,4033
+window_30,3,pvlib__pvlib-python-1154,R3,bounded_r3_window_30,bounded_r3_window_30_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,22,210083,6156
+window_30,3,pvlib__pvlib-python-1606,R3,bounded_r3_window_30,bounded_r3_window_30_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,294697,4882
+window_30,3,pvlib__pvlib-python-1707,R3,bounded_r3_window_30,bounded_r3_window_30_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),26,25,257863,4420
+window_30,3,pvlib__pvlib-python-1854,R3,bounded_r3_window_30,bounded_r3_window_30_pvlib_pvlib-python-1854,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,238336,2927
+window_30,3,pydicom__pydicom-1139,R3,bounded_r3_window_30,bounded_r3_window_30_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,15,17,181651,2142
+window_30,3,pydicom__pydicom-1256,R3,bounded_r3_window_30,bounded_r3_window_30_pydicom_pydicom-1256,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,239991,2444
+window_30,3,pydicom__pydicom-1413,R3,bounded_r3_window_30,bounded_r3_window_30_pydicom_pydicom-1413,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,236583,2464
+window_30,3,pydicom__pydicom-1694,R3,bounded_r3_window_30,bounded_r3_window_30_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,18,178675,2701
+window_30,3,pydicom__pydicom-901,R3,bounded_r3_window_30,bounded_r3_window_30_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,20,24,228144,3813
+window_30,3,pylint-dev__astroid-1196,R3,bounded_r3_window_30,bounded_r3_window_30_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,241089,3460
+window_30,3,pylint-dev__astroid-1268,R3,bounded_r3_window_30,bounded_r3_window_30_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,12,14,138100,1493
+window_30,3,pylint-dev__astroid-1333,R3,bounded_r3_window_30,bounded_r3_window_30_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,297846,4569
+window_30,3,pylint-dev__astroid-1866,R3,bounded_r3_window_30,bounded_r3_window_30_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,249695,2395
+window_30,3,pylint-dev__astroid-1978,R3,bounded_r3_window_30,bounded_r3_window_30_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,268378,3165
+window_30,3,pyvista__pyvista-4315,R3,bounded_r3_window_30,bounded_r3_window_30_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,215305,6585
+window_30,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_window_30,bounded_r3_window_30_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,315343,4080
+window_30,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_window_30,bounded_r3_window_30_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,233544,2221
+window_30,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_window_30,bounded_r3_window_30_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,266385,4164
+window_30,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_window_30,bounded_r3_window_30_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,290962,3078
+window_30,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_window_30,bounded_r3_window_30_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,230568,2250
+full_file,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_full_file,bounded_r3_full_file_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,16,558896,4733
+full_file,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_full_file,bounded_r3_full_file_marshmallow-code_marshmallow-1359_attempt_2,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,1210451,3153
+full_file,3,pvlib__pvlib-python-1072,R3,bounded_r3_full_file,bounded_r3_full_file_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,21,394645,4893
+full_file,3,pvlib__pvlib-python-1154,R3,bounded_r3_full_file,bounded_r3_full_file_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,15,747954,4242
+full_file,3,pvlib__pvlib-python-1606,R3,bounded_r3_full_file,bounded_r3_full_file_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,13,16,254512,3673
+full_file,3,pvlib__pvlib-python-1707,R3,bounded_r3_full_file,bounded_r3_full_file_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,14,16,187250,8126
+full_file,3,pvlib__pvlib-python-1854,R3,bounded_r3_full_file,bounded_r3_full_file_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,24,1457492,2557
+full_file,3,pydicom__pydicom-1139,R3,bounded_r3_full_file,bounded_r3_full_file_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,20,21,507079,2149
+full_file,3,pydicom__pydicom-1256,R3,bounded_r3_full_file,bounded_r3_full_file_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,22,455248,2894
+full_file,3,pydicom__pydicom-1413,R3,bounded_r3_full_file,bounded_r3_full_file_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,1794360,4528
+full_file,3,pydicom__pydicom-1694,R3,bounded_r3_full_file,bounded_r3_full_file_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,1274054,3018
+full_file,3,pydicom__pydicom-901,R3,bounded_r3_full_file,bounded_r3_full_file_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),24,25,239559,3434
+full_file,3,pylint-dev__astroid-1196,R3,bounded_r3_full_file,bounded_r3_full_file_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,265506,6376
+full_file,3,pylint-dev__astroid-1268,R3,bounded_r3_full_file,bounded_r3_full_file_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,14,18,464803,1957
+full_file,3,pylint-dev__astroid-1333,R3,bounded_r3_full_file,bounded_r3_full_file_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,308826,4880
+full_file,3,pylint-dev__astroid-1866,R3,bounded_r3_full_file,bounded_r3_full_file_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,15,19,215467,2342
+full_file,3,pylint-dev__astroid-1978,R3,bounded_r3_full_file,bounded_r3_full_file_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),23,25,324476,5110
+full_file,3,pyvista__pyvista-4315,R3,bounded_r3_full_file,bounded_r3_full_file_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_full_file,bounded_r3_full_file_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,21,491656,2861
+full_file,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_full_file,bounded_r3_full_file_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,315189,4124
+full_file,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_full_file,bounded_r3_full_file_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,476827,7365
+full_file,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_full_file,bounded_r3_full_file_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,508622,4040
+full_file,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_full_file,bounded_r3_full_file_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,245688,3461
+full_history,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_full_history,bounded_r3_full_history_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,20,287880,2927
+full_history,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_full_history,bounded_r3_full_history_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,336021,2732
+full_history,3,pvlib__pvlib-python-1072,R3,bounded_r3_full_history,bounded_r3_full_history_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,265193,2227
+full_history,3,pvlib__pvlib-python-1154,R3,bounded_r3_full_history,bounded_r3_full_history_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,20,289218,7902
+full_history,3,pvlib__pvlib-python-1606,R3,bounded_r3_full_history,bounded_r3_full_history_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,18,284801,4333
+full_history,3,pvlib__pvlib-python-1707,R3,bounded_r3_full_history,bounded_r3_full_history_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,15,18,222612,7541
+full_history,3,pvlib__pvlib-python-1854,R3,bounded_r3_full_history,bounded_r3_full_history_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,320134,5067
+full_history,3,pydicom__pydicom-1139,R3,bounded_r3_full_history,bounded_r3_full_history_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,11,14,188944,1530
+full_history,3,pydicom__pydicom-1256,R3,bounded_r3_full_history,bounded_r3_full_history_pydicom_pydicom-1256,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,394225,4239
+full_history,3,pydicom__pydicom-1413,R3,bounded_r3_full_history,bounded_r3_full_history_pydicom_pydicom-1413,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),24,25,346510,5538
+full_history,3,pydicom__pydicom-1694,R3,bounded_r3_full_history,bounded_r3_full_history_pydicom_pydicom-1694,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,389553,2910
+full_history,3,pydicom__pydicom-901,R3,bounded_r3_full_history,bounded_r3_full_history_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,335358,3358
+full_history,3,pylint-dev__astroid-1196,R3,bounded_r3_full_history,bounded_r3_full_history_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,376426,7579
+full_history,3,pylint-dev__astroid-1268,R3,bounded_r3_full_history,bounded_r3_full_history_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,17,19,290742,1869
+full_history,3,pylint-dev__astroid-1333,R3,bounded_r3_full_history,bounded_r3_full_history_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,22,25,419856,2862
+full_history,3,pylint-dev__astroid-1866,R3,bounded_r3_full_history,bounded_r3_full_history_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,22,23,439260,3044
+full_history,3,pylint-dev__astroid-1978,R3,bounded_r3_full_history,bounded_r3_full_history_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,18,20,263320,6458
+full_history,3,pyvista__pyvista-4315,R3,bounded_r3_full_history,bounded_r3_full_history_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,577769,5525
+full_history,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_full_history,bounded_r3_full_history_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,20,494671,3722
+full_history,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_full_history,bounded_r3_full_history_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,440162,5386
+full_history,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_full_history,bounded_r3_full_history_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,550362,6252
+full_history,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_full_history,bounded_r3_full_history_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,520473,6117
+full_history,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_full_history,bounded_r3_full_history_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,17,20,300856,2538
+no_demonstration,3,marshmallow-code__marshmallow-1343,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,232289,3410
+no_demonstration,3,marshmallow-code__marshmallow-1359,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,32714,3219
+no_demonstration,3,pvlib__pvlib-python-1072,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,21,235244,4233
+no_demonstration,3,pvlib__pvlib-python-1154,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,23,295367,5795
+no_demonstration,3,pvlib__pvlib-python-1606,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,23,310262,3896
+no_demonstration,3,pvlib__pvlib-python-1707,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),20,25,307289,5285
+no_demonstration,3,pvlib__pvlib-python-1854,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,23,233686,5058
+no_demonstration,3,pydicom__pydicom-1139,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,13,17,185560,2604
+no_demonstration,3,pydicom__pydicom-1256,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,25,315400,2820
+no_demonstration,3,pydicom__pydicom-1413,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,334177,5789
+no_demonstration,3,pydicom__pydicom-1694,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,309652,3699
+no_demonstration,3,pydicom__pydicom-901,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,361804,4169
+no_demonstration,3,pylint-dev__astroid-1196,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,290104,13436
+no_demonstration,3,pylint-dev__astroid-1268,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,18,224706,3832
+no_demonstration,3,pylint-dev__astroid-1333,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,21,25,293717,4743
+no_demonstration,3,pylint-dev__astroid-1866,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,17,20,230434,2653
+no_demonstration,3,pylint-dev__astroid-1978,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,20,22,268354,6137
+no_demonstration,3,pyvista__pyvista-4315,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_pyvista_pyvista-4315,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,334220,4616
+no_demonstration,3,sqlfluff__sqlfluff-1517,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_sqlfluff_sqlfluff-1517,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,380029,3656
+no_demonstration,3,sqlfluff__sqlfluff-1625,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,23,25,267740,4440
+no_demonstration,3,sqlfluff__sqlfluff-1733,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),19,25,355165,5477
+no_demonstration,3,sqlfluff__sqlfluff-1763,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,23,25,363726,5556
+no_demonstration,3,sqlfluff__sqlfluff-2419,R3,bounded_r3_no_demonstration,bounded_r3_no_demonstration_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,278577,3254
+default_aci,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_default_aci,bounded_r4_default_aci_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,22,276766,2463
+default_aci,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_default_aci,bounded_r4_default_aci_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,23,24,297688,3145
+default_aci,4,pvlib__pvlib-python-1072,R4,bounded_r4_default_aci,bounded_r4_default_aci_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,21,234611,2487
+default_aci,4,pvlib__pvlib-python-1154,R4,bounded_r4_default_aci,bounded_r4_default_aci_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,263117,6234
+default_aci,4,pvlib__pvlib-python-1606,R4,bounded_r4_default_aci,bounded_r4_default_aci_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,301613,7091
+default_aci,4,pvlib__pvlib-python-1707,R4,bounded_r4_default_aci,bounded_r4_default_aci_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,354848,4924
+default_aci,4,pvlib__pvlib-python-1854,R4,bounded_r4_default_aci,bounded_r4_default_aci_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,281617,4430
+default_aci,4,pydicom__pydicom-1139,R4,bounded_r4_default_aci,bounded_r4_default_aci_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,18,20,216356,5277
+default_aci,4,pydicom__pydicom-1256,R4,bounded_r4_default_aci,bounded_r4_default_aci_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,24,283206,3687
+default_aci,4,pydicom__pydicom-1413,R4,bounded_r4_default_aci,bounded_r4_default_aci_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted (exit_cost),25,25,252367,2817
+default_aci,4,pydicom__pydicom-1694,R4,bounded_r4_default_aci,bounded_r4_default_aci_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,250271,3276
+default_aci,4,pydicom__pydicom-901,R4,bounded_r4_default_aci,bounded_r4_default_aci_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,373038,3284
+default_aci,4,pylint-dev__astroid-1196,R4,bounded_r4_default_aci,bounded_r4_default_aci_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,398232,6831
+default_aci,4,pylint-dev__astroid-1268,R4,bounded_r4_default_aci,bounded_r4_default_aci_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,20,21,350240,2215
+default_aci,4,pylint-dev__astroid-1333,R4,bounded_r4_default_aci,bounded_r4_default_aci_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,380063,3946
+default_aci,4,pylint-dev__astroid-1866,R4,bounded_r4_default_aci,bounded_r4_default_aci_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,14,16,250692,2223
+default_aci,4,pylint-dev__astroid-1978,R4,bounded_r4_default_aci,bounded_r4_default_aci_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),23,25,385594,6168
+default_aci,4,pyvista__pyvista-4315,R4,bounded_r4_default_aci,bounded_r4_default_aci_pyvista_pyvista-4315_attempt_2,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,19,23,408860,5609
+default_aci,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_default_aci,bounded_r4_default_aci_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,19,22,376414,3729
+default_aci,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_default_aci,bounded_r4_default_aci_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),26,25,261999,3908
+default_aci,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_default_aci,bounded_r4_default_aci_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,25,25,247788,3765
+default_aci,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_default_aci,bounded_r4_default_aci_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,308647,4088
+default_aci,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_default_aci,bounded_r4_default_aci_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,222667,2458
+edit_without_linting,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,283989,3373
+edit_without_linting,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,276520,2750
+edit_without_linting,4,pvlib__pvlib-python-1072,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,16,184797,2203
+edit_without_linting,4,pvlib__pvlib-python-1154,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,23,336996,4939
+edit_without_linting,4,pvlib__pvlib-python-1606,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,425970,5951
+edit_without_linting,4,pvlib__pvlib-python-1707,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,23,376151,7823
+edit_without_linting,4,pvlib__pvlib-python-1854,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,25,401069,4712
+edit_without_linting,4,pydicom__pydicom-1139,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,16,19,305684,2683
+edit_without_linting,4,pydicom__pydicom-1256,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,383327,3984
+edit_without_linting,4,pydicom__pydicom-1413,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pydicom_pydicom-1413,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_format),18,23,367289,4689
+edit_without_linting,4,pydicom__pydicom-1694,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,298574,4064
+edit_without_linting,4,pydicom__pydicom-901,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),24,25,420494,5520
+edit_without_linting,4,pylint-dev__astroid-1196,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,46516,1344
+edit_without_linting,4,pylint-dev__astroid-1268,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,14,16,232217,2242
+edit_without_linting,4,pylint-dev__astroid-1333,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,24,25,286681,3395
+edit_without_linting,4,pylint-dev__astroid-1866,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_format),15,20,305571,3261
+edit_without_linting,4,pylint-dev__astroid-1978,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pylint-dev_astroid-1978,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,281903,3231
+edit_without_linting,4,pyvista__pyvista-4315,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+edit_without_linting,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1517_attempt_2,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,17,198315,2153
+edit_without_linting,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,275451,4464
+edit_without_linting,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,6,11,154761,2133
+edit_without_linting,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,50504,1876
+edit_without_linting,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_edit_without_linting,bounded_r4_edit_without_linting_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,18,238063,2670
+no_edit,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_no_edit,bounded_r4_no_edit_marshmallow-code_marshmallow-1343,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,382679,3798
+no_edit,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_no_edit,bounded_r4_no_edit_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,345628,4035
+no_edit,4,pvlib__pvlib-python-1072,R4,bounded_r4_no_edit,bounded_r4_no_edit_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,23,361533,4479
+no_edit,4,pvlib__pvlib-python-1154,R4,bounded_r4_no_edit,bounded_r4_no_edit_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,346764,5794
+no_edit,4,pvlib__pvlib-python-1606,R4,bounded_r4_no_edit,bounded_r4_no_edit_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,377952,5573
+no_edit,4,pvlib__pvlib-python-1707,R4,bounded_r4_no_edit,bounded_r4_no_edit_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,18,196164,5312
+no_edit,4,pvlib__pvlib-python-1854,R4,bounded_r4_no_edit,bounded_r4_no_edit_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,24,249842,2466
+no_edit,4,pydicom__pydicom-1139,R4,bounded_r4_no_edit,bounded_r4_no_edit_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,14,19,167483,2454
+no_edit,4,pydicom__pydicom-1256,R4,bounded_r4_no_edit,bounded_r4_no_edit_pydicom_pydicom-1256,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,27389,608
+no_edit,4,pydicom__pydicom-1413,R4,bounded_r4_no_edit,bounded_r4_no_edit_pydicom_pydicom-1413,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,296021,4024
+no_edit,4,pydicom__pydicom-1694,R4,bounded_r4_no_edit,bounded_r4_no_edit_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,265827,3433
+no_edit,4,pydicom__pydicom-901,R4,bounded_r4_no_edit,bounded_r4_no_edit_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,19,22,216222,3584
+no_edit,4,pylint-dev__astroid-1196,R4,bounded_r4_no_edit,bounded_r4_no_edit_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),19,25,360968,11642
+no_edit,4,pylint-dev__astroid-1268,R4,bounded_r4_no_edit,bounded_r4_no_edit_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_format),17,21,284898,3527
+no_edit,4,pylint-dev__astroid-1333,R4,bounded_r4_no_edit,bounded_r4_no_edit_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,15,21,301389,3386
+no_edit,4,pylint-dev__astroid-1866,R4,bounded_r4_no_edit,bounded_r4_no_edit_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,16,21,272214,3389
+no_edit,4,pylint-dev__astroid-1978,R4,bounded_r4_no_edit,bounded_r4_no_edit_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),22,25,371692,5523
+no_edit,4,pyvista__pyvista-4315,R4,bounded_r4_no_edit,bounded_r4_no_edit_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_edit,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_no_edit,bounded_r4_no_edit_sqlfluff_sqlfluff-1517,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,435237,4447
+no_edit,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_no_edit,bounded_r4_no_edit_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,22,25,355857,5183
+no_edit,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_no_edit,bounded_r4_no_edit_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,401125,5061
+no_edit,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_no_edit,bounded_r4_no_edit_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,21,25,423639,7534
+no_edit,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_no_edit,bounded_r4_no_edit_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,342544,4913
+iterative_search,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,376954,6582
+iterative_search,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,21,376414,3944
+iterative_search,4,pvlib__pvlib-python-1072,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,20,321723,3238
+iterative_search,4,pvlib__pvlib-python-1154,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),21,25,364390,9220
+iterative_search,4,pvlib__pvlib-python-1606,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,15,18,299873,6103
+iterative_search,4,pvlib__pvlib-python-1707,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),21,25,409849,8658
+iterative_search,4,pvlib__pvlib-python-1854,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,23,371749,2992
+iterative_search,4,pydicom__pydicom-1139,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,16,21,361347,3563
+iterative_search,4,pydicom__pydicom-1256,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),20,25,475133,7856
+iterative_search,4,pydicom__pydicom-1413,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pydicom_pydicom-1413,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,2,5,69529,4629
+iterative_search,4,pydicom__pydicom-1694,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,445272,5596
+iterative_search,4,pydicom__pydicom-901,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pydicom_pydicom-901,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,24,432535,9412
+iterative_search,4,pylint-dev__astroid-1196,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),21,25,429232,9769
+iterative_search,4,pylint-dev__astroid-1268,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),21,25,438474,6910
+iterative_search,4,pylint-dev__astroid-1333,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,51687,2816
+iterative_search,4,pylint-dev__astroid-1866,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,15,20,345345,3759
+iterative_search,4,pylint-dev__astroid-1978,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),22,25,462826,8834
+iterative_search,4,pyvista__pyvista-4315,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+iterative_search,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,513098,8668
+iterative_search,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,2,6,77055,4308
+iterative_search,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_sqlfluff_sqlfluff-1733,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,393842,5903
+iterative_search,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,16,25,468232,8188
+iterative_search,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_iterative_search,bounded_r4_iterative_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,402571,6808
+no_search,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_no_search,bounded_r4_no_search_marshmallow-code_marshmallow-1343,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,403676,4241
+no_search,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_no_search,bounded_r4_no_search_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,363569,2991
+no_search,4,pvlib__pvlib-python-1072,R4,bounded_r4_no_search,bounded_r4_no_search_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,400112,5581
+no_search,4,pvlib__pvlib-python-1154,R4,bounded_r4_no_search,bounded_r4_no_search_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,47619,689
+no_search,4,pvlib__pvlib-python-1606,R4,bounded_r4_no_search,bounded_r4_no_search_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,53851,761
+no_search,4,pvlib__pvlib-python-1707,R4,bounded_r4_no_search,bounded_r4_no_search_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_format),8,13,172977,1777
+no_search,4,pvlib__pvlib-python-1854,R4,bounded_r4_no_search,bounded_r4_no_search_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,22,467641,2572
+no_search,4,pydicom__pydicom-1139,R4,bounded_r4_no_search,bounded_r4_no_search_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,15,17,267338,2106
+no_search,4,pydicom__pydicom-1256,R4,bounded_r4_no_search,bounded_r4_no_search_pydicom_pydicom-1256,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,48360,978
+no_search,4,pydicom__pydicom-1413,R4,bounded_r4_no_search,bounded_r4_no_search_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted (exit_cost),23,25,396449,3640
+no_search,4,pydicom__pydicom-1694,R4,bounded_r4_no_search,bounded_r4_no_search_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),23,25,439458,3492
+no_search,4,pydicom__pydicom-901,R4,bounded_r4_no_search,bounded_r4_no_search_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),22,25,397091,4419
+no_search,4,pylint-dev__astroid-1196,R4,bounded_r4_no_search,bounded_r4_no_search_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),21,25,394812,8745
+no_search,4,pylint-dev__astroid-1268,R4,bounded_r4_no_search,bounded_r4_no_search_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,16,20,331822,2411
+no_search,4,pylint-dev__astroid-1333,R4,bounded_r4_no_search,bounded_r4_no_search_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,23,25,429876,4322
+no_search,4,pylint-dev__astroid-1866,R4,bounded_r4_no_search,bounded_r4_no_search_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,16,20,315662,2635
+no_search,4,pylint-dev__astroid-1978,R4,bounded_r4_no_search,bounded_r4_no_search_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),25,25,424380,4862
+no_search,4,pyvista__pyvista-4315,R4,bounded_r4_no_search,bounded_r4_no_search_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_search,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_no_search,bounded_r4_no_search_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,MODEL_RESPONSE_EVALUATOR_FAILURE_NO_RETRY,submitted (exit_cost),23,25,427350,3341
+no_search,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_no_search,bounded_r4_no_search_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,22,25,389091,4164
+no_search,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_no_search,bounded_r4_no_search_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49699,5145
+no_search,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_no_search,bounded_r4_no_search_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,427466,4100
+no_search,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_no_search,bounded_r4_no_search_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,350891,2885
+window_30,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_window_30,bounded_r4_window_30_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,371696,3032
+window_30,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_window_30,bounded_r4_window_30_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,375138,2804
+window_30,4,pvlib__pvlib-python-1072,R4,bounded_r4_window_30,bounded_r4_window_30_pvlib_pvlib-python-1072_attempt_2,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,20,296548,5634
+window_30,4,pvlib__pvlib-python-1154,R4,bounded_r4_window_30,bounded_r4_window_30_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,22,330025,4402
+window_30,4,pvlib__pvlib-python-1606,R4,bounded_r4_window_30,bounded_r4_window_30_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),19,25,432473,5711
+window_30,4,pvlib__pvlib-python-1707,R4,bounded_r4_window_30,bounded_r4_window_30_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,365850,4200
+window_30,4,pvlib__pvlib-python-1854,R4,bounded_r4_window_30,bounded_r4_window_30_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,369518,5196
+window_30,4,pydicom__pydicom-1139,R4,bounded_r4_window_30,bounded_r4_window_30_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,17,20,301868,2520
+window_30,4,pydicom__pydicom-1256,R4,bounded_r4_window_30,bounded_r4_window_30_pydicom_pydicom-1256,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),24,25,382349,3765
+window_30,4,pydicom__pydicom-1413,R4,bounded_r4_window_30,bounded_r4_window_30_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted (exit_cost),25,25,417529,6688
+window_30,4,pydicom__pydicom-1694,R4,bounded_r4_window_30,bounded_r4_window_30_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,396798,3983
+window_30,4,pydicom__pydicom-901,R4,bounded_r4_window_30,bounded_r4_window_30_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),21,25,379265,4056
+window_30,4,pylint-dev__astroid-1196,R4,bounded_r4_window_30,bounded_r4_window_30_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,51222,1360
+window_30,4,pylint-dev__astroid-1268,R4,bounded_r4_window_30,bounded_r4_window_30_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,20,303434,2435
+window_30,4,pylint-dev__astroid-1333,R4,bounded_r4_window_30,bounded_r4_window_30_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,12,16,265371,9135
+window_30,4,pylint-dev__astroid-1866,R4,bounded_r4_window_30,bounded_r4_window_30_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,16,19,278124,2230
+window_30,4,pylint-dev__astroid-1978,R4,bounded_r4_window_30,bounded_r4_window_30_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),21,25,406221,3449
+window_30,4,pyvista__pyvista-4315,R4,bounded_r4_window_30,bounded_r4_window_30_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+window_30,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_window_30,bounded_r4_window_30_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,428765,3124
+window_30,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_window_30,bounded_r4_window_30_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),22,25,375206,4535
+window_30,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_window_30,bounded_r4_window_30_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,399788,4446
+window_30,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_window_30,bounded_r4_window_30_sqlfluff_sqlfluff-1763,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,443216,5004
+window_30,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_window_30,bounded_r4_window_30_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49838,607
+full_file,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_full_file,bounded_r4_full_file_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,24,749328,3450
+full_file,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_full_file,bounded_r4_full_file_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,20,771188,2997
+full_file,4,pvlib__pvlib-python-1072,R4,bounded_r4_full_file,bounded_r4_full_file_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,21,480724,3223
+full_file,4,pvlib__pvlib-python-1154,R4,bounded_r4_full_file,bounded_r4_full_file_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,25,1186078,6000
+full_file,4,pvlib__pvlib-python-1606,R4,bounded_r4_full_file,bounded_r4_full_file_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,498492,4196
+full_file,4,pvlib__pvlib-python-1707,R4,bounded_r4_full_file,bounded_r4_full_file_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,16,18,485373,4913
+full_file,4,pvlib__pvlib-python-1854,R4,bounded_r4_full_file,bounded_r4_full_file_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,22,1260105,2700
+full_file,4,pydicom__pydicom-1139,R4,bounded_r4_full_file,bounded_r4_full_file_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted,19,21,502855,2456
+full_file,4,pydicom__pydicom-1256,R4,bounded_r4_full_file,bounded_r4_full_file_pydicom_pydicom-1256,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,508622,3673
+full_file,4,pydicom__pydicom-1413,R4,bounded_r4_full_file,bounded_r4_full_file_pydicom_pydicom-1413,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,713882,4199
+full_file,4,pydicom__pydicom-1694,R4,bounded_r4_full_file,bounded_r4_full_file_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),25,25,854705,3950
+full_file,4,pydicom__pydicom-901,R4,bounded_r4_full_file,bounded_r4_full_file_pydicom_pydicom-901,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,49878,831
+full_file,4,pylint-dev__astroid-1196,R4,bounded_r4_full_file,bounded_r4_full_file_pylint-dev_astroid-1196,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,2016409,5221
+full_file,4,pylint-dev__astroid-1268,R4,bounded_r4_full_file,bounded_r4_full_file_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,21,440156,2753
+full_file,4,pylint-dev__astroid-1333,R4,bounded_r4_full_file,bounded_r4_full_file_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,23,25,400254,4006
+full_file,4,pylint-dev__astroid-1866,R4,bounded_r4_full_file,bounded_r4_full_file_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,16,20,435554,3524
+full_file,4,pylint-dev__astroid-1978,R4,bounded_r4_full_file,bounded_r4_full_file_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),21,25,495292,6680
+full_file,4,pyvista__pyvista-4315,R4,bounded_r4_full_file,bounded_r4_full_file_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_file,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_full_file,bounded_r4_full_file_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,2,6,79456,1378
+full_file,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_full_file,bounded_r4_full_file_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,442109,7951
+full_file,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_full_file,bounded_r4_full_file_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,450563,8989
+full_file,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_full_file,bounded_r4_full_file_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,513703,5753
+full_file,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_full_file,bounded_r4_full_file_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,23,25,377456,3244
+full_history,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_full_history,bounded_r4_full_history_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,submitted,3,5,72110,5308
+full_history,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_full_history,bounded_r4_full_history_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,462355,3250
+full_history,4,pvlib__pvlib-python-1072,R4,bounded_r4_full_history,bounded_r4_full_history_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,19,355252,2605
+full_history,4,pvlib__pvlib-python-1154,R4,bounded_r4_full_history,bounded_r4_full_history_pvlib_pvlib-python-1154,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,486315,9028
+full_history,4,pvlib__pvlib-python-1606,R4,bounded_r4_full_history,bounded_r4_full_history_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,25,532474,6026
+full_history,4,pvlib__pvlib-python-1707,R4,bounded_r4_full_history,bounded_r4_full_history_pvlib_pvlib-python-1707,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,553280,6263
+full_history,4,pvlib__pvlib-python-1854,R4,bounded_r4_full_history,bounded_r4_full_history_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,18,22,533182,3326
+full_history,4,pydicom__pydicom-1139,R4,bounded_r4_full_history,bounded_r4_full_history_pydicom_pydicom-1139,EVALUATOR_SCORECARD,RESOLVED_PARTIAL,False,True,,submitted (exit_cost),25,25,465594,3017
+full_history,4,pydicom__pydicom-1256,R4,bounded_r4_full_history,bounded_r4_full_history_pydicom_pydicom-1256,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,645769,6148
+full_history,4,pydicom__pydicom-1413,R4,bounded_r4_full_history,bounded_r4_full_history_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_format),11,17,293434,3378
+full_history,4,pydicom__pydicom-1694,R4,bounded_r4_full_history,bounded_r4_full_history_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,613188,3919
+full_history,4,pydicom__pydicom-901,R4,bounded_r4_full_history,bounded_r4_full_history_pydicom_pydicom-901,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,336227,3384
+full_history,4,pylint-dev__astroid-1196,R4,bounded_r4_full_history,bounded_r4_full_history_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,405740,5108
+full_history,4,pylint-dev__astroid-1268,R4,bounded_r4_full_history,bounded_r4_full_history_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,13,15,217200,1789
+full_history,4,pylint-dev__astroid-1333,R4,bounded_r4_full_history,bounded_r4_full_history_pylint-dev_astroid-1333,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,MODEL_RESPONSE_NO_PREDICTION_NO_RETRY,,,25,432427,4729
+full_history,4,pylint-dev__astroid-1866,R4,bounded_r4_full_history,bounded_r4_full_history_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,19,22,313943,3061
+full_history,4,pylint-dev__astroid-1978,R4,bounded_r4_full_history,bounded_r4_full_history_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,18,20,252320,4644
+full_history,4,pyvista__pyvista-4315,R4,bounded_r4_full_history,bounded_r4_full_history_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+full_history,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_full_history,bounded_r4_full_history_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,22,24,453847,2704
+full_history,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_full_history,bounded_r4_full_history_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,43399,541
+full_history,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_full_history,bounded_r4_full_history_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,487082,2919
+full_history,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_full_history,bounded_r4_full_history_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,534824,5138
+full_history,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_full_history,bounded_r4_full_history_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,23,25,482969,3323
+no_demonstration,4,marshmallow-code__marshmallow-1343,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_marshmallow-code_marshmallow-1343,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,19,22,287348,3497
+no_demonstration,4,marshmallow-code__marshmallow-1359,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_marshmallow-code_marshmallow-1359,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,20,24,316404,4335
+no_demonstration,4,pvlib__pvlib-python-1072,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pvlib_pvlib-python-1072,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,22,25,356618,7713
+no_demonstration,4,pvlib__pvlib-python-1154,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pvlib_pvlib-python-1154,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,17,20,219288,4171
+no_demonstration,4,pvlib__pvlib-python-1606,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pvlib_pvlib-python-1606,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,13,15,204271,3131
+no_demonstration,4,pvlib__pvlib-python-1707,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pvlib_pvlib-python-1707,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),21,25,299122,5777
+no_demonstration,4,pvlib__pvlib-python-1854,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pvlib_pvlib-python-1854,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted (exit_cost),22,25,317830,3309
+no_demonstration,4,pydicom__pydicom-1139,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pydicom_pydicom-1139,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,30308,778
+no_demonstration,4,pydicom__pydicom-1256,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pydicom_pydicom-1256,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,31007,911
+no_demonstration,4,pydicom__pydicom-1413,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pydicom_pydicom-1413,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,338159,5386
+no_demonstration,4,pydicom__pydicom-1694,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pydicom_pydicom-1694,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),20,25,276375,4841
+no_demonstration,4,pydicom__pydicom-901,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pydicom_pydicom-901,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),22,25,261912,4665
+no_demonstration,4,pylint-dev__astroid-1196,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pylint-dev_astroid-1196,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),25,25,339814,7451
+no_demonstration,4,pylint-dev__astroid-1268,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pylint-dev_astroid-1268,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,14,16,189609,1961
+no_demonstration,4,pylint-dev__astroid-1333,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pylint-dev_astroid-1333,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),24,25,292559,5544
+no_demonstration,4,pylint-dev__astroid-1866,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pylint-dev_astroid-1866,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted,15,18,195619,2668
+no_demonstration,4,pylint-dev__astroid-1978,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pylint-dev_astroid-1978,EVALUATOR_SCORECARD,PATCH_APPLY_FAILED,False,True,,submitted (exit_cost),20,25,263342,7575
+no_demonstration,4,pyvista__pyvista-4315,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_pyvista_pyvista-4315_attempt_2,PROTOCOL_TERMINAL,NOT_GENERATED,False,False,ZERO_MODEL_RESPONSE_RETRY_EXHAUSTED_NO_RETRY,,,0,0,0
+no_demonstration,4,sqlfluff__sqlfluff-1517,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_sqlfluff_sqlfluff-1517,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted,18,19,305476,3253
+no_demonstration,4,sqlfluff__sqlfluff-1625,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_sqlfluff_sqlfluff-1625,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_format,1,4,30309,575
+no_demonstration,4,sqlfluff__sqlfluff-1733,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_sqlfluff_sqlfluff-1733,EVALUATOR_SCORECARD,NOT_GENERATED,False,True,,exit_cost,23,25,338591,4230
+no_demonstration,4,sqlfluff__sqlfluff-1763,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_sqlfluff_sqlfluff-1763,EVALUATOR_SCORECARD,RESOLVED_NO,False,True,,submitted (exit_cost),23,25,338501,4339
+no_demonstration,4,sqlfluff__sqlfluff-2419,R4,bounded_r4_no_demonstration,bounded_r4_no_demonstration_sqlfluff_sqlfluff-2419,EVALUATOR_SCORECARD,RESOLVED_FULL,True,True,,submitted,21,24,226345,4331

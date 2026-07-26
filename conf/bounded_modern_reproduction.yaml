@@ -1,6 +1,6 @@
 schema_version: 1
-as_of: "2026-07-17"
-status: RELATIVE_BUDGET_AUTHORIZED_PRICE_UNVERIFIED
+as_of: "2026-07-26"
+status: COMPLETE_BOUNDED_MODERN_REPRODUCTION_PRICE_UNVERIFIED
 scope: budget_bounded_modern_reproduction
 completion_marker: BOUNDED_MODERN_REPRODUCTION_COMPLETE
 
@@ -134,6 +134,22 @@ completion_contract:
   clean_git_commit_required: true
   completion_independent_of_effect_direction_or_significance: true
   completion_flag_initial: false
+  completion_flag_final: true
+
+completion:
+  marker: BOUNDED_MODERN_REPRODUCTION_COMPLETE
+  completed_at: "2026-07-26"
+  episode_cells_terminal: 828
+  credited_baseline_cells: 20
+  new_episode_cells_terminal: 808
+  evaluator_scorecard_cells: 717
+  protocol_terminal_cells: 111
+  paired_comparisons: 8
+  cluster_bootstrap_resamples: 10000
+  conservative_usage_multiple_C0: 44.3437810115324
+  bounded_modern_reproduction_complete: true
+  exact_model_rerun_complete: false
+  strict_full_paper_reproduction_complete: false
 
 stop_rules:
   - Do not add a fifth repetition, new model, new prompt, new configuration, or Lite test run after R4.

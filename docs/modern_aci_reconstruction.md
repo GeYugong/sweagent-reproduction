@@ -1,5 +1,7 @@
 # 现代模型 ACI 单因素消融重建与配对实验预注册
 
+> 后续状态（2026-07-26）：本文件记录的 dev20/160 条清单是执行前的准备工件。预算获批后，正式终点扩展为九配置 × dev23 × 四重复，并已完成828/828个 canonical 终态。最终统计见 `docs/bounded_modern_reproduction_report.md`；`modern_replication_complete=true`，但 `exact_model_rerun_complete=false`。
+
 ## 1. 状态与证据边界
 
 本阶段完成论文八个 ACI 单因素消融的现代模型可执行准备，未产生模型 API 调用。冻结状态为：

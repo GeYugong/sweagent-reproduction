@@ -129,3 +129,25 @@ R1 的九个批次已执行完毕；其后续阶段此前没有对应的清单�
 总控重启不会产生隐式重采样：批处理运行器先检查 evaluator scorecard、模型响应后终态清单和零响应授权重试清单，再决定是否启动实例。已有任意持久化模型响应而缺 prediction 的条目保持不可重跑；零模型响应仍仅有一个保留的 `_attempt_2`。因此，批次级恢复只覆盖主机/脚本中断，不改变冻结的实例级重试规则。
 
 预算脚本改为在 R2、R3、R4 检查点累计读取从 R1 至当前轮的全部 trajectory usage，而非只读取当前轮。这样 50 × `C0` 暂停线和 80 × `C0` 硬停线始终针对实验累计消耗生效。R1 完成后的累计账本为 174 条轨迹、保守使用量 9.7902 × `C0`，状态为 `WITHIN_RELATIVE_BUDGET`。
+
+## R4 / 最终停止点与分析冻结
+
+- 完成日期：2026-07-26
+- 调度终态：`completed_stage=R4`
+- 预注册单元：828/828
+- 新增单元：808/808
+- 原始 evaluator scorecard：717（既有基线20，新增697）
+- 协议终态：111
+- 不可重试清单与 evaluator 重叠：6（canonical 分析以 evaluator 优先）
+- 轨迹预算账本：697 条 trajectory，39.8713 × `C0`
+- 含保留日志恢复 usage 的最终保守值：44.3438 × `C0`
+
+R4 最后一个批次为 `bounded_r4_no_demonstration`，最后一个已评分单元为 `sqlfluff__sqlfluff-2419`。总控在完成 evaluator 后运行累计预算评估并输出 `completed_stage=R4`，随后正常退出。没有启动第五轮、额外模型、prompt 变体、配置或 Lite test。
+
+最终分析把四个 plan 的 828 个计划键作为唯一分母。20 个 default-ACI dev20 基线从冻结分析清单计入 repetition 1；697 个新增单元直接读取原始 scorecard；其余111个按不可重试协议进入未解决分母。117条不可重试清单记录中有6条后来保留了 evaluator scorecard，因此只按 scorecard 计一次，避免重复失败。
+
+每个配置固定92个单元。默认 ACI 为34/92；八个变体的解决数依次为35、31、34、28、34、29、27、33。八项 exact McNemar 经 Holm 校正后均未达到0.05显著性；完成判定不依赖效应方向或显著性。按实例聚类的10,000次 bootstrap 使用冻结 seed 42。
+
+原始 trajectory、prediction、scorecard、配置和协议终态日志的 SHA-256 写入 `data/manifests/bounded_modern_artifact_index.json`；828条 canonical 终态写入 `data/manifests/bounded_modern_terminal_scorecards.json`。统计、失败分解和资源账本写入 `data/manifests/bounded_modern_final_analysis.json`，完整报告为 `docs/bounded_modern_reproduction_report.md`。
+
+最终停止标志为 `BOUNDED_MODERN_REPRODUCTION_COMPLETE`。该标志确认预算约束现代复现完成，但不改变论文原模型与私有工件边界：`exact_model_rerun_complete=false`，`strict_full_paper_reproduction_complete=false`。

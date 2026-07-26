@@ -282,9 +282,9 @@ A01–A10 的全部公开实例级输入已由单一冻结脚本重放，得到 
 
 在 exact 结果之外建立独立命名空间。优先完成论文八个单因素消融的 dev20 配对实验，再经预注册选择是否扩大到 Lite。现代实验不得改变论文严格重跑的完成状态。
 
-当前状态（2026-07-17）：配置与运行清单准备完成，付费执行未开始。八项配置均满足声明的单因素结构 diff，冻结运行时解析与行为测试通过；160 条配对记录、调用上限、token 下界、McNemar/Holm/paired-bootstrap 方案均已冻结。状态为 `READY_BLOCKED_PRICE_AND_BUDGET`，`paired_runs=0/160`，`modern_replication_complete=false`。
+最终状态（2026-07-26）：八项配置的单因素结构 diff、冻结运行时解析与行为测试保持通过；九配置 × 全部23个 dev 实例 ×四重复共828个 canonical 终态已经完成。20个 default dev20 基线计入 repetition 1，新增808个单元由697个 evaluator 结果和111个协议终态构成。双侧 exact McNemar、Holm、10,000次 instance-cluster bootstrap、成本台账和原始工件哈希均已生成。
 
-预算约束终点进一步冻结为九配置 × 全部 23 个 dev 实例 × 4 repetitions，共 828 个实验单元。现有 default dev20 计入其中，需新增 808 个 episode，按现有使用量预计为 40.4 倍当前成本；正常剩余预算为 50 倍，80 倍为绝对硬停线。R4 后完成 evaluator、McNemar/Holm、instance-cluster bootstrap、成本台账、哈希审计、报告和 Git 提交，即写入 `BOUNDED_MODERN_REPRODUCTION_COMPLETE` 并停止，不增加第五轮或 300 条 Lite test。完整规则见 `docs/bounded_reproduction_completion_plan.md`。
+最终保守资源使用量为44.3438 × `C0`，低于50倍常规预算线和80倍绝对硬停线。实验已写入 `BOUNDED_MODERN_REPRODUCTION_COMPLETE` 并停止，没有增加第五轮或300条 Lite test。完整结果见 `docs/bounded_modern_reproduction_report.md`。该现代完成状态不改变论文原模型 exact/strict 重跑仍未完成的边界。
 
 ### P9：最终审计与交付
 
