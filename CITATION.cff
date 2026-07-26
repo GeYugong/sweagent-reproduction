@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the repository and the original SWE-agent paper."
+title: "SWE-agent Public-Artifact Audit and Bounded Modern-Model ACI Reproduction"
+type: software
+authors:
+  - family-names: "Ge"
+    given-names: "Yugong"
+repository-code: "https://github.com/GeYugong/sweagent-reproduction"
+url: "https://github.com/GeYugong/sweagent-reproduction"
+date-released: 2026-07-26
+keywords:
+  - "SWE-agent"
+  - "SWE-bench"
+  - "agent-computer interface"
+  - "software engineering agents"
+  - "reproducibility"
