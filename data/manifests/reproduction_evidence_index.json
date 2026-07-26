@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-07-26T08:25:15.381903+00:00",
+  "generated_at_utc": "2026-07-26T08:34:56.323475+00:00",
   "status": "COMPLETE_COMMITTED_EVIDENCE_INDEX",
   "scope": "Committed SWE-agent reproduction evidence",
   "repository": {
-    "indexed_revision": "bfc406ef264c7afbbb0cbd092665fa0817c5589a",
+    "indexed_revision": "e3a8f6b07a3cbd2800f8551d4201c31836ea1a2b",
     "tracked_worktree_clean_before_index_write": true,
     "tracked_status_before_index_write": [],
     "self_excluded_from_index": true,
@@ -20,15 +20,15 @@
   "runtime": {
     "python": "3.11.4",
     "platform": "Windows-10-10.0.26200-SP0",
-    "pid": 77164,
+    "pid": 76092,
     "model_api_calls": 0,
     "gpu_used": false,
     "server_used": false,
     "disk_total_bytes": 699697983488,
-    "disk_free_bytes": 72318210048
+    "disk_free_bytes": 72085532672
   },
   "summary": {
-    "tracked_file_count": 220,
+    "tracked_file_count": 223,
     "submodule_count": 4,
     "category_counts": {
       "configuration": 20,
@@ -38,7 +38,7 @@
       "paper": 3,
       "patch": 1,
       "rendered_artifact": 7,
-      "repository_root": 12,
+      "repository_root": 15,
       "script": 41,
       "submodule": 4
     },
@@ -248,19 +248,43 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "f20b1d6cac5c60d6ed5692e91a4dee4120ae0aeb",
+      "git_object_id": "204b17cb242725aa019f12fa3f244d1a718d1056",
       "path": "CITATION.cff",
       "category": "repository_root",
-      "bytes": 556,
-      "working_tree_sha256": "6614110eda6b7c9cf2b9ddf7ff24bb7f8c5e9ece01cc5e083ad8b0b7a9bfde60"
+      "bytes": 569,
+      "working_tree_sha256": "b8b49eb56b50f895118835d72a8141d1cf0692ac39a09845fe10dbaf934b95cc"
     },
     {
       "mode": "100644",
-      "git_object_id": "5ed4ad0a77f51b68a247861bc6c3428fb47987e5",
+      "git_object_id": "1b32f66f9ae6b701951443ef0d50e5538b34221d",
+      "path": "LICENSE",
+      "category": "repository_root",
+      "bytes": 1066,
+      "working_tree_sha256": "557a12419bf690b055977668db392d54d3a59ecda0869762a1d7cd65ad6de897"
+    },
+    {
+      "mode": "100644",
+      "git_object_id": "a71f8051c15f406ac5f4db196cb9a2980a30edb8",
+      "path": "LICENSE-DOCS",
+      "category": "repository_root",
+      "bytes": 986,
+      "working_tree_sha256": "66aef7e5d4e4fbf307da172162eeebc5e1330087841b45969e7d29b9d8eb7601"
+    },
+    {
+      "mode": "100644",
+      "git_object_id": "4ad5f4b1775793206e12af2c9fab8eec3029804d",
       "path": "README.md",
       "category": "repository_root",
-      "bytes": 8730,
-      "working_tree_sha256": "62cde9089a668843db84f616e0a0324550547ba67885f606d0ab3f999645a2c0"
+      "bytes": 8809,
+      "working_tree_sha256": "f6d62844cd9dbcb020a0d352297d5b994fbc20d788acb053953051a5bb5d35c3"
+    },
+    {
+      "mode": "100644",
+      "git_object_id": "57ace733fbe52fda46084c2a42dc66074da62c06",
+      "path": "THIRD_PARTY_NOTICES.md",
+      "category": "repository_root",
+      "bytes": 2183,
+      "working_tree_sha256": "fd2139eaded0bf33e50b68ad47589875070dd9331b3a3b67cbe5c08d22be89be"
     },
     {
       "mode": "100644",
@@ -1224,11 +1248,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "55ec9416f0ee0d83ef9215dc261f8213ce7660c1",
+      "git_object_id": "a79ed0c733c7d8d18c05bd669275be513866db2c",
       "path": "data/manifests/reproduction_evidence_index.json",
       "category": "data",
-      "bytes": 80412,
-      "working_tree_sha256": "20c02355d5b3b401f65b0885e6c83651da9dff8912798b25c60b9ceaa53758a7"
+      "bytes": 81026,
+      "working_tree_sha256": "8b5a706e236fc7bacf07c1b2aa2e11496804a2c289c03bea73398e899c50436f"
     },
     {
       "mode": "100644",
@@ -1352,11 +1376,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "a623adcdf92fdec02ba2d96c8ad24720d1530c5b",
+      "git_object_id": "c73f0bcb713cb26b22ffca5e70b2ec1105586c0b",
       "path": "docs/external_verification_guide.md",
       "category": "documentation",
-      "bytes": 3939,
-      "working_tree_sha256": "0cd0e8ca9a1fcd9731277c5eb74161eb02788db904ecb17af23d71b5bb2873c0"
+      "bytes": 3929,
+      "working_tree_sha256": "c288b134b8e9479460a78e1ea84e92f0011a1a86d43d0aa9f8d910ecf620d74e"
     },
     {
       "mode": "100644",
@@ -1985,6 +2009,14 @@
   ],
   "recent_commits": [
     {
+      "commit": "e3a8f6b07a3cbd2800f8551d4201c31836ea1a2b",
+      "subject": "docs(license): define repository licensing"
+    },
+    {
+      "commit": "cb65f0d277fae4fc41b7f46200c29e12266fd686",
+      "subject": "chore(reproduction): refresh public evidence index"
+    },
+    {
       "commit": "bfc406ef264c7afbbb0cbd092665fa0817c5589a",
       "subject": "docs(readme): polish public reproduction overview"
     },
@@ -2055,14 +2087,6 @@
     {
       "commit": "cf03d8bb34ddd0a370a2f5796fc613d70d25f456",
       "subject": "docs(experiments): record zero-response retry"
-    },
-    {
-      "commit": "a48d3f7d25c94dc189b7bb210fd0179f4d037aa2",
-      "subject": "docs(plan): update R1 execution status"
-    },
-    {
-      "commit": "1cce7283c8f7169381eb8310200aad615309f1fa",
-      "subject": "docs(experiments): record R1 default checkpoint"
     }
   ]
 }
