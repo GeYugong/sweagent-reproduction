@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-07-26T07:57:00.166588+00:00",
+  "generated_at_utc": "2026-07-26T08:15:35.495833+00:00",
   "status": "COMPLETE_COMMITTED_EVIDENCE_INDEX",
   "scope": "Committed SWE-agent reproduction evidence",
   "repository": {
-    "indexed_revision": "5acf20d8dddb9fd1a012fde6c9d990a037aef664",
+    "indexed_revision": "e0f7986aa8c57b4e93079ea3230acbb640b5eb68",
     "tracked_worktree_clean_before_index_write": true,
     "tracked_status_before_index_write": [],
     "self_excluded_from_index": true,
@@ -20,12 +20,12 @@
   "runtime": {
     "python": "3.11.4",
     "platform": "Windows-10-10.0.26200-SP0",
-    "pid": 77124,
+    "pid": 68836,
     "model_api_calls": 0,
     "gpu_used": false,
     "server_used": false,
     "disk_total_bytes": 699697983488,
-    "disk_free_bytes": 72515690496
+    "disk_free_bytes": 72316301312
   },
   "summary": {
     "tracked_file_count": 218,
@@ -126,11 +126,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "8e6984efeff4e381cf85fdadbe06ae1837dd64d1",
+      "git_object_id": "c576a97d2545f9f9203125ca5ddbccd656187adb",
       "path": "data/manifests/full_reproduction_coverage.json",
       "category": "data",
-      "bytes": 60898,
-      "working_tree_sha256": "94a4b982d0d1193790a6219c947f8920ad20e6cb1f8aa45fa77010d72bb41403"
+      "bytes": 58942,
+      "working_tree_sha256": "ad9f950fd88da70cc4a210592a021c72d0825aa739e242c6c1c172a61662bde1"
     },
     {
       "mode": "100644",
@@ -158,35 +158,35 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "e28cebcc59f964a4660ec565a32e71f27df206f3",
+      "git_object_id": "2f38981e426033c2f55a428c0a7da690fa4a4794",
       "path": "data/manifests/modern_dev20_baseline_analysis.json",
       "category": "data",
-      "bytes": 48640,
-      "working_tree_sha256": "2f23814152cee43f7d1cdf578b6a17f8cd214b7208d88ffa37f6ce2d8a260623"
+      "bytes": 47365,
+      "working_tree_sha256": "ce0949949cf6933fb10bb47c6cd90bf042aef2da6b732a168a460829f6bbed84"
     },
     {
       "mode": "100644",
-      "git_object_id": "dae1170c9d1ea84f82bc3d366c3a396f66129d0c",
+      "git_object_id": "a6d26461014056bba9b52323cb457f42e9188ff8",
       "path": "data/manifests/bounded_modern_final_analysis.json",
       "category": "data",
-      "bytes": 17696,
-      "working_tree_sha256": "b5527b850817e0f7c9265f36aa9013e2fd4c43dc65abb09d24947e2c141d7547"
+      "bytes": 17139,
+      "working_tree_sha256": "0acea3d2057935e4be2a5d015b9f97743222f71c128125299be4016dfb86a106"
     },
     {
       "mode": "100644",
-      "git_object_id": "60ced9cbf16d02ca8352b6866c4583e95aa1826d",
+      "git_object_id": "77799197a0fc2c55449374082a5b6ad79c7a2575",
       "path": "data/manifests/bounded_modern_artifact_index.json",
       "category": "data",
-      "bytes": 1516921,
-      "working_tree_sha256": "6d1fb54c2e3ef8e9816d167ff4292bb956119e4c79c4b1ff8c9cd4b493bb211e"
+      "bytes": 1483216,
+      "working_tree_sha256": "f65879d8d343d087d6828f11e827077fc90ad82786de04a0a8ace6c9f07c5649"
     },
     {
       "mode": "100644",
       "git_object_id": "bad781a1d7b61ae11326a42ce5419335979028c6",
       "path": "data/manifests/bounded_modern_cost_failure_ledger.json",
       "category": "data",
-      "bytes": 2489,
-      "working_tree_sha256": "0961fffe530df4cbe891b056e0266a2cea30c38624a4ba089055932b6342abfd"
+      "bytes": 2397,
+      "working_tree_sha256": "6889424db09e4c85563f12d86cce3c02f48ea8316ef801b48840927737f974cc"
     },
     {
       "mode": "100644",
@@ -201,8 +201,8 @@
       "git_object_id": "4a495c66ee97f8ec20ed14028fd43be809eddf9a",
       "path": "docs/bounded_modern_reproduction_report.md",
       "category": "documentation",
-      "bytes": 5695,
-      "working_tree_sha256": "5b7556d911534d012a00aaae3076dc88b9aa705b70f54fcaf17fbbbd8340f829"
+      "bytes": 5589,
+      "working_tree_sha256": "b3c6b91db98417634fc238021697c444f166b5b5ffe6cbaeb7a4e101cfb29bfa"
     },
     {
       "mode": "100644",
@@ -419,32 +419,32 @@
       "git_object_id": "d6fb3dd11cd7af797003456566e49efe1ad4321a",
       "path": "data/derived/bounded_modern_cell_results.csv",
       "category": "data",
-      "bytes": 164130,
-      "working_tree_sha256": "f315f485d0242c4085ca8e4564aea6e9a815e910abe4c07001bfb9c6a0649386"
+      "bytes": 163301,
+      "working_tree_sha256": "97ab1836e9c8f18616c74eb33e082bf52a34e3d1adaad40439a185efa833e431"
     },
     {
       "mode": "100644",
       "git_object_id": "3356eef83505370a132bd16f7851f1a5237cbc1a",
       "path": "data/derived/bounded_modern_configuration_summary.csv",
       "category": "data",
-      "bytes": 1886,
-      "working_tree_sha256": "a81696fa69eae802175ef93977e5c3a6808e329ec498c11d519c35a47fbc650f"
+      "bytes": 1876,
+      "working_tree_sha256": "e4cb706837a3993556ca9b78f5f504259003ab6b37bed16611bc0e7c13be424e"
     },
     {
       "mode": "100644",
       "git_object_id": "5f664630a66580478dc9f7a48a3a27e5859f60bb",
       "path": "data/derived/bounded_modern_failure_summary.csv",
       "category": "data",
-      "bytes": 366,
-      "working_tree_sha256": "b9bce7172ee8edae998a3af643e0bf94cabce14b593ce2f029d7f5511ac0018f"
+      "bytes": 355,
+      "working_tree_sha256": "f72e2f779f458ae823642bf0672d91f32d5820dfa1dec6a161f994474c487a06"
     },
     {
       "mode": "100644",
       "git_object_id": "68af71c95da4079b24bded51569427ad24502403",
       "path": "data/derived/bounded_modern_pairwise_comparisons.csv",
       "category": "data",
-      "bytes": 1483,
-      "working_tree_sha256": "f349945a7e93fce878fb40472bd30e29e3665a48b8070e03a715d456959c0a19"
+      "bytes": 1474,
+      "working_tree_sha256": "add1252602dac8e805ae65038ab2e0a43fed0be7f7cbe309e64904b7bc4336d6"
     },
     {
       "mode": "100644",
@@ -704,27 +704,27 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "60ced9cbf16d02ca8352b6866c4583e95aa1826d",
+      "git_object_id": "77799197a0fc2c55449374082a5b6ad79c7a2575",
       "path": "data/manifests/bounded_modern_artifact_index.json",
       "category": "data",
-      "bytes": 1516921,
-      "working_tree_sha256": "6d1fb54c2e3ef8e9816d167ff4292bb956119e4c79c4b1ff8c9cd4b493bb211e"
+      "bytes": 1483216,
+      "working_tree_sha256": "f65879d8d343d087d6828f11e827077fc90ad82786de04a0a8ace6c9f07c5649"
     },
     {
       "mode": "100644",
       "git_object_id": "bad781a1d7b61ae11326a42ce5419335979028c6",
       "path": "data/manifests/bounded_modern_cost_failure_ledger.json",
       "category": "data",
-      "bytes": 2489,
-      "working_tree_sha256": "0961fffe530df4cbe891b056e0266a2cea30c38624a4ba089055932b6342abfd"
+      "bytes": 2397,
+      "working_tree_sha256": "6889424db09e4c85563f12d86cce3c02f48ea8316ef801b48840927737f974cc"
     },
     {
       "mode": "100644",
-      "git_object_id": "dae1170c9d1ea84f82bc3d366c3a396f66129d0c",
+      "git_object_id": "a6d26461014056bba9b52323cb457f42e9188ff8",
       "path": "data/manifests/bounded_modern_final_analysis.json",
       "category": "data",
-      "bytes": 17696,
-      "working_tree_sha256": "b5527b850817e0f7c9265f36aa9013e2fd4c43dc65abb09d24947e2c141d7547"
+      "bytes": 17139,
+      "working_tree_sha256": "0acea3d2057935e4be2a5d015b9f97743222f71c128125299be4016dfb86a106"
     },
     {
       "mode": "100644",
@@ -763,8 +763,8 @@
       "git_object_id": "b2157ff0eaf824f5165e60f5568f6dcc7651d1e5",
       "path": "data/manifests/bounded_modern_terminal_scorecards.json",
       "category": "data",
-      "bytes": 509055,
-      "working_tree_sha256": "1782eb9a79cfa2e1ca95ca62a66d85cb5a409fb74d43f1966483d8628e911f69"
+      "bytes": 494143,
+      "working_tree_sha256": "1228ac45c7e48e2d0e026b3e4ba8ec0434416cea6dbe2de68b1ed70a3ea8ef20"
     },
     {
       "mode": "100644",
@@ -1056,11 +1056,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "8e6984efeff4e381cf85fdadbe06ae1837dd64d1",
+      "git_object_id": "c576a97d2545f9f9203125ca5ddbccd656187adb",
       "path": "data/manifests/full_reproduction_coverage.json",
       "category": "data",
-      "bytes": 60898,
-      "working_tree_sha256": "94a4b982d0d1193790a6219c947f8920ad20e6cb1f8aa45fa77010d72bb41403"
+      "bytes": 58942,
+      "working_tree_sha256": "ad9f950fd88da70cc4a210592a021c72d0825aa739e242c6c1c172a61662bde1"
     },
     {
       "mode": "100644",
@@ -1088,11 +1088,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "e28cebcc59f964a4660ec565a32e71f27df206f3",
+      "git_object_id": "2f38981e426033c2f55a428c0a7da690fa4a4794",
       "path": "data/manifests/modern_dev20_baseline_analysis.json",
       "category": "data",
-      "bytes": 48640,
-      "working_tree_sha256": "2f23814152cee43f7d1cdf578b6a17f8cd214b7208d88ffa37f6ce2d8a260623"
+      "bytes": 47365,
+      "working_tree_sha256": "ce0949949cf6933fb10bb47c6cd90bf042aef2da6b732a168a460829f6bbed84"
     },
     {
       "mode": "100644",
@@ -1216,11 +1216,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "b162bd0c081ba8c4350fefbf24159ea2c6ceffe2",
+      "git_object_id": "8b9929d9350146f84e0d93ebc00555c79d616e1a",
       "path": "data/manifests/reproduction_evidence_index.json",
       "category": "data",
-      "bytes": 56400,
-      "working_tree_sha256": "25dc7e5b9140a74c4ad8b11e81ff45b8162f003e3d7840e736b203d35050be71"
+      "bytes": 78367,
+      "working_tree_sha256": "3fdf348dae658076af218c6e48f6e56d8b4771425971ef7857059831c7842c76"
     },
     {
       "mode": "100644",
@@ -1291,8 +1291,8 @@
       "git_object_id": "4a495c66ee97f8ec20ed14028fd43be809eddf9a",
       "path": "docs/bounded_modern_reproduction_report.md",
       "category": "documentation",
-      "bytes": 5695,
-      "working_tree_sha256": "5b7556d911534d012a00aaae3076dc88b9aa705b70f54fcaf17fbbbd8340f829"
+      "bytes": 5589,
+      "working_tree_sha256": "b3c6b91db98417634fc238021697c444f166b5b5ffe6cbaeb7a4e101cfb29bfa"
     },
     {
       "mode": "100644",
@@ -1379,8 +1379,8 @@
       "git_object_id": "fc1220ffaf001bcf02db794f121d6b5083d01a93",
       "path": "docs/modern_dev20_baseline_analysis.md",
       "category": "documentation",
-      "bytes": 3226,
-      "working_tree_sha256": "8e7397901b403343aae5f89f6618e11c7f1f8f49853c1e7e985534bb8a7b1556"
+      "bytes": 3177,
+      "working_tree_sha256": "e9c33085dc4054b797982782e17508dabcfbefd6335ca7f936b93e66d5f95992"
     },
     {
       "mode": "100644",
@@ -1419,8 +1419,8 @@
       "git_object_id": "f30700560c1582c606bfb9e151d6fe2ac4c46770",
       "path": "docs/public_artifact_completion_audit.md",
       "category": "documentation",
-      "bytes": 3181,
-      "working_tree_sha256": "4cf6728080d621462549e04e752a4a9e65053f9755614a62f049d076064e5d3d"
+      "bytes": 3119,
+      "working_tree_sha256": "5301e11e1f1675ddcea735cd586e30603777f89450f05bd0da7202d69bc3e3f5"
     },
     {
       "mode": "100644",
@@ -1640,19 +1640,19 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "66059816f1287c1f84cd05744cbfca04add3df84",
+      "git_object_id": "c9749b42ebc815e9015e621220d56f8b4c299ba7",
       "path": "scripts/analyze_bounded_modern_reproduction.py",
       "category": "script",
-      "bytes": 41529,
-      "working_tree_sha256": "fc73913df970bec6dfb946672e73621340ba799b6837a79fc3a694c4b481c6a3"
+      "bytes": 41586,
+      "working_tree_sha256": "98267979ff3e8469579bfb6be7fb4a2345a8ac472c0a4c5456545eaa307882be"
     },
     {
       "mode": "100644",
-      "git_object_id": "afc3c1ea209ca8572b5d9eaff0d552d00525f6c8",
+      "git_object_id": "f5d1f3c35807d2df11a06fa1752f14d933ef7ad4",
       "path": "scripts/analyze_modern_dev20_baseline.py",
       "category": "script",
-      "bytes": 19107,
-      "working_tree_sha256": "f79b8b849395a12d2c213a6476077facd840cce1e628a0316748672bae92f666"
+      "bytes": 19174,
+      "working_tree_sha256": "8b03ab4a2b67951ca58d543058ceb3d23a7c3570480802d0c2c693c058f60ab8"
     },
     {
       "mode": "100644",
@@ -1664,11 +1664,11 @@
     },
     {
       "mode": "100644",
-      "git_object_id": "844c04faaa838131d32ab3448b572c686b3e19d0",
+      "git_object_id": "f3eb59c99fe9a95c9232753a69fadb8e530bf457",
       "path": "scripts/audit_full_reproduction_coverage.py",
       "category": "script",
-      "bytes": 16678,
-      "working_tree_sha256": "ef3d599937268cb5ef965071339883a75f2b33ef1104c15399337c5effa7c43a"
+      "bytes": 16722,
+      "working_tree_sha256": "e1251abb90bd9844d9df7f1ede7643b09446e5b97d80752b697c027e610e97c7"
     },
     {
       "mode": "100644",
@@ -1969,6 +1969,18 @@
   ],
   "recent_commits": [
     {
+      "commit": "e0f7986aa8c57b4e93079ea3230acbb640b5eb68",
+      "subject": "fix(validation): canonicalize generated line endings"
+    },
+    {
+      "commit": "fcb653c041a756e2c5b9df9155e83486b99c0440",
+      "subject": "feat(reproduction): finalize bounded modern study"
+    },
+    {
+      "commit": "199fb1e4e4ba8d56184eff600c044c56360682be",
+      "subject": "chore(reproduction): freeze final evidence index"
+    },
+    {
       "commit": "5acf20d8dddb9fd1a012fde6c9d990a037aef664",
       "subject": "feat(reproduction): finalize bounded modern study"
     },
@@ -2035,18 +2047,6 @@
     {
       "commit": "f509683bd1b0c31b24243302a8222bf217b76709",
       "subject": "fix(validation): accept authorized relative budget"
-    },
-    {
-      "commit": "63985d6a9f7d9e81ab3c11fd0036a98acd67aeb2",
-      "subject": "docs(experiments): freeze bounded modern replication plan"
-    },
-    {
-      "commit": "df9d4f7bb6156cb773db4a52af149f81649a65fe",
-      "subject": "chore(research): refresh reproduction evidence index"
-    },
-    {
-      "commit": "4c4848be8fe10b9124990436658263186635442b",
-      "subject": "feat(experiments): prepare modern ACI ablations"
     }
   ]
 }
