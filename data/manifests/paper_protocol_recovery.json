@@ -137,7 +137,7 @@
       "status": "PAPER_AGGREGATE_RECOVERED_RAW_PREDICTIONS_MISSING",
       "runs": 6,
       "derived": "data/derived/paper_pass_at_k.csv",
-      "figure": "output/pdf/pass_at_k_source_aggregate.pdf"
+      "figure": "artifacts/figures/pass_at_k_source_aggregate.pdf"
     },
     {
       "id": "failure_modes",
@@ -147,7 +147,7 @@
       "nonzero_categories": 8,
       "validation_instances": 15,
       "derived": "data/derived/paper_failure_mode_counts.csv",
-      "figure": "output/pdf/failure_modes_source_aggregate.pdf"
+      "figure": "artifacts/figures/failure_modes_source_aggregate.pdf"
     }
   ],
   "negative_findings": [

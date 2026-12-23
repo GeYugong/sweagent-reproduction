@@ -78,8 +78,8 @@ P1 的退出条件已经满足：每个目标要么具有官方来源，要么�
 - `data/derived/paper_hyperparameter_sweep.csv`：2 个模型、16 个设置；
 - `data/derived/paper_pass_at_k.csv`：六次单跑比例、均值、标准差与 pass@1..6；
 - `data/derived/paper_failure_mode_counts.csv`：9 类 schema、8 个非零类别与 248 个整数计数；
-- `output/pdf/pass_at_k_source_aggregate.pdf`；
-- `output/pdf/failure_modes_source_aggregate.pdf`。
+- `artifacts/figures/pass_at_k_source_aggregate.pdf`；
+- `artifacts/figures/failure_modes_source_aggregate.pdf`。
 
 失败模式向量图给出 39.9、12.1、23.4、12.9、2.0、2.4、4.8 和 2.4 八个比例。以论文明确的 248 为分母，唯一一致的整数计数分别为 99、30、58、32、5、6、12 和 6，总和为 248。附录定义第九类 Other，但图中八个非零切片已经覆盖全部 248 个实例，因此 Other 记为 0；该值是受总数约束的推断，不是逐实例标签复算。
 
@@ -110,7 +110,7 @@ Poppler 以 160 DPI 渲染后完成视觉检查。两张图均为单页 PDF，�
 - A04 的 turn 目标精确，但公开轨迹成本中位数与论文正文轻微漂移；
 - A08 的 26 条 GPT-4 Full 轨迹缺口会同步造成“至少一次失败 edit”计数少 26，论文给出的 113/286=31.5% 还存在独立算术错误，实际为 39.5%。
 
-因此，A03/A04/A08 的剩余差异属于 `PUBLIC_ARTIFACT_GAP_OR_PAPER_INCONSISTENCY`，不是仍可通过修改公开分析脚本消除的实现偏差。完整逐项证据与机器清单分别见 `docs/official_instance_analyses.md` 和 `data/manifests/official_instance_analyses.json`。
+因此，A03/A04/A08 的剩余差异属于 `PUBLIC_ARTIFACT_GAP_OR_PAPER_INCONSISTENCY`，不是仍可通过修改公开分析脚本消除的实现偏差。完整逐项证据与机器清单分别见 `docs/reports/official_instance_analyses.md` 和 `data/manifests/official_instance_analyses.json`。
 
 ## 6. 主运行 Prompt、ACI 与定性案例恢复
 
@@ -120,12 +120,12 @@ Poppler 以 160 DPI 渲染后完成视觉检查。两张图均为单页 PDF，�
 
 四个论文定性案例的 72 个 action 与公开轨迹逐字相等，四份 gold patch 与冻结 Lite 数据逐字相等，结果标签全部一致。SymPy 成本退出时存在环境自动提交而论文展示只写 `Exited` 的语义省略，Requests 最终 observation 也有排版扩展；两者不改变动作或判分。10 个命令实现、21 个 TeX/PDF 资产及 7 份界面 PDF 的渲染状态均已登记。
 
-完整审计见 `docs/official_qualitative_interface_audit.md`，机器清单为 `data/manifests/official_qualitative_interface.json`。精确重跑应使用清单冻结的实例到 system prompt 变体映射，不能把所有 episode 强制替换为单一版本。
+完整审计见 `docs/audits/official_qualitative_interface_audit.md`，机器清单为 `data/manifests/official_qualitative_interface.json`。精确重跑应使用清单冻结的实例到 system prompt 变体映射，不能把所有 episode 强制替换为单一版本。
 
 ## 7. 后续实验边界
 
 严格重跑仍被三个独立条件阻塞：论文模型不可用、部分官方精确实现缺失、批量预算和磁盘门槛未满足。现代 Claude 或当前 GPT 模型只能进入 `modern` 证据层；推导出的 no-search/no-edit 等配置必须标为 reconstructed，不能替代论文 exact 结果。
 
-历史 evaluator 聚合回放已经完成：固定 `SWE-bench@cfb20092`、Lite 数据 `81ad348` 和 Full 数据 `283547a` 后，八组官方报告的完整类别列表均与 `results.json` 相同。重放同时确认历史实现不对预测行去重，并定位到后续数据 revision 会使两组 Full 结果各多判两个 resolved。完整证据见 `docs/evaluator_replay.md` 与 `data/manifests/official_evaluator_replay.json`。
+历史 evaluator 聚合回放已经完成：固定 `SWE-bench@cfb20092`、Lite 数据 `81ad348` 和 Full 数据 `283547a` 后，八组官方报告的完整类别列表均与 `results.json` 相同。重放同时确认历史实现不对预测行去重，并定位到后续数据 revision 会使两组 Full 结果各多判两个 resolved。完整证据见 `docs/audits/evaluator_replay.md` 与 `data/manifests/official_evaluator_replay.json`。
 
 代表实例的容器级重新评测已完成两个核心分支：pytest 4.4 的官方 resolved 与 applied-unresolved prediction 均成功重建环境、应用两份补丁并执行测试，完整测试结果为 `2/2` 与历史日志相同。边界验证也已完成：未修改 gold patch、官方 patch-apply failure、空字符串、null 与重复预测行得到 `5/5` 精确状态匹配。首次 gold/no-apply 尝试因 Git HTTP/2 clone 早期 EOF 在创建环境前终止，未应用补丁、未运行测试、未调用模型，作为无效基础设施尝试保留；冻结输入不变的 HTTP/1.1 重试通过。随后为论文期 12 个支持仓库各验证一个未修改 gold patch，得到 11 个 full-reference outcome 与 1 个 Requests 外网语义替代验证，仓库级覆盖 12/12。`G_EVALUATOR_REPLAY` 的代表覆盖因此完成；全量 300/2,294 实例容器重评仍属于更高成本的严格运行验证，且该门槛不解除原模型、精确消融配置、预算和磁盘阻塞。

@@ -127,7 +127,7 @@ R1–R3 只是检查点，不是完成标志。即使中间结果已经显著或
 
 八项预注册比较均已生成双侧 exact McNemar、Holm family-wise 校正和 seed 42 的 10,000 次 instance-cluster bootstrap。保留日志补足模型响应后无 trajectory 单元的 usage 后，新增808单元的保守资源使用量为 44.3438 × `C0`，低于50 × `C0` 常规线与80 × `C0` 绝对硬停线。中转美元定价仍不可核验，因此没有把未知费用记为0。
 
-最终结果、单元表、失败分解与原始工件哈希分别保存在 `docs/bounded_modern_reproduction_report.md`、`data/derived/bounded_modern_*.csv`、`data/manifests/bounded_modern_final_analysis.json` 和 `data/manifests/bounded_modern_artifact_index.json`。本实验达到唯一停止点：
+最终结果、单元表、失败分解与原始工件哈希分别保存在 `docs/reports/bounded_modern_reproduction_report.md`、`data/derived/bounded_modern_*.csv`、`data/manifests/bounded_modern_final_analysis.json` 和 `data/manifests/bounded_modern_artifact_index.json`。本实验达到唯一停止点：
 
 `BOUNDED_MODERN_REPRODUCTION_COMPLETE`
 

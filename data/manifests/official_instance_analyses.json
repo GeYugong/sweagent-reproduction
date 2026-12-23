@@ -269,22 +269,22 @@
       "sha256": "366febd91fa1acb9f6591424d8a5dfe69042dfcddc0ecb7bd1dde671ff32970b"
     },
     "trajectory_distributions": {
-      "path": "output/pdf/official_trajectory_distributions_artifact.pdf",
+      "path": "artifacts/figures/official_trajectory_distributions_artifact.pdf",
       "bytes": 23323,
       "sha256": "9d830c61198d972dbe3a00f8b5e114d3f06f6d6c2af88adf311f520683aa957d"
     },
     "action_analyses": {
-      "path": "output/pdf/official_action_analyses_artifact.pdf",
+      "path": "artifacts/figures/official_action_analyses_artifact.pdf",
       "bytes": 44971,
       "sha256": "4a310ee0bcdb4034bffdefa34b6e68ea0f62c7ca3181ab994b2ab6eaf7bc78d1"
     },
     "transition_probabilities_figure": {
-      "path": "output/pdf/official_transition_probabilities_artifact.pdf",
+      "path": "artifacts/figures/official_transition_probabilities_artifact.pdf",
       "bytes": 58734,
       "sha256": "f8e1fc67a6cd8534508719ee1155599ef5da6a7300a09c471b0e90e028a0f8f0"
     },
     "failed_edits": {
-      "path": "output/pdf/official_failed_edits_artifact.pdf",
+      "path": "artifacts/figures/official_failed_edits_artifact.pdf",
       "bytes": 19115,
       "sha256": "983033c95eb90cb08b6ed85b24595bb84811107b8b0112b250979bd325b15dd1"
     }

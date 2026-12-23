@@ -162,7 +162,7 @@ trajectory 持久化 397 次 API 调用、5,496,947 input tokens 和 70,405 outp
 
 各配置 `RESOLVED_FULL` 为：default ACI 34/92、edit without linting 35/92、no edit 31/92、iterative search 34/92、no search 28/92、window 30 34/92、full file 29/92、full history 27/92、no demonstration 33/92。八项双侧 exact McNemar 经 Holm 校正后均未达到0.05显著性；按实例聚类、保留四重复的10,000次 bootstrap 也未支持稳定的显著改善。完成判定不依赖效应方向或显著性，实验没有追加第五轮或结果驱动变体。
 
-新增808单元从 trajectory 与保留日志恢复16,314次调用、243,755,414 input tokens 和3,097,085 output tokens；保守资源比为44.3438 × `C0`，低于50 ×常规预算线和80 ×绝对硬停线。中转端点没有可核验美元单价，因此美元成本保持未知而非0。完整统计与工件索引见 `docs/bounded_modern_reproduction_report.md` 和 `data/manifests/bounded_modern_final_analysis.json`。
+新增808单元从 trajectory 与保留日志恢复16,314次调用、243,755,414 input tokens 和3,097,085 output tokens；保守资源比为44.3438 × `C0`，低于50 ×常规预算线和80 ×绝对硬停线。中转端点没有可核验美元单价，因此美元成本保持未知而非0。完整统计与工件索引见 `docs/reports/bounded_modern_reproduction_report.md` 和 `data/manifests/bounded_modern_final_analysis.json`。
 
 早期自定义 `no_search + no_editor` 同时改变两个因素，既不是论文 Shell-only 也不是单因素消融。两条完成轨迹只作为 exploratory 证据，后续运行已停止，不进入论文对齐结果。
 
@@ -199,17 +199,17 @@ trajectory 持久化 397 次 API 调用、5,496,947 input tokens 和 70,405 outp
 
 ## 11. 主要可复核入口
 
-- 完整计划与矩阵：`docs/full_paper_reproduction_plan.md`、`conf/full_paper_matrix.yaml`；
+- 完整计划与矩阵：`docs/plans/full_paper_reproduction_plan.md`、`conf/full_paper_matrix.yaml`；
 - 论文输出清单与完成审计：`conf/paper_output_inventory.yaml`、`data/manifests/full_reproduction_coverage.json`；
-- 官方结果与 provenance：`docs/artifact_provenance.md`；
-- evaluator：`docs/evaluator_replay.md`；
-- A01–A10：`docs/official_instance_analyses.md`；
-- A13–A14：`docs/official_qualitative_interface_audit.md`；
-- 协议负检索：`docs/protocol_recovery_audit.md`；
-- 现代 dev20：`docs/modern_dev20_baseline_analysis.md`；
-- 现代 ACI 重建与配对预注册：`docs/modern_aci_reconstruction.md`；
-- 预算约束完成与停止方案：`docs/bounded_reproduction_completion_plan.md`；
-- 再生成审计：`docs/zero_cost_regeneration_audit.md`；
+- 官方结果与 provenance：`docs/audits/artifact_provenance.md`；
+- evaluator：`docs/audits/evaluator_replay.md`；
+- A01–A10：`docs/reports/official_instance_analyses.md`；
+- A13–A14：`docs/audits/official_qualitative_interface_audit.md`；
+- 协议负检索：`docs/audits/protocol_recovery_audit.md`；
+- 现代 dev20：`docs/reports/modern_dev20_baseline_analysis.md`；
+- 现代 ACI 重建与配对预注册：`docs/protocols/modern_aci_reconstruction.md`；
+- 预算约束完成与停止方案：`docs/plans/bounded_reproduction_completion_plan.md`；
+- 再生成审计：`docs/audits/zero_cost_regeneration_audit.md`；
 - 全部实验过程：`logs/experiment_log.md`、`logs/experiment_registry.csv`。
 
 ## 12. 最终结论

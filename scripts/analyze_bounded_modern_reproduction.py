@@ -36,7 +36,7 @@ CELL_CSV_PATH = DERIVED_ROOT / "bounded_modern_cell_results.csv"
 SUMMARY_CSV_PATH = DERIVED_ROOT / "bounded_modern_configuration_summary.csv"
 PAIRWISE_CSV_PATH = DERIVED_ROOT / "bounded_modern_pairwise_comparisons.csv"
 FAILURE_CSV_PATH = DERIVED_ROOT / "bounded_modern_failure_summary.csv"
-REPORT_PATH = ROOT / "docs" / "bounded_modern_reproduction_report.md"
+REPORT_PATH = ROOT / "docs" / "reports" / "bounded_modern_reproduction_report.md"
 
 
 def load_json(path: Path) -> dict[str, Any]:

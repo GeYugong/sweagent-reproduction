@@ -59,8 +59,8 @@ SWE-bench evaluator。两者分别描述实验完整性和 Agent 任务解决能
 本次实验没有因为结果方向追加第五次重复、新模型、新 prompt、新配置或 Lite test 样本。
 
 详细结果见
-[现代复现最终报告](docs/bounded_modern_reproduction_report.md)和
-[综合复现报告](docs/reproduction_report.md)。
+[现代复现最终报告](docs/reports/bounded_modern_reproduction_report.md)和
+[综合复现报告](docs/reports/reproduction_report.md)。
 
 ## 研究结论与声明边界
 
@@ -81,14 +81,15 @@ SWE-bench evaluator。两者分别描述实验完整性和 Agent 任务解决能
 
 ## 快速查看
 
-- [现代复现最终报告](docs/bounded_modern_reproduction_report.md)
-- [综合复现报告](docs/reproduction_report.md)
+- [文档索引](docs/README.md)
+- [现代复现最终报告](docs/reports/bounded_modern_reproduction_report.md)
+- [综合复现报告](docs/reports/reproduction_report.md)
 - [现代单元级结果](data/derived/bounded_modern_cell_results.csv)
 - [现代配置汇总](data/derived/bounded_modern_configuration_summary.csv)
 - [现代配对比较](data/derived/bounded_modern_pairwise_comparisons.csv)
 - [失败分类汇总](data/derived/bounded_modern_failure_summary.csv)
 - [最终机器可读分析](data/manifests/bounded_modern_final_analysis.json)
-- [公开工件完成审计](docs/public_artifact_completion_audit.md)
+- [公开工件完成审计](docs/audits/public_artifact_completion_audit.md)
 - [提交证据索引](data/manifests/reproduction_evidence_index.json)
 
 ## 获取仓库
@@ -146,7 +147,7 @@ python scripts/audit_full_reproduction_coverage.py
 ```
 
 公开工件的各条再生成链、历史 evaluator 重放和容器环境要求见
-[外部复核指南](docs/external_verification_guide.md)。
+[外部复核指南](docs/protocols/external_verification_guide.md)。
 
 ## 数据与工件可用性
 
@@ -184,11 +185,12 @@ SWE-agent 提交属于提交时间之前最后一个上游版本的研究选择�
 
 ```text
 .
+├── artifacts/figures/    # 提交版 PDF 图表
 ├── code/                 # 固定版本的第三方上游子模块
 ├── conf/                 # 研究合同、矩阵与实验配置
 ├── data/manifests/       # 数据、完成状态和证据清单
 ├── data/derived/         # 表格与统计底层数据
-├── docs/                 # 方法、审计、报告与限制
+├── docs/                 # 报告、审计、协议、计划与过程记录
 ├── logs/                 # 受 Git 管理的实验台账和摘要
 ├── outputs/              # 本地大型运行工件，默认不进入 Git
 ├── paper/                # 论文 PDF 与 arXiv 源码

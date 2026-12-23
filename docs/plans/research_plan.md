@@ -1,7 +1,7 @@
 # 研究方案
 
 > 状态：本文件保留最初的分阶段执行思路。完整论文复现的唯一规范性总方案为
-> `docs/full_paper_reproduction_plan.md`，逐项机器清单为
+> `docs/plans/full_paper_reproduction_plan.md`，逐项机器清单为
 > `conf/full_paper_matrix.yaml`。当本文件与总方案冲突时，以总方案为准。
 
 ## 1. 研究问题

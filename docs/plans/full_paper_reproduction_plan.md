@@ -135,7 +135,7 @@ Shell-only 是基于 InterCode Bash 的独立交互设置，允许标准 shell �
 - 本地 WSL2、Docker、Python 3.9 隔离运行与实例级恢复已经跑通；
 - `gpt-5.6-terra` 在论文快照默认 ACI 上完成冻结 dev20：4/20 完全解决，20.00%，Wilson 95% CI 为 8.07%–41.60%；
 - dev20 保存了 397 次持久化 API 调用、5,496,947 input tokens、70,405 output tokens及逐实例判分；资源台账另确认 1 次未写入 trajectory usage 的最终格式重试，因此总调用为 398，token 合计为下界；
-- 20 份 scorecard/trajectory 及可得运行参数已建立 SHA-256 清单，19/20 份 `args.yaml` 精确确认模型和采样参数；完整统计见 `docs/modern_dev20_baseline_analysis.md`；
+- 20 份 scorecard/trajectory 及可得运行参数已建立 SHA-256 清单，19/20 份 `args.yaml` 精确确认模型和采样参数；完整统计见 `docs/reports/modern_dev20_baseline_analysis.md`；
 - 八个现代单因素 ACI 配置已经重建并冻结：静态单因素验证 8/8、冻结 `AgentConfig` 解析 8/8、自定义命令行为测试 4/4；20 实例配对清单含 160 条计划，准备阶段 API 调用为 0；
 - 多个旧依赖漂移和评测异常已通过最小、实例作用域兼容层记录和修复。
 
@@ -145,7 +145,7 @@ Shell-only 是基于 InterCode Bash 的独立交互设置，允许标准 shell �
 
 `conf/weak_aci_no_search_editor.yaml` 同时移除了摘要搜索与 linting editor。该变体不是论文的 Shell-only，也不是论文表中的任何一个单因素消融。已经完成的两个 Marshmallow 正式调用保留为探索性证据，但从论文主比较中排除；正在环境创建阶段的下一实例因重新规划被终止，API 调用为 0。
 
-以下八个独立配置已经在 `conf/modern_aci/` 建立：no-lint editor、no-edit、iterative-search、no-search、window-30、full-file、full-history、no-demo。三项缺失命令实现被明确标为行为重建，逐条搜索的上下文固定为显式假设的每侧 5 行；其余配置采用公开命令移除、公开参数或公开参考配置。完整决策、验证与 160 条运行预注册见 `docs/modern_aci_reconstruction.md`。这些现代配置不等于未公开的论文 exact 配置，Shell-only 仍须从原始证据恢复。
+以下八个独立配置已经在 `conf/modern_aci/` 建立：no-lint editor、no-edit、iterative-search、no-search、window-30、full-file、full-history、no-demo。三项缺失命令实现被明确标为行为重建，逐条搜索的上下文固定为显式假设的每侧 5 行；其余配置采用公开命令移除、公开参数或公开参考配置。完整决策、验证与 160 条运行预注册见 `docs/protocols/modern_aci_reconstruction.md`。这些现代配置不等于未公开的论文 exact 配置，Shell-only 仍须从原始证据恢复。
 
 ## 5. 外部门槛与真实性约束
 
@@ -162,7 +162,7 @@ Shell-only 是基于 InterCode Bash 的独立交互设置，允许标准 shell �
 
 ### G2：作者工件可得性
 
-论文的主要原始工件已从两个官方仓库恢复。`SWE-bench/experiments` 在 2024 年 10 月重置历史并把大文件迁移到公开 S3；重置前官方提交仍可按 SHA 获取，其中 `a5d5272` 覆盖 GPT-4、Claude 3 Opus 和 RAG 主运行。`SWE-bench/humanevalfix-results` 提供评测日志、492 条轨迹、预测和原 notebook。当前尚未恢复 Shell-only、八项 ACI 消融、37-dev 五次采样、六次 pass@k 和失败分类的全部原始运行工件，因此本门槛保持部分完成。所有已恢复来源、revision、Git blob ID 和派生 SHA-256 均登记在 `docs/artifact_provenance.md` 与 `data/manifests/`。
+论文的主要原始工件已从两个官方仓库恢复。`SWE-bench/experiments` 在 2024 年 10 月重置历史并把大文件迁移到公开 S3；重置前官方提交仍可按 SHA 获取，其中 `a5d5272` 覆盖 GPT-4、Claude 3 Opus 和 RAG 主运行。`SWE-bench/humanevalfix-results` 提供评测日志、492 条轨迹、预测和原 notebook。当前尚未恢复 Shell-only、八项 ACI 消融、37-dev 五次采样、六次 pass@k 和失败分类的全部原始运行工件，因此本门槛保持部分完成。所有已恢复来源、revision、Git blob ID 和派生 SHA-256 均登记在 `docs/audits/artifact_provenance.md` 与 `data/manifests/`。
 
 ### G3：预算与价格
 
@@ -251,7 +251,7 @@ API 凭据只证明端点可认证，不代表已授权产生任意费用。论�
 
 A01–A10 的全部公开实例级输入已由单一冻结脚本重放，得到 7 项精确/完整公开重放和 3 项明确缺口；13 个 CSV 与 4 份 PDF 可确定性再生。A11 的论文聚合图已从源码重建，未发布的逐实例标签已登记为不可得终态；A12 已由 HumanEvalFix 官方轨迹重建。A13 的 72 个 action、4 个 gold patch 与结果标签已精确核验；A14 的 2,568 条运行 prompt、10 个命令实现与界面资产已完成审计，并明确了混合工作树边界。12 仓库 gold 覆盖已经完成：11 个仓库得到全部 reference outcome（其中 pytest 复用已冻结环境），Requests 得到 140/141 个直接 outcome，唯一公共跨站重定向测试因外网漂移失败并由本地双主机语义验证确认 Authorization 正确剥离。机器清单分别记录 11 个 full-reference 与 1 个 semantic，不把 Requests 改写为 `RESOLVED_FULL`。
 
-最终覆盖审计确认 54/54 个论文输出处于可审计终态，涉及 56 个唯一论文源码成员和 35 个唯一派生工件；18 项作者工件精确复算、15 项公开部分复算并量化缺口、8 项源码资产验证、13 项 prompt/命令/界面审计全部可追溯。`data/manifests/full_reproduction_coverage.json` 固定逐输出状态与文件哈希，`docs/public_artifact_completion_audit.md` 给出完成边界。全量 300/2,294 实例容器重评仍作为更高成本验证保留，但不再是公开工件层的未完成项；它属于严格原模型运行的额外验证边界。
+最终覆盖审计确认 54/54 个论文输出处于可审计终态，涉及 56 个唯一论文源码成员和 35 个唯一派生工件；18 项作者工件精确复算、15 项公开部分复算并量化缺口、8 项源码资产验证、13 项 prompt/命令/界面审计全部可追溯。`data/manifests/full_reproduction_coverage.json` 固定逐输出状态与文件哈希，`docs/audits/public_artifact_completion_audit.md` 给出完成边界。全量 300/2,294 实例容器重评仍作为更高成本验证保留，但不再是公开工件层的未完成项；它属于严格原模型运行的额外验证边界。
 
 ### P3：小样本严格重跑预检
 
@@ -284,7 +284,7 @@ A01–A10 的全部公开实例级输入已由单一冻结脚本重放，得到 
 
 最终状态（2026-07-26）：八项配置的单因素结构 diff、冻结运行时解析与行为测试保持通过；九配置 × 全部23个 dev 实例 ×四重复共828个 canonical 终态已经完成。20个 default dev20 基线计入 repetition 1，新增808个单元由697个 evaluator 结果和111个协议终态构成。双侧 exact McNemar、Holm、10,000次 instance-cluster bootstrap、成本台账和原始工件哈希均已生成。
 
-最终保守资源使用量为44.3438 × `C0`，低于50倍常规预算线和80倍绝对硬停线。实验已写入 `BOUNDED_MODERN_REPRODUCTION_COMPLETE` 并停止，没有增加第五轮或300条 Lite test。完整结果见 `docs/bounded_modern_reproduction_report.md`。该现代完成状态不改变论文原模型 exact/strict 重跑仍未完成的边界。
+最终保守资源使用量为44.3438 × `C0`，低于50倍常规预算线和80倍绝对硬停线。实验已写入 `BOUNDED_MODERN_REPRODUCTION_COMPLETE` 并停止，没有增加第五轮或300条 Lite test。完整结果见 `docs/reports/bounded_modern_reproduction_report.md`。该现代完成状态不改变论文原模型 exact/strict 重跑仍未完成的边界。
 
 ### P9：最终审计与交付
 

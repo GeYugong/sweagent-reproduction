@@ -2,14 +2,14 @@
 
 ## 结论
 
-从冻结输入重新执行六条公开工件生成链后，48 个受审计文件中 39 个与提交基线逐字节相同，5 个 JSON 仅变化生成时间或 cache-hit 运行元数据，4 个 CSV 仅因 Git/Windows 文本过滤产生 LF/CRLF 差异；真实内容差异为 0。
+从冻结输入重新执行六条公开工件生成链后，48 个受审计文件中 44 个与提交基线逐字节相同，0 个 JSON 仅变化生成时间或 cache-hit 运行元数据，4 个 CSV 仅因 Git/Windows 文本过滤产生 LF/CRLF 差异；真实内容差异为 0。
 
 重新执行的核心结果保持不变：SWE-bench 主结果八组报告在论文期 evaluator 上 8/8 匹配；HumanEvalFix 三种语言计数与修正分母不变；ACI/超参/pass@k/失败模式源码聚合不变；A01–A10 和 A13–A14 状态不变。
 
 ## 执行命令
 
 - `.venv-analysis/bin/python scripts/reproduce_official_swebench_results.py`
-- `.venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure output/pdf/humanevalfix_turns_artifact.pdf`
+- `.venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure artifacts/figures/humanevalfix_turns_artifact.pdf`
 - `.venv-analysis/bin/python scripts/reproduce_paper_source_aggregates.py --pdftotext /mnt/d/texlive/2026/bin/windows/pdftotext.exe`
 - `.venv-analysis/bin/python scripts/reproduce_official_instance_analyses.py`
 - `.venv-analysis/bin/python scripts/reproduce_official_qualitative_interface.py`
@@ -25,11 +25,6 @@
 | `data/derived/humanevalfix_instance_results.csv` | line_endings |
 | `data/derived/humanevalfix_summary.csv` | line_endings |
 | `data/derived/official_swebench_main_results.csv` | line_endings |
-| `data/manifests/official_evaluator_replay.json` | generated_at_utc, cache_hit |
-| `data/manifests/official_humanevalfix_artifacts.json` | generated_at_utc |
-| `data/manifests/official_instance_analyses.json` | generated_at_utc |
-| `data/manifests/official_qualitative_interface.json` | generated_at_utc |
-| `data/manifests/official_swebench_artifacts.json` | generated_at_utc |
 
 `generated_at_utc` 记录本次执行时间；evaluator 的 `cache_hit` 只表示本地 parquet 是否已存在；`line_endings` 表示工作区 CRLF 与 Git blob LF 的文本过滤差异。三者均不参与论文数值、实例集合或分析结论比较，PDF 等二进制工件仍要求逐字节一致。
 

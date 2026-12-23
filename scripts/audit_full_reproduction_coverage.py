@@ -23,7 +23,7 @@ GOLD_REPLAY_PATH = (
     ROOT / "data" / "manifests" / "official_gold_repository_replay.json"
 )
 CSV_PATH = ROOT / "data" / "derived" / "paper_output_coverage.csv"
-DOC_PATH = ROOT / "docs" / "public_artifact_completion_audit.md"
+DOC_PATH = ROOT / "docs" / "audits" / "public_artifact_completion_audit.md"
 MANIFEST_PATH = ROOT / "data" / "manifests" / "full_reproduction_coverage.json"
 
 PROTOCOL_TERMINAL_STATUSES = {

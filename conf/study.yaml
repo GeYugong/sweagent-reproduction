@@ -77,7 +77,7 @@ modern_replication:
   aci_static_validation: data/manifests/modern_aci_variant_validation.json
   aci_runtime_validation: data/manifests/modern_aci_runtime_validation.json
   aci_pairing_manifest: data/manifests/modern_aci_dev20_pairing.json
-  aci_reconstruction_document: docs/modern_aci_reconstruction.md
+  aci_reconstruction_document: docs/protocols/modern_aci_reconstruction.md
   aci_preparation_status: ready_blocked_price_and_budget
   aci_variants_prepared: 8
   aci_planned_new_episodes: 160
@@ -85,7 +85,7 @@ modern_replication:
   aci_hard_max_api_calls: 4000
   aci_projected_input_tokens_lower_bound: 43975576
   aci_projected_output_tokens_lower_bound: 563240
-  bounded_completion_plan: docs/bounded_reproduction_completion_plan.md
+  bounded_completion_plan: docs/plans/bounded_reproduction_completion_plan.md
   bounded_completion_config: conf/bounded_modern_reproduction.yaml
   bounded_dev23_manifest: data/manifests/swebench_lite_dev23_full.json
   bounded_r1_plan: data/manifests/bounded_modern_r1_plan.json
@@ -95,7 +95,7 @@ modern_replication:
   bounded_cost_failure_ledger: data/manifests/bounded_modern_cost_failure_ledger.json
   bounded_artifact_index: data/manifests/bounded_modern_artifact_index.json
   bounded_terminal_scorecards: data/manifests/bounded_modern_terminal_scorecards.json
-  bounded_final_report: docs/bounded_modern_reproduction_report.md
+  bounded_final_report: docs/reports/bounded_modern_reproduction_report.md
   bounded_completion_marker: BOUNDED_MODERN_REPRODUCTION_COMPLETE
   bounded_status: complete_bounded_modern_reproduction_price_unverified
   bounded_configurations: 9
@@ -139,8 +139,8 @@ evaluation:
   retry_policy: no_automatic_retry
 
 full_reproduction:
-  plan: docs/full_paper_reproduction_plan.md
-  report: docs/reproduction_report.md
+  plan: docs/plans/full_paper_reproduction_plan.md
+  report: docs/reports/reproduction_report.md
   matrix: conf/full_paper_matrix.yaml
   paper_output_inventory: conf/paper_output_inventory.yaml
   coverage_manifest: data/manifests/full_reproduction_coverage.json

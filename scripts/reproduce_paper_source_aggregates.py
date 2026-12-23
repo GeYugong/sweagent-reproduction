@@ -354,8 +354,8 @@ def main() -> int:
         "hyperparameters": project_root / "data" / "derived" / "paper_hyperparameter_sweep.csv",
         "pass_at_k": project_root / "data" / "derived" / "paper_pass_at_k.csv",
         "failure_modes": project_root / "data" / "derived" / "paper_failure_mode_counts.csv",
-        "pass_at_k_pdf": project_root / "output" / "pdf" / "pass_at_k_source_aggregate.pdf",
-        "failure_modes_pdf": project_root / "output" / "pdf" / "failure_modes_source_aggregate.pdf",
+        "pass_at_k_pdf": project_root / "artifacts" / "figures" / "pass_at_k_source_aggregate.pdf",
+        "failure_modes_pdf": project_root / "artifacts" / "figures" / "failure_modes_source_aggregate.pdf",
     }
 
     write_csv(outputs["aci"], aci_rows, tuple(aci_rows[0].keys()))

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-07-17T01:37:41.472371+00:00",
+  "generated_at_utc": "2026-12-23T13:06:58.372702+00:00",
   "status": "COMPLETE_SEMANTIC_REGENERATION_NO_DERIVED_DRIFT",
-  "baseline_revision": "3b8516b2b9d24689b706a6a3464ea5aef06af214",
+  "baseline_revision": "31227ff678b1023972b8c6ef8277eaa5344e726f",
   "audited_artifact_runs": [
     "EXP-ARTIFACT-001",
     "EXP-ARTIFACT-002",
@@ -13,7 +13,7 @@
   ],
   "commands": [
     ".venv-analysis/bin/python scripts/reproduce_official_swebench_results.py",
-    ".venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure output/pdf/humanevalfix_turns_artifact.pdf",
+    ".venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure artifacts/figures/humanevalfix_turns_artifact.pdf",
     ".venv-analysis/bin/python scripts/reproduce_paper_source_aggregates.py --pdftotext /mnt/d/texlive/2026/bin/windows/pdftotext.exe",
     ".venv-analysis/bin/python scripts/reproduce_official_instance_analyses.py",
     ".venv-analysis/bin/python scripts/reproduce_official_qualitative_interface.py",
@@ -26,6 +26,69 @@
     "server_used": false
   },
   "observations": [
+    {
+      "path": "artifacts/figures/failure_modes_source_aggregate.pdf",
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 13189,
+      "current_bytes": 13189,
+      "baseline_sha256": "3470699737b87ef5d1206582852385f1f61f70b61b7273c71fbb02adb9a9ab13",
+      "current_sha256": "3470699737b87ef5d1206582852385f1f61f70b61b7273c71fbb02adb9a9ab13",
+      "ignored_volatile_fields": []
+    },
+    {
+      "path": "artifacts/figures/humanevalfix_turns_artifact.pdf",
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 14099,
+      "current_bytes": 14099,
+      "baseline_sha256": "b96d4ee168b8b5ed1354227b84f69fe8da0eae68db2b457566affab21fd3d61a",
+      "current_sha256": "b96d4ee168b8b5ed1354227b84f69fe8da0eae68db2b457566affab21fd3d61a",
+      "ignored_volatile_fields": []
+    },
+    {
+      "path": "artifacts/figures/official_action_analyses_artifact.pdf",
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 44971,
+      "current_bytes": 44971,
+      "baseline_sha256": "4a310ee0bcdb4034bffdefa34b6e68ea0f62c7ca3181ab994b2ab6eaf7bc78d1",
+      "current_sha256": "4a310ee0bcdb4034bffdefa34b6e68ea0f62c7ca3181ab994b2ab6eaf7bc78d1",
+      "ignored_volatile_fields": []
+    },
+    {
+      "path": "artifacts/figures/official_failed_edits_artifact.pdf",
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 19115,
+      "current_bytes": 19115,
+      "baseline_sha256": "983033c95eb90cb08b6ed85b24595bb84811107b8b0112b250979bd325b15dd1",
+      "current_sha256": "983033c95eb90cb08b6ed85b24595bb84811107b8b0112b250979bd325b15dd1",
+      "ignored_volatile_fields": []
+    },
+    {
+      "path": "artifacts/figures/official_trajectory_distributions_artifact.pdf",
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 23323,
+      "current_bytes": 23323,
+      "baseline_sha256": "9d830c61198d972dbe3a00f8b5e114d3f06f6d6c2af88adf311f520683aa957d",
+      "current_sha256": "9d830c61198d972dbe3a00f8b5e114d3f06f6d6c2af88adf311f520683aa957d",
+      "ignored_volatile_fields": []
+    },
+    {
+      "path": "artifacts/figures/official_transition_probabilities_artifact.pdf",
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 58734,
+      "current_bytes": 58734,
+      "baseline_sha256": "f8e1fc67a6cd8534508719ee1155599ef5da6a7300a09c471b0e90e028a0f8f0",
+      "current_sha256": "f8e1fc67a6cd8534508719ee1155599ef5da6a7300a09c471b0e90e028a0f8f0",
+      "ignored_volatile_fields": []
+    },
+    {
+      "path": "artifacts/figures/pass_at_k_source_aggregate.pdf",
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 9560,
+      "current_bytes": 9560,
+      "baseline_sha256": "846dc422622c3f99a5456cbaa4593273d367557e661d87e958600c6bb8fc50a0",
+      "current_sha256": "846dc422622c3f99a5456cbaa4593273d367557e661d87e958600c6bb8fc50a0",
+      "ignored_volatile_fields": []
+    },
     {
       "path": "data/derived/humanevalfix_histogram_bins.csv",
       "comparison": "LINE_ENDING_ONLY_DIFFERENCE",
@@ -297,80 +360,69 @@
     },
     {
       "path": "data/manifests/official_evaluator_replay.json",
-      "comparison": "METADATA_ONLY_DIFFERENCE",
-      "baseline_bytes": 179204,
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 179200,
       "current_bytes": 179200,
-      "baseline_sha256": "a1adddc3652dfcc53c1d29d21cf9a46dfa222e228eb1820422295669832c2c77",
+      "baseline_sha256": "fa616c0f86f93849e94686e8710e32e15a81546b6b9bccd9baf98cb62fcc3bd8",
       "current_sha256": "fa616c0f86f93849e94686e8710e32e15a81546b6b9bccd9baf98cb62fcc3bd8",
-      "ignored_volatile_fields": [
-        "generated_at_utc",
-        "cache_hit"
-      ]
+      "ignored_volatile_fields": []
     },
     {
       "path": "data/manifests/official_humanevalfix_artifacts.json",
-      "comparison": "METADATA_ONLY_DIFFERENCE",
-      "baseline_bytes": 6848,
-      "current_bytes": 6848,
-      "baseline_sha256": "41a73e944ab9f7452e3f3813e5c281be45a8875d511be8e65b70211ed81dc6f2",
-      "current_sha256": "ff9b4f48fc24dd1e545a09d47e68731ba642e8df5ef34e0eb940c7d534573be6",
-      "ignored_volatile_fields": [
-        "generated_at_utc"
-      ]
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 6855,
+      "current_bytes": 6855,
+      "baseline_sha256": "c89538ea825fab318482a4337c6eb316a2809ab3492436aa9ee224ce5725691a",
+      "current_sha256": "c89538ea825fab318482a4337c6eb316a2809ab3492436aa9ee224ce5725691a",
+      "ignored_volatile_fields": []
     },
     {
       "path": "data/manifests/official_instance_analyses.json",
-      "comparison": "METADATA_ONLY_DIFFERENCE",
-      "baseline_bytes": 10746,
-      "current_bytes": 10746,
-      "baseline_sha256": "4b15b5ea86293de65cfec4312d26e062135966a000822c78c19626cccb0ffdd0",
-      "current_sha256": "8095e34c2bfae1fd1036d24350e3717b2ec0d79e9afa676288f85cb1b8b56a3b",
-      "ignored_volatile_fields": [
-        "generated_at_utc"
-      ]
+      "comparison": "BYTE_EXACT",
+      "baseline_bytes": 10774,
+      "current_bytes": 10774,
+      "baseline_sha256": "0c22da5009c1cb4ba999ba007eae87132836aa0c4339a63cc44f9fa032e0487c",
+      "current_sha256": "0c22da5009c1cb4ba999ba007eae87132836aa0c4339a63cc44f9fa032e0487c",
+      "ignored_volatile_fields": []
     },
     {
       "path": "data/manifests/official_qualitative_interface.json",
-      "comparison": "METADATA_ONLY_DIFFERENCE",
+      "comparison": "BYTE_EXACT",
       "baseline_bytes": 8804,
       "current_bytes": 8804,
-      "baseline_sha256": "8bdf26c440680463410db51bbb7b07b33e2b38eb429a62b63e1bf4d0169fb2f5",
+      "baseline_sha256": "dbe0e70ec8422779125ba1b63ebc1adf78e0ec9701a58ea3c7d5a66c202e1731",
       "current_sha256": "dbe0e70ec8422779125ba1b63ebc1adf78e0ec9701a58ea3c7d5a66c202e1731",
-      "ignored_volatile_fields": [
-        "generated_at_utc"
-      ]
+      "ignored_volatile_fields": []
     },
     {
       "path": "data/manifests/official_swebench_artifacts.json",
-      "comparison": "METADATA_ONLY_DIFFERENCE",
+      "comparison": "BYTE_EXACT",
       "baseline_bytes": 21093,
       "current_bytes": 21093,
-      "baseline_sha256": "154acca479ca838c224b7437ae97027b7d8b8ec77aae6e120a1b4e2f8284c9c3",
+      "baseline_sha256": "3ae553f6868ef4539f65270bcc17107bbd56c4867da8ae489d7d79b8e1e2fe27",
       "current_sha256": "3ae553f6868ef4539f65270bcc17107bbd56c4867da8ae489d7d79b8e1e2fe27",
-      "ignored_volatile_fields": [
-        "generated_at_utc"
-      ]
+      "ignored_volatile_fields": []
     },
     {
       "path": "data/manifests/paper_protocol_recovery.json",
       "comparison": "BYTE_EXACT",
-      "baseline_bytes": 6735,
-      "current_bytes": 6735,
-      "baseline_sha256": "548c06d589f4ece12000bfd6576cc56f40c103f5239fc8f19c93d3d51318c207",
-      "current_sha256": "548c06d589f4ece12000bfd6576cc56f40c103f5239fc8f19c93d3d51318c207",
+      "baseline_bytes": 6749,
+      "current_bytes": 6749,
+      "baseline_sha256": "156e4d131e93df8abac5b08a8ed923ebb6665852c5b99a97d0818b20d15b0ba3",
+      "current_sha256": "156e4d131e93df8abac5b08a8ed923ebb6665852c5b99a97d0818b20d15b0ba3",
       "ignored_volatile_fields": []
     },
     {
       "path": "data/manifests/paper_source_aggregate_manifest.json",
       "comparison": "BYTE_EXACT",
-      "baseline_bytes": 3427,
-      "current_bytes": 3427,
-      "baseline_sha256": "8cc4db3c04d913fa98c15d6dcfb270249e72e8cdc7fdab609266b319a07b56b1",
-      "current_sha256": "8cc4db3c04d913fa98c15d6dcfb270249e72e8cdc7fdab609266b319a07b56b1",
+      "baseline_bytes": 3441,
+      "current_bytes": 3441,
+      "baseline_sha256": "340d3ba4a1014c76b337ae809154d66fcf5c7ccd0cf2bd6453107a7c134e6237",
+      "current_sha256": "340d3ba4a1014c76b337ae809154d66fcf5c7ccd0cf2bd6453107a7c134e6237",
       "ignored_volatile_fields": []
     },
     {
-      "path": "docs/evaluator_replay.md",
+      "path": "docs/audits/evaluator_replay.md",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 19384,
       "current_bytes": 19384,
@@ -379,16 +431,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "docs/official_instance_analyses.md",
-      "comparison": "BYTE_EXACT",
-      "baseline_bytes": 9067,
-      "current_bytes": 9067,
-      "baseline_sha256": "180f84048c6345016e1aaf258e87f66a2d4775f2a76f3481fb38dbf572b94e4b",
-      "current_sha256": "180f84048c6345016e1aaf258e87f66a2d4775f2a76f3481fb38dbf572b94e4b",
-      "ignored_volatile_fields": []
-    },
-    {
-      "path": "docs/official_qualitative_interface_audit.md",
+      "path": "docs/audits/official_qualitative_interface_audit.md",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 11007,
       "current_bytes": 11007,
@@ -397,75 +440,21 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/failure_modes_source_aggregate.pdf",
+      "path": "docs/reports/official_instance_analyses.md",
       "comparison": "BYTE_EXACT",
-      "baseline_bytes": 13189,
-      "current_bytes": 13189,
-      "baseline_sha256": "3470699737b87ef5d1206582852385f1f61f70b61b7273c71fbb02adb9a9ab13",
-      "current_sha256": "3470699737b87ef5d1206582852385f1f61f70b61b7273c71fbb02adb9a9ab13",
-      "ignored_volatile_fields": []
-    },
-    {
-      "path": "output/pdf/humanevalfix_turns_artifact.pdf",
-      "comparison": "BYTE_EXACT",
-      "baseline_bytes": 14099,
-      "current_bytes": 14099,
-      "baseline_sha256": "b96d4ee168b8b5ed1354227b84f69fe8da0eae68db2b457566affab21fd3d61a",
-      "current_sha256": "b96d4ee168b8b5ed1354227b84f69fe8da0eae68db2b457566affab21fd3d61a",
-      "ignored_volatile_fields": []
-    },
-    {
-      "path": "output/pdf/official_action_analyses_artifact.pdf",
-      "comparison": "BYTE_EXACT",
-      "baseline_bytes": 44971,
-      "current_bytes": 44971,
-      "baseline_sha256": "4a310ee0bcdb4034bffdefa34b6e68ea0f62c7ca3181ab994b2ab6eaf7bc78d1",
-      "current_sha256": "4a310ee0bcdb4034bffdefa34b6e68ea0f62c7ca3181ab994b2ab6eaf7bc78d1",
-      "ignored_volatile_fields": []
-    },
-    {
-      "path": "output/pdf/official_failed_edits_artifact.pdf",
-      "comparison": "BYTE_EXACT",
-      "baseline_bytes": 19115,
-      "current_bytes": 19115,
-      "baseline_sha256": "983033c95eb90cb08b6ed85b24595bb84811107b8b0112b250979bd325b15dd1",
-      "current_sha256": "983033c95eb90cb08b6ed85b24595bb84811107b8b0112b250979bd325b15dd1",
-      "ignored_volatile_fields": []
-    },
-    {
-      "path": "output/pdf/official_trajectory_distributions_artifact.pdf",
-      "comparison": "BYTE_EXACT",
-      "baseline_bytes": 23323,
-      "current_bytes": 23323,
-      "baseline_sha256": "9d830c61198d972dbe3a00f8b5e114d3f06f6d6c2af88adf311f520683aa957d",
-      "current_sha256": "9d830c61198d972dbe3a00f8b5e114d3f06f6d6c2af88adf311f520683aa957d",
-      "ignored_volatile_fields": []
-    },
-    {
-      "path": "output/pdf/official_transition_probabilities_artifact.pdf",
-      "comparison": "BYTE_EXACT",
-      "baseline_bytes": 58734,
-      "current_bytes": 58734,
-      "baseline_sha256": "f8e1fc67a6cd8534508719ee1155599ef5da6a7300a09c471b0e90e028a0f8f0",
-      "current_sha256": "f8e1fc67a6cd8534508719ee1155599ef5da6a7300a09c471b0e90e028a0f8f0",
-      "ignored_volatile_fields": []
-    },
-    {
-      "path": "output/pdf/pass_at_k_source_aggregate.pdf",
-      "comparison": "BYTE_EXACT",
-      "baseline_bytes": 9560,
-      "current_bytes": 9560,
-      "baseline_sha256": "846dc422622c3f99a5456cbaa4593273d367557e661d87e958600c6bb8fc50a0",
-      "current_sha256": "846dc422622c3f99a5456cbaa4593273d367557e661d87e958600c6bb8fc50a0",
+      "baseline_bytes": 9095,
+      "current_bytes": 9095,
+      "baseline_sha256": "a1f62b7fd1deb1f170ed28a51c8f29de19858e3e7ae1f6fdd5a3da6e7ee548bc",
+      "current_sha256": "a1f62b7fd1deb1f170ed28a51c8f29de19858e3e7ae1f6fdd5a3da6e7ee548bc",
       "ignored_volatile_fields": []
     },
     {
       "path": "scripts/reproduce_official_instance_analyses.py",
       "comparison": "BYTE_EXACT",
-      "baseline_bytes": 67292,
-      "current_bytes": 67292,
-      "baseline_sha256": "64da171eeef52bc3485f9387424c740dc2a3ed74751e2068e8b25cdacd7e737b",
-      "current_sha256": "64da171eeef52bc3485f9387424c740dc2a3ed74751e2068e8b25cdacd7e737b",
+      "baseline_bytes": 67299,
+      "current_bytes": 67299,
+      "baseline_sha256": "e8376f2c971346404826715441878227765bc1baf49cf32160b79be881786121",
+      "current_sha256": "e8376f2c971346404826715441878227765bc1baf49cf32160b79be881786121",
       "ignored_volatile_fields": []
     },
     {
@@ -480,17 +469,17 @@
   ],
   "summary": {
     "target_file_count": 48,
-    "byte_exact_count": 39,
-    "metadata_only_count": 5,
+    "byte_exact_count": 44,
+    "metadata_only_count": 0,
     "line_ending_only_count": 4,
     "semantic_mismatch_count": 0,
     "errors": []
   },
   "outputs": {
     "audit_document": {
-      "path": "docs/zero_cost_regeneration_audit.md",
-      "bytes": 2684,
-      "sha256": "a65e8145d2ddd41569186784fb68c244d29449d03ad7b4cafdd84387cae7f570"
+      "path": "docs/audits/zero_cost_regeneration_audit.md",
+      "bytes": 2346,
+      "sha256": "696fb84a725920474af3aaeb94527098faf9ebedb6f3568f6270426d695d5c73"
     }
   }
 }

@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "as_of": "2026-07-26",
-  "generated_at_utc": "2026-07-26T08:14:28.885615+00:00",
+  "generated_at_utc": "2026-12-23T13:07:16.441283+00:00",
   "scope": "SWE-agent paper public-artifact completion audit",
   "status": "COMPLETE_PUBLIC_ARTIFACT_REPRODUCTION",
   "inputs": {
     "matrix": {
       "path": "conf/full_paper_matrix.yaml",
-      "bytes": 28574,
-      "sha256": "9151df512ab4620708fd6259e7c4e5bc871e5673aa90a1d208ceab1e0ee61d6b"
+      "bytes": 28720,
+      "sha256": "8ec582569b93f14d7d0cdbfda41c671fc306a765cdca909cbbc713edf63ed614"
     },
     "inventory": {
       "path": "conf/paper_output_inventory.yaml",
-      "bytes": 26264,
-      "sha256": "d1971ead0ce9405b2cdd6e3fc8795dff83b8f28164e3babf2fdfbf59bb28cfab"
+      "bytes": 26369,
+      "sha256": "89ae513e6ef00dbae16fd0ba73c1421871c34936b42f39a907d445c1827a9e6f"
     },
     "protocol_recovery": {
       "path": "data/manifests/paper_protocol_recovery.json",
-      "bytes": 6735,
-      "sha256": "548c06d589f4ece12000bfd6576cc56f40c103f5239fc8f19c93d3d51318c207"
+      "bytes": 6749,
+      "sha256": "156e4d131e93df8abac5b08a8ed923ebb6665852c5b99a97d0818b20d15b0ba3"
     },
     "gold_repository_replay": {
       "path": "data/manifests/official_gold_repository_replay.json",
@@ -315,6 +315,41 @@
   ],
   "generated_artifacts": [
     {
+      "path": "artifacts/figures/failure_modes_source_aggregate.pdf",
+      "bytes": 13189,
+      "sha256": "3470699737b87ef5d1206582852385f1f61f70b61b7273c71fbb02adb9a9ab13"
+    },
+    {
+      "path": "artifacts/figures/humanevalfix_turns_artifact.pdf",
+      "bytes": 14099,
+      "sha256": "b96d4ee168b8b5ed1354227b84f69fe8da0eae68db2b457566affab21fd3d61a"
+    },
+    {
+      "path": "artifacts/figures/official_action_analyses_artifact.pdf",
+      "bytes": 44971,
+      "sha256": "4a310ee0bcdb4034bffdefa34b6e68ea0f62c7ca3181ab994b2ab6eaf7bc78d1"
+    },
+    {
+      "path": "artifacts/figures/official_failed_edits_artifact.pdf",
+      "bytes": 19115,
+      "sha256": "983033c95eb90cb08b6ed85b24595bb84811107b8b0112b250979bd325b15dd1"
+    },
+    {
+      "path": "artifacts/figures/official_trajectory_distributions_artifact.pdf",
+      "bytes": 23323,
+      "sha256": "9d830c61198d972dbe3a00f8b5e114d3f06f6d6c2af88adf311f520683aa957d"
+    },
+    {
+      "path": "artifacts/figures/official_transition_probabilities_artifact.pdf",
+      "bytes": 58734,
+      "sha256": "f8e1fc67a6cd8534508719ee1155599ef5da6a7300a09c471b0e90e028a0f8f0"
+    },
+    {
+      "path": "artifacts/figures/pass_at_k_source_aggregate.pdf",
+      "bytes": 9560,
+      "sha256": "846dc422622c3f99a5456cbaa4593273d367557e661d87e958600c6bb8fc50a0"
+    },
+    {
       "path": "data/derived/humanevalfix_histogram_bins.csv",
       "bytes": 815,
       "sha256": "659d710e5381e879af8f322255ad4965f624cbe46a95f25de09f6157ac3ee694"
@@ -453,41 +488,6 @@
       "path": "data/derived/paper_pass_at_k.csv",
       "bytes": 341,
       "sha256": "faef22a42410173b5da84e1157ba2d48ae9ffd1f5130d5fdfa988b3277bd4635"
-    },
-    {
-      "path": "output/pdf/failure_modes_source_aggregate.pdf",
-      "bytes": 13189,
-      "sha256": "3470699737b87ef5d1206582852385f1f61f70b61b7273c71fbb02adb9a9ab13"
-    },
-    {
-      "path": "output/pdf/humanevalfix_turns_artifact.pdf",
-      "bytes": 14099,
-      "sha256": "b96d4ee168b8b5ed1354227b84f69fe8da0eae68db2b457566affab21fd3d61a"
-    },
-    {
-      "path": "output/pdf/official_action_analyses_artifact.pdf",
-      "bytes": 44971,
-      "sha256": "4a310ee0bcdb4034bffdefa34b6e68ea0f62c7ca3181ab994b2ab6eaf7bc78d1"
-    },
-    {
-      "path": "output/pdf/official_failed_edits_artifact.pdf",
-      "bytes": 19115,
-      "sha256": "983033c95eb90cb08b6ed85b24595bb84811107b8b0112b250979bd325b15dd1"
-    },
-    {
-      "path": "output/pdf/official_trajectory_distributions_artifact.pdf",
-      "bytes": 23323,
-      "sha256": "9d830c61198d972dbe3a00f8b5e114d3f06f6d6c2af88adf311f520683aa957d"
-    },
-    {
-      "path": "output/pdf/official_transition_probabilities_artifact.pdf",
-      "bytes": 58734,
-      "sha256": "f8e1fc67a6cd8534508719ee1155599ef5da6a7300a09c471b0e90e028a0f8f0"
-    },
-    {
-      "path": "output/pdf/pass_at_k_source_aggregate.pdf",
-      "bytes": 9560,
-      "sha256": "846dc422622c3f99a5456cbaa4593273d367557e661d87e958600c6bb8fc50a0"
     }
   ],
   "observations": [
@@ -1948,7 +1948,7 @@
       "sha256": "8730bc8285f11d6d47b9f2116e14f77d92c299b2f0369a75b6c53503091c74ee"
     },
     "completion_audit": {
-      "path": "docs/public_artifact_completion_audit.md",
+      "path": "docs/audits/public_artifact_completion_audit.md",
       "bytes": 3119,
       "sha256": "5301e11e1f1675ddcea735cd586e30603777f89450f05bd0da7202d69bc3e3f5"
     }

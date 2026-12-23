@@ -536,7 +536,7 @@
       "sha256": "6889424db09e4c85563f12d86cce3c02f48ea8316ef801b48840927737f974cc"
     },
     "report": {
-      "path": "docs/bounded_modern_reproduction_report.md",
+      "path": "docs/reports/bounded_modern_reproduction_report.md",
       "bytes": 5589,
       "sha256": "b3c6b91db98417634fc238021697c444f166b5b5ffe6cbaeb7a4e101cfb29bfa"
     }

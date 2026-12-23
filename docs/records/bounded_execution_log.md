@@ -148,6 +148,6 @@ R4 最后一个批次为 `bounded_r4_no_demonstration`，最后一个已评分�
 
 每个配置固定92个单元。默认 ACI 为34/92；八个变体的解决数依次为35、31、34、28、34、29、27、33。八项 exact McNemar 经 Holm 校正后均未达到0.05显著性；完成判定不依赖效应方向或显著性。按实例聚类的10,000次 bootstrap 使用冻结 seed 42。
 
-原始 trajectory、prediction、scorecard、配置和协议终态日志的 SHA-256 写入 `data/manifests/bounded_modern_artifact_index.json`；828条 canonical 终态写入 `data/manifests/bounded_modern_terminal_scorecards.json`。统计、失败分解和资源账本写入 `data/manifests/bounded_modern_final_analysis.json`，完整报告为 `docs/bounded_modern_reproduction_report.md`。
+原始 trajectory、prediction、scorecard、配置和协议终态日志的 SHA-256 写入 `data/manifests/bounded_modern_artifact_index.json`；828条 canonical 终态写入 `data/manifests/bounded_modern_terminal_scorecards.json`。统计、失败分解和资源账本写入 `data/manifests/bounded_modern_final_analysis.json`，完整报告为 `docs/reports/bounded_modern_reproduction_report.md`。
 
 最终停止标志为 `BOUNDED_MODERN_REPRODUCTION_COMPLETE`。该标志确认预算约束现代复现完成，但不改变论文原模型与私有工件边界：`exact_model_rerun_complete=false`，`strict_full_paper_reproduction_complete=false`。

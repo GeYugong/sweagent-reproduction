@@ -55,7 +55,7 @@ Claude 差异不能解释为当前仓库重评造成的漂移：论文期提交�
 | Full RAG GPT-4 | 2294/2294 | 0 | 2420 | 0 | 183.90 MiB |
 | Full RAG Claude | 2287/2287 | 0 | 2413 | 0 | 209.32 MiB |
 
-原始预测存在重复行、缺失实例和多次评测日志。源码与完整列表重放确认：论文期 `get_model_report` 按 JSONL 行顺序处理，**不按实例 ID 去重**；重复行会复用同名日志并重复追加类别。因此不能把 JSONL 行数、唯一实例数、类别列表长度或数据集大小互相替代。完整语义与逐组证据见 `docs/evaluator_replay.md`。
+原始预测存在重复行、缺失实例和多次评测日志。源码与完整列表重放确认：论文期 `get_model_report` 按 JSONL 行顺序处理，**不按实例 ID 去重**；重复行会复用同名日志并重复追加类别。因此不能把 JSONL 行数、唯一实例数、类别列表长度或数据集大小互相替代。完整语义与逐组证据见 `docs/audits/evaluator_replay.md`。
 
 机器清单：
 
@@ -123,7 +123,7 @@ wsl -d Ubuntu --cd /mnt/d/0code/Research/05 `
 ```powershell
 wsl -d Ubuntu --cd /mnt/d/0code/Research/05 `
   .venv-analysis/bin/python scripts/reproduce_humanevalfix.py `
-  --figure output/pdf/humanevalfix_turns_artifact.pdf
+  --figure artifacts/figures/humanevalfix_turns_artifact.pdf
 ```
 
 派生工件：
@@ -132,7 +132,7 @@ wsl -d Ubuntu --cd /mnt/d/0code/Research/05 `
 - `data/derived/humanevalfix_summary.csv`；
 - `data/derived/humanevalfix_instance_results.csv`；
 - `data/derived/humanevalfix_histogram_bins.csv`；
-- `output/pdf/humanevalfix_turns_artifact.pdf`。
+- `artifacts/figures/humanevalfix_turns_artifact.pdf`。
 
 ## 5. A01–A10 实例级分析复算
 
@@ -147,7 +147,7 @@ wsl -d Ubuntu --cd /mnt/d/0code/Research/05 `
 - A07 概率抽查 10/10 精确，并定位论文旧图右侧计数标签的排序错位；
 - A03、A04、A08 因 Claude Full resolved 轨迹缺失、成本正文漂移、GPT-4 Full 26 条轨迹缺口及论文内部算术不一致保留为部分完成。
 
-同一输入连续运行后，17 个新生成 CSV/PDF 的 SHA-256 均未变化。四份 PDF 共 12 页、无加密，文本与逐页渲染检查均通过。机器清单为 `data/manifests/official_instance_analyses.json`，完整算法、差异和输出说明见 `docs/official_instance_analyses.md`。
+同一输入连续运行后，17 个新生成 CSV/PDF 的 SHA-256 均未变化。四份 PDF 共 12 页、无加密，文本与逐页渲染检查均通过。机器清单为 `data/manifests/official_instance_analyses.json`，完整算法、差异和输出说明见 `docs/reports/official_instance_analyses.md`。
 
 ## 6. A13 定性案例与 A14 Prompt/ACI 审计
 
@@ -159,7 +159,7 @@ A14 遍历 GPT-4 Full 2,268 条和 Lite 300 条公开轨迹，恢复两个 syste
 
 10 个论文 ACI 命令均定位到初始实现，同时保留三类文档差异：论文反写 `scroll_up`/`scroll_down` 方向，论文“每次搜索最多 50 个结果”与实现的 100 行/100 文件/无显式上限规则不一致，linting 图使用时间快照之前的报错首句。七份论文界面 PDF 完成逐页渲染检查，无裁切、重叠或缺字。
 
-连续两次运行后，四个 CSV 与四个精确 prompt 文本的 8/8 SHA-256 均不变。机器清单为 `data/manifests/official_qualitative_interface.json`，完整证据见 `docs/official_qualitative_interface_audit.md`。
+连续两次运行后，四个 CSV 与四个精确 prompt 文本的 8/8 SHA-256 均不变。机器清单为 `data/manifests/official_qualitative_interface.json`，完整证据见 `docs/audits/official_qualitative_interface_audit.md`。
 
 ## 7. Claude API 可用性审计
 
@@ -205,4 +205,4 @@ Anthropic Messages 端点完成最小协议验证：
 
 arXiv 源码仍足以恢复并自动校验四组最终聚合结果：12 个 ACI 表行、16 个超参设置、6 个 pass@k 点和 248 个失败实例的类别计数。对应 CSV、两张确定性 PDF 和负检索边界由 `scripts/reproduce_paper_source_aggregates.py` 生成。
 
-完整方法、证据范围和每项 blocker 见 `docs/protocol_recovery_audit.md`；机器清单见 `data/manifests/paper_protocol_recovery.json` 与 `data/manifests/paper_source_aggregate_manifest.json`。
+完整方法、证据范围和每项 blocker 见 `docs/audits/protocol_recovery_audit.md`；机器清单见 `data/manifests/paper_protocol_recovery.json` 与 `data/manifests/paper_source_aggregate_manifest.json`。

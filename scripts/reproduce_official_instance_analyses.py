@@ -1497,7 +1497,7 @@ def main() -> int:
     parser.add_argument(
         "--figure-dir",
         type=Path,
-        default=project_root / "output" / "pdf",
+        default=project_root / "artifacts" / "figures",
     )
     parser.add_argument(
         "--manifest",

@@ -35,8 +35,8 @@ KEY_EVIDENCE_PATHS = [
     "data/manifests/bounded_modern_final_analysis.json",
     "data/manifests/bounded_modern_artifact_index.json",
     "data/manifests/bounded_modern_cost_failure_ledger.json",
-    "docs/reproduction_report.md",
-    "docs/bounded_modern_reproduction_report.md",
+    "docs/reports/reproduction_report.md",
+    "docs/reports/bounded_modern_reproduction_report.md",
     "logs/experiment_log.md",
     "logs/experiment_registry.csv",
 ]
@@ -92,7 +92,7 @@ def category_for(path: str, mode: str) -> str:
         "logs": "experiment_log",
         "scripts": "script",
         "patches": "patch",
-        "output": "rendered_artifact",
+        "artifacts": "rendered_artifact",
     }.get(prefix, "repository_root")
 
 
