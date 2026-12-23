@@ -9,7 +9,7 @@
 ## 执行命令
 
 - `.venv-analysis/bin/python scripts/reproduce_official_swebench_results.py`
-- `.venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure output/pdf/humanevalfix_turns_artifact.pdf`
+- `.venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure artifacts/figures/humanevalfix_turns_artifact.pdf`
 - `.venv-analysis/bin/python scripts/reproduce_paper_source_aggregates.py --pdftotext /mnt/d/texlive/2026/bin/windows/pdftotext.exe`
 - `.venv-analysis/bin/python scripts/reproduce_official_instance_analyses.py`
 - `.venv-analysis/bin/python scripts/reproduce_official_qualitative_interface.py`

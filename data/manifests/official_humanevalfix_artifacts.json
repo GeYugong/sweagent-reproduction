@@ -38,7 +38,7 @@
       "java",
       "python"
     ],
-    "path": "output/pdf/humanevalfix_turns_artifact.pdf"
+    "path": "artifacts/figures/humanevalfix_turns_artifact.pdf"
   },
   "runs": [
     {

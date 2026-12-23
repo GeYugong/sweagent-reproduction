@@ -62,7 +62,7 @@
 - `gpt4` 映射到 `gpt-4-1106-preview`。
 - temperature 为 0.0，top-p 为 0.95，单实例费用上限为 3 美元。
 - 文件窗口、最近五次观察、demonstration、linting 编辑器和摘要式搜索均与论文描述一致。
-- 逐字段结果写入 `docs/config_alignment.md`。
+- 逐字段结果写入 `docs/audits/config_alignment.md`。
 
 ### 状态
 
@@ -429,7 +429,7 @@ Claude SWE-agent 存在论文内部不一致：
 
 - `data/manifests/official_swebench_artifacts.json`；
 - `data/derived/official_swebench_main_results.csv`；
-- `docs/artifact_provenance.md`。
+- `docs/audits/artifact_provenance.md`。
 
 ### 状态
 
@@ -463,7 +463,7 @@ Poppler 检查结果：单页、870.81 x 280.598 pt、PDF 1.4、无加密。160 
 - `data/derived/humanevalfix_summary.csv`；
 - `data/derived/humanevalfix_instance_results.csv`；
 - `data/derived/humanevalfix_histogram_bins.csv`；
-- `output/pdf/humanevalfix_turns_artifact.pdf`。
+- `artifacts/figures/humanevalfix_turns_artifact.pdf`。
 
 ### 状态
 
@@ -1212,7 +1212,7 @@ pass@k 与 failure-mode PDF 连续两次生成哈希一致，分别为：
 - RAG GPT-4 Full 新增 `sympy__sympy-12906`、`sympy__sympy-13001`；
 - 三个实际判分漂移实例均涉及 `PASS_TO_PASS` 参考变化。
 
-机器清单保存于 `data/manifests/official_evaluator_replay.json`，完整方法保存于 `docs/evaluator_replay.md`。
+机器清单保存于 `data/manifests/official_evaluator_replay.json`，完整方法保存于 `docs/audits/evaluator_replay.md`。
 
 ### 状态
 
@@ -1505,7 +1505,7 @@ Requests、Pylint 和 Django 的主动提交 model patch 均可逐字核验。Sy
 - `data/derived/official_prompt_system_optional.txt`；
 - `data/derived/official_prompt_demonstration.txt`；
 - `data/derived/official_prompt_instance_template.txt`；
-- `docs/official_qualitative_interface_audit.md`。
+- `docs/audits/official_qualitative_interface_audit.md`。
 
 ### 状态
 
@@ -1644,7 +1644,7 @@ libmamba 在相同 `environment.yml` 上完成求解。冻结 harness 的 `numpy
 - `data/derived/official_gold_repository_replay.csv`：逐仓库判定；
 - `data/manifests/requests_offhost_redirect_validation.json`：Requests 本地语义证据；
 - `outputs/evaluation/official_gold_repository_replay/`：全部原始输入、日志、scorecard 和 attempt 文件，Git 忽略；
-- `docs/evaluator_replay.md`：方法、结果和完成边界。
+- `docs/audits/evaluator_replay.md`：方法、结果和完成边界。
 
 最终状态为 `COMPLETE_11_FULL_REFERENCE_1_EXTERNAL_NETWORK_SEMANTIC`。该状态完成了论文仓库代表环境门槛，不代表全量 Lite/Full 容器重评、原模型推理或整篇论文严格复现完成。
 
@@ -1699,7 +1699,7 @@ libmamba 在相同 `environment.yml` 上完成求解。冻结 harness 的 `numpy
 
 - `data/manifests/full_reproduction_coverage.json`：输入、source member、派生文件、逐输出 gate 和完成状态清单；
 - `data/derived/paper_output_coverage.csv`：O01–O54 逐项覆盖表；
-- `docs/public_artifact_completion_audit.md`：完成边界与严格重跑 blocker；
+- `docs/audits/public_artifact_completion_audit.md`：完成边界与严格重跑 blocker；
 - `scripts/audit_full_reproduction_coverage.py`：确定性覆盖审计入口。
 
 本阶段模型 API、GPU和远程服务器使用均为 0。最终状态为 `COMPLETE_PUBLIC_ARTIFACT_REPRODUCTION`；该状态不等于整篇论文严格复现完成。
@@ -1748,7 +1748,7 @@ trajectory 持久化总量为 397 次 API 调用、5,496,947 input tokens 和 70
 
 当前只完成现代默认 ACI 基线的统计收口。八个论文单因素 ACI 尚无同一 dev20 上的配对运行，因此不能计算 McNemar 检验，也不能把 `modern_replication_complete` 更新为真。扩大 API 调用前仍需端点价格和明确总预算。
 
-输出为 `data/manifests/modern_dev20_baseline_analysis.json`、`data/derived/modern_dev20_baseline_instances.csv`、`docs/modern_dev20_baseline_analysis.md` 与确定性分析脚本。该分析阶段新增 API 调用、GPU与远程服务器使用均为 0。
+输出为 `data/manifests/modern_dev20_baseline_analysis.json`、`data/derived/modern_dev20_baseline_instances.csv`、`docs/reports/modern_dev20_baseline_analysis.md` 与确定性分析脚本。该分析阶段新增 API 调用、GPU与远程服务器使用均为 0。
 
 ## 2026-07-17 — EXP-AUDIT-001：六条零成本工件链再生成
 
@@ -1765,7 +1765,7 @@ trajectory 持久化总量为 397 次 API 调用、5,496,947 input tokens 和 70
 5. A13–A14 定性案例、实际 prompt 和命令接口审计；
 6. 八组官方预测的论文期与后期数据 evaluator 离线重放。
 
-最终 HumanEvalFix 命令显式指定 `output/pdf/humanevalfix_turns_artifact.pdf`，保证 manifest 同时核验图形哈希。所有任务在本地 WSL2 执行；模型 API、GPU和远程服务器使用均为 0。
+最终 HumanEvalFix 命令显式指定 `artifacts/figures/humanevalfix_turns_artifact.pdf`，保证 manifest 同时核验图形哈希。所有任务在本地 WSL2 执行；模型 API、GPU和远程服务器使用均为 0。
 
 ### 运行结果
 
@@ -1789,7 +1789,7 @@ trajectory 持久化总量为 397 次 API 调用、5,496,947 input tokens 和 70
 
 ### 输出与边界
 
-`data/manifests/zero_cost_regeneration_audit.json` 保存 48 个文件的 baseline/current SHA-256、比较分类和命令清单，`docs/zero_cost_regeneration_audit.md` 给出简明结论。最终状态为 `COMPLETE_SEMANTIC_REGENERATION_NO_DERIVED_DRIFT`。
+`data/manifests/zero_cost_regeneration_audit.json` 保存 48 个文件的 baseline/current SHA-256、比较分类和命令清单，`docs/audits/zero_cost_regeneration_audit.md` 给出简明结论。最终状态为 `COMPLETE_SEMANTIC_REGENERATION_NO_DERIVED_DRIFT`。
 
 本阶段证明公开工件生成链可重放，不证明退役模型重新推理可执行，也不补足未发布的原始消融运行、dev37、pass@k 预测或失败标签。
 
@@ -1801,7 +1801,7 @@ trajectory 持久化总量为 397 次 API 调用、5,496,947 input tokens 和 70
 
 ### 报告结构
 
-`docs/reproduction_report.md` 依次记录版本冻结、证据分层、公开主结果、Claude 主表不一致、HumanEvalFix 分母缺陷、消融/超参/pass@k/失败模式边界、A01–A14、四层 evaluator 验证、现代 dev20 统计、再生成审计、预算规模和已知威胁。
+`docs/reports/reproduction_report.md` 依次记录版本冻结、证据分层、公开主结果、Claude 主表不一致、HumanEvalFix 分母缺陷、消融/超参/pass@k/失败模式边界、A01–A14、四层 evaluator 验证、现代 dev20 统计、再生成审计、预算规模和已知威胁。
 
 关键终态为：
 
@@ -1850,7 +1850,7 @@ no-edit/no-search 只删除相应公开命令文件，window-30/no-demo 只改�
 
 ### 输出与完成边界
 
-主要输出为 `conf/modern_aci/`、三个 `data/manifests/modern_aci_*.json`、配置生成/运行时验证/安全批量入口脚本，以及 `docs/modern_aci_reconstruction.md`。统计方案预注册为双侧 exact McNemar、八比较 Holm 校正和 seed 42 的 10,000 次 paired bootstrap。
+主要输出为 `conf/modern_aci/`、三个 `data/manifests/modern_aci_*.json`、配置生成/运行时验证/安全批量入口脚本，以及 `docs/protocols/modern_aci_reconstruction.md`。统计方案预注册为双侧 exact McNemar、八比较 Holm 校正和 seed 42 的 10,000 次 paired bootstrap。
 
 该阶段使现代 ACI 实验达到技术就绪，但不产生效果数据。`modern_replication_complete=false`、`exact_model_rerun_complete=false` 和严格完成状态均不变。
 
@@ -1916,7 +1916,7 @@ trajectory-only 预算账本记录697条轨迹、14,689次调用、218,665,407 i
 - `data/manifests/bounded_modern_artifact_index.json`；
 - `data/manifests/bounded_modern_final_analysis.json`；
 - `data/derived/bounded_modern_*.csv`；
-- `docs/bounded_modern_reproduction_report.md`。
+- `docs/reports/bounded_modern_reproduction_report.md`。
 
 ### 完成边界
 

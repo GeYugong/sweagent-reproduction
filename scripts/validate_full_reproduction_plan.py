@@ -220,9 +220,9 @@ def main() -> int:
         errors.append("strict completion flag violates the declared AND rule")
     if completion.get("output_inventory") != "conf/paper_output_inventory.yaml":
         errors.append("matrix output inventory pointer is not frozen")
-    if completion.get("reproduction_report") != "docs/reproduction_report.md":
+    if completion.get("reproduction_report") != "docs/reports/reproduction_report.md":
         errors.append("matrix reproduction report pointer is not frozen")
-    if not (ROOT / "docs" / "reproduction_report.md").is_file():
+    if not (ROOT / "docs" / "reports" / "reproduction_report.md").is_file():
         errors.append("reproduction report is missing")
 
     public_complete = bool(completion.get("public_artifact_reproduction_complete"))
@@ -310,7 +310,7 @@ def main() -> int:
     full_reproduction = study.get("full_reproduction", {})
     if full_reproduction.get("matrix") != "conf/full_paper_matrix.yaml":
         errors.append("study matrix pointer is not frozen")
-    if full_reproduction.get("report") != "docs/reproduction_report.md":
+    if full_reproduction.get("report") != "docs/reports/reproduction_report.md":
         errors.append("study reproduction report pointer is not frozen")
     if full_reproduction.get("paper_output_inventory") != "conf/paper_output_inventory.yaml":
         errors.append("study output inventory pointer is not frozen")
@@ -486,7 +486,7 @@ def main() -> int:
             "aci_static_validation": "data/manifests/modern_aci_variant_validation.json",
             "aci_runtime_validation": "data/manifests/modern_aci_runtime_validation.json",
             "aci_pairing_manifest": "data/manifests/modern_aci_dev20_pairing.json",
-            "aci_reconstruction_document": "docs/modern_aci_reconstruction.md",
+            "aci_reconstruction_document": "docs/protocols/modern_aci_reconstruction.md",
         }
         modern_study = study.get("modern_replication", {})
         for field, expected in expected_study_paths.items():
@@ -497,7 +497,7 @@ def main() -> int:
             MODERN_ACI_STATIC_PATH,
             MODERN_ACI_RUNTIME_PATH,
             MODERN_ACI_PAIRING_PATH,
-            ROOT / "docs" / "modern_aci_reconstruction.md",
+            ROOT / "docs" / "protocols" / "modern_aci_reconstruction.md",
         ):
             if not path.is_file():
                 errors.append(f"modern ACI required file is missing: {path}")
@@ -622,7 +622,7 @@ def main() -> int:
         errors.append("bounded dev23 manifest does not equal selected plus holdout dev IDs")
     bounded_study = study.get("modern_replication", {})
     bounded_study_expected = {
-        "bounded_completion_plan": "docs/bounded_reproduction_completion_plan.md",
+        "bounded_completion_plan": "docs/plans/bounded_reproduction_completion_plan.md",
         "bounded_completion_config": "conf/bounded_modern_reproduction.yaml",
         "bounded_dev23_manifest": "data/manifests/swebench_lite_dev23_full.json",
         "bounded_completion_marker": "BOUNDED_MODERN_REPRODUCTION_COMPLETE",
@@ -640,8 +640,8 @@ def main() -> int:
         BOUNDED_MODERN_CONFIG_PATH,
         BOUNDED_DEV23_PATH,
         BOUNDED_FINAL_ANALYSIS_PATH,
-        ROOT / "docs" / "bounded_reproduction_completion_plan.md",
-        ROOT / "docs" / "bounded_modern_reproduction_report.md",
+        ROOT / "docs" / "plans" / "bounded_reproduction_completion_plan.md",
+        ROOT / "docs" / "reports" / "bounded_modern_reproduction_report.md",
     ):
         if not path.is_file():
             errors.append(f"bounded modern required file is missing: {path}")

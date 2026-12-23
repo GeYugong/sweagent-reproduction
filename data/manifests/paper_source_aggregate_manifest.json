@@ -81,12 +81,12 @@
       "sha256": "7a681cbb4937c6eed43e72658ac0b53e2d4534f3d52410b00fe7482704b8e4ff"
     },
     {
-      "path": "output/pdf/pass_at_k_source_aggregate.pdf",
+      "path": "artifacts/figures/pass_at_k_source_aggregate.pdf",
       "bytes": 9560,
       "sha256": "846dc422622c3f99a5456cbaa4593273d367557e661d87e958600c6bb8fc50a0"
     },
     {
-      "path": "output/pdf/failure_modes_source_aggregate.pdf",
+      "path": "artifacts/figures/failure_modes_source_aggregate.pdf",
       "bytes": 13189,
       "sha256": "3470699737b87ef5d1206582852385f1f61f70b61b7273c71fbb02adb9a9ab13"
     }

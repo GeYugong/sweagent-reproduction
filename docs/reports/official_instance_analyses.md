@@ -86,10 +86,10 @@ A10 的论文目标实际来自 Lite，而不是 Full。GPT-4 SWE-agent 为 59.0
 
 四份最终 PDF 为：
 
-- `output/pdf/official_trajectory_distributions_artifact.pdf`，2 页；
-- `output/pdf/official_action_analyses_artifact.pdf`，4 页；
-- `output/pdf/official_transition_probabilities_artifact.pdf`，4 页；
-- `output/pdf/official_failed_edits_artifact.pdf`，2 页。
+- `artifacts/figures/official_trajectory_distributions_artifact.pdf`，2 页；
+- `artifacts/figures/official_action_analyses_artifact.pdf`，4 页；
+- `artifacts/figures/official_transition_probabilities_artifact.pdf`，4 页；
+- `artifacts/figures/official_failed_edits_artifact.pdf`，2 页。
 
 ## 6. 可重复性与图形验收
 

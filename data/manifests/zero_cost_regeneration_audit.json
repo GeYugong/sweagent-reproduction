@@ -13,7 +13,7 @@
   ],
   "commands": [
     ".venv-analysis/bin/python scripts/reproduce_official_swebench_results.py",
-    ".venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure output/pdf/humanevalfix_turns_artifact.pdf",
+    ".venv-analysis/bin/python scripts/reproduce_humanevalfix.py --figure artifacts/figures/humanevalfix_turns_artifact.pdf",
     ".venv-analysis/bin/python scripts/reproduce_paper_source_aggregates.py --pdftotext /mnt/d/texlive/2026/bin/windows/pdftotext.exe",
     ".venv-analysis/bin/python scripts/reproduce_official_instance_analyses.py",
     ".venv-analysis/bin/python scripts/reproduce_official_qualitative_interface.py",
@@ -370,7 +370,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "docs/evaluator_replay.md",
+      "path": "docs/audits/evaluator_replay.md",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 19384,
       "current_bytes": 19384,
@@ -379,7 +379,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "docs/official_instance_analyses.md",
+      "path": "docs/reports/official_instance_analyses.md",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 9067,
       "current_bytes": 9067,
@@ -388,7 +388,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "docs/official_qualitative_interface_audit.md",
+      "path": "docs/audits/official_qualitative_interface_audit.md",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 11007,
       "current_bytes": 11007,
@@ -397,7 +397,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/failure_modes_source_aggregate.pdf",
+      "path": "artifacts/figures/failure_modes_source_aggregate.pdf",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 13189,
       "current_bytes": 13189,
@@ -406,7 +406,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/humanevalfix_turns_artifact.pdf",
+      "path": "artifacts/figures/humanevalfix_turns_artifact.pdf",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 14099,
       "current_bytes": 14099,
@@ -415,7 +415,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/official_action_analyses_artifact.pdf",
+      "path": "artifacts/figures/official_action_analyses_artifact.pdf",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 44971,
       "current_bytes": 44971,
@@ -424,7 +424,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/official_failed_edits_artifact.pdf",
+      "path": "artifacts/figures/official_failed_edits_artifact.pdf",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 19115,
       "current_bytes": 19115,
@@ -433,7 +433,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/official_trajectory_distributions_artifact.pdf",
+      "path": "artifacts/figures/official_trajectory_distributions_artifact.pdf",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 23323,
       "current_bytes": 23323,
@@ -442,7 +442,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/official_transition_probabilities_artifact.pdf",
+      "path": "artifacts/figures/official_transition_probabilities_artifact.pdf",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 58734,
       "current_bytes": 58734,
@@ -451,7 +451,7 @@
       "ignored_volatile_fields": []
     },
     {
-      "path": "output/pdf/pass_at_k_source_aggregate.pdf",
+      "path": "artifacts/figures/pass_at_k_source_aggregate.pdf",
       "comparison": "BYTE_EXACT",
       "baseline_bytes": 9560,
       "current_bytes": 9560,
@@ -488,7 +488,7 @@
   },
   "outputs": {
     "audit_document": {
-      "path": "docs/zero_cost_regeneration_audit.md",
+      "path": "docs/audits/zero_cost_regeneration_audit.md",
       "bytes": 2684,
       "sha256": "a65e8145d2ddd41569186784fb68c244d29449d03ad7b4cafdd84387cae7f570"
     }

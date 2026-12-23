@@ -56,10 +56,10 @@ python scripts/replay_official_evaluator.py
 
 具体版本和已经验证的环境见：
 
-- `docs/environment_audit.md`
-- `docs/evaluator_replay.md`
-- `docs/artifact_provenance.md`
-- `docs/zero_cost_regeneration_audit.md`
+- `docs/audits/environment_audit.md`
+- `docs/audits/evaluator_replay.md`
+- `docs/audits/artifact_provenance.md`
+- `docs/audits/zero_cost_regeneration_audit.md`
 
 公开工件再生成不会替代论文原模型推理。
 
@@ -125,4 +125,4 @@ python scripts/validate_full_reproduction_plan.py
 
 论文当年的精确模型、全部未公开配置和私有运行工件已经被严格原样复现。
 
-完整限制与威胁见 `docs/reproduction_report.md` 第 10 节。
+完整限制与威胁见 `docs/reports/reproduction_report.md` 第 10 节。
