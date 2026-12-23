@@ -525,8 +525,8 @@ artifact_reproduction_runs:
     scope: zero_cost_clean_regeneration_audit
     audited_artifact_runs: 6
     target_files: 48
-    byte_exact_files: 39
-    metadata_only_files: 5
+    byte_exact_files: 44
+    metadata_only_files: 0
     line_ending_only_files: 4
     semantic_mismatches: 0
     status: COMPLETE_SEMANTIC_REGENERATION_NO_DERIVED_DRIFT

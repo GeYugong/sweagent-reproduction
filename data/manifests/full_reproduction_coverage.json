@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "as_of": "2026-07-26",
-  "generated_at_utc": "2026-12-23T13:06:21.804357+00:00",
+  "generated_at_utc": "2026-12-23T13:07:16.441283+00:00",
   "scope": "SWE-agent paper public-artifact completion audit",
   "status": "COMPLETE_PUBLIC_ARTIFACT_REPRODUCTION",
   "inputs": {
     "matrix": {
       "path": "conf/full_paper_matrix.yaml",
       "bytes": 28720,
-      "sha256": "74be7c55e8c7edfaa28026c84c53b6f2ce127436cb450155f300ae7368568bf5"
+      "sha256": "8ec582569b93f14d7d0cdbfda41c671fc306a765cdca909cbbc713edf63ed614"
     },
     "inventory": {
       "path": "conf/paper_output_inventory.yaml",
