@@ -1,5 +1,10 @@
+# Byte-preserving research artifacts
 *.pdf binary
 *.gz binary
+*.zip binary
+*.parquet binary
+
+# Reproducible LF text, including patch and citation metadata
 *.jsonl text eol=lf
 *.json text eol=lf
 *.csv text eol=lf
@@ -8,3 +13,6 @@
 *.txt text eol=lf
 *.yaml text eol=lf
 *.md text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+*.patch text eol=lf

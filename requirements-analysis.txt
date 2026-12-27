@@ -1,5 +1,14 @@
+# Analysis-only dependencies for public-artifact replay and report regeneration.
+# Install into .venv-analysis as described in README.md; do not reuse these as
+# the frozen paper agent/evaluator environment (see docs/audits/dependency_audit.md).
+# Pins are intentionally preserved; this is not a transitive dependency lockfile.
+
+# Figure regeneration and numeric summaries
 matplotlib==3.8.4
 numpy==1.26.4
+# Reading official Parquet artifacts
 pyarrow==21.0.0
+# Reading experiment contracts and configuration
 PyYAML==6.0.2
+# Parsing and auditing unified diffs
 unidiff==0.7.5

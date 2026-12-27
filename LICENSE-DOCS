@@ -21,3 +21,8 @@ It does not apply to third-party source code, papers, datasets, benchmark
 instances, official artifacts, model outputs owned by another party, or other
 external material. Those materials remain subject to their respective terms.
 See THIRD_PARTY_NOTICES.md for the repository-specific scope.
+
+Repository attribution metadata is provided in CITATION.cff. When citing a
+particular research snapshot, include the relevant repository commit. Cite
+the original paper and upstream work separately where appropriate. This
+guidance does not change the license terms or the scope stated above.
