@@ -15,3 +15,24 @@ keywords:
   - "agent-computer interface"
   - "software engineering agents"
   - "reproducibility"
+references:
+  - type: article
+    title: "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering"
+    authors:
+      - family-names: Yang
+        given-names: John
+      - family-names: Jimenez
+        given-names: Carlos E.
+      - family-names: Wettig
+        given-names: Alexander
+      - family-names: Lieret
+        given-names: Kilian
+      - family-names: Yao
+        given-names: Shunyu
+      - family-names: Narasimhan
+        given-names: Karthik
+      - family-names: Press
+        given-names: Ofir
+    year: 2024
+    url: "https://arxiv.org/abs/2405.15793v3"
+    doi: "10.48550/arXiv.2405.15793"

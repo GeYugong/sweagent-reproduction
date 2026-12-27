@@ -1,3 +1,6 @@
+# These are frozen upstream repositories. The parent tree records each exact
+# gitlink; use git submodule update --init --recursive, not --remote.
+# Local compatibility changes belong in patches/ and ignored runtime worktrees.
 [submodule "code/SWE-agent"]
 	path = code/SWE-agent
 	url = https://github.com/SWE-agent/SWE-agent.git

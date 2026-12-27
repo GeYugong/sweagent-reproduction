@@ -1,11 +1,16 @@
 # Credentials and local configuration
 .env
+.env.*
+!.env.example
+!.env.template
 *.key
 keys.cfg
 secrets/
 
 # Python and tool caches
 **/__pycache__/
+*.pyc
+*.pyo
 **/.pytest_cache/
 **/.mypy_cache/
 **/.ruff_cache/
@@ -13,6 +18,8 @@ secrets/
 .venv-analysis/
 venv/
 .cache/
+.coverage
+.coverage.*
 
 # Large or reproducible experiment artifacts
 outputs/logs/*

@@ -7,7 +7,7 @@
 
 | 路径 | 来源 | 仓库内许可证状态 | 处理方式 |
 | --- | --- | --- | --- |
-| `code/SWE-agent` | `princeton-nlp/SWE-agent` | MIT | 保留上游 `LICENSE`，不由根许可证重新授权 |
+| `code/SWE-agent` | [`SWE-agent/SWE-agent`](https://github.com/SWE-agent/SWE-agent) | MIT | 保留上游 `LICENSE`，不由根许可证重新授权 |
 | `code/SWE-bench` | `SWE-bench/SWE-bench` | MIT | 保留上游 `LICENSE`，不由根许可证重新授权 |
 | `code/SWE-bench-experiments` | `SWE-bench/experiments` | 固定快照未包含根许可证文件 | 不由本仓库授予额外权利 |
 | `code/humanevalfix-results` | `SWE-bench/humanevalfix-results` | 固定快照未包含根许可证文件 | 不由本仓库授予额外权利 |
@@ -36,3 +36,17 @@ evaluation logs、模型输出和其他官方工件均受其来源条款约束�
   标识符和来源内容仍遵循其原始条款。
 
 文件来源存在疑义时，不推定根许可证授予了第三方内容的复制、修改或再分发权利。
+
+
+## 核对来源版本
+
+上游子模块 URL 见 [`.gitmodules`](.gitmodules)。复核具体快照时，以当前研究提交记录的 gitlink
+为准，而不是上游默认分支、最新许可证页面或 GitHub 展示的更新时间：
+
+```bash
+git ls-tree HEAD code/SWE-agent code/SWE-bench code/SWE-bench-experiments code/humanevalfix-results
+git submodule status --recursive
+```
+
+引用本研究的机器可读元数据见 [`CITATION.cff`](CITATION.cff)，其中同时记录原始 SWE-agent 论文的
+引用。论文引用和许可证是不同事项；引用不意味着额外的使用或再分发授权。
