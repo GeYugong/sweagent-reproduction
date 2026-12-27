@@ -183,6 +183,8 @@ SWE-agent 提交属于提交时间之前最后一个上游版本的研究选择�
 
 ## 仓库结构
 
+四个关键目录的本地说明： [冻结上游](code/README.md)、[运行输出与公开证据](outputs/README.md)、[论文快照](paper/README.md)、[本地运行补丁](patches/README.md)。
+
 ```text
 .
 ├── artifacts/figures/    # 提交版 PDF 图表
@@ -194,6 +196,7 @@ SWE-agent 提交属于提交时间之前最后一个上游版本的研究选择�
 ├── logs/                 # 受 Git 管理的实验台账和摘要
 ├── outputs/              # 本地大型运行工件，默认不进入 Git
 ├── paper/                # 论文 PDF 与 arXiv 源码
+├── patches/              # 独立运行副本的适配补丁
 └── scripts/              # 环境、分析、验证与再生成脚本
 ```
 
